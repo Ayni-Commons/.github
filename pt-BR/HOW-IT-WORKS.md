@@ -1,0 +1,119 @@
+# Como funciona
+Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
+Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../HOW-IT-WORKS.md).
+
+Boas-vindas. Este guia conta seis histórias curtas. Ele não acrescenta nenhuma regra. O Ayni Commons é uma casa para software aberto e hardware aberto, e uma comunidade das pessoas que os fazem e os usam. Um projeto na sua lista de projetos membros se comprometeu com nove promessas. Se uma história e uma regra discordarem, a regra é a que vale. Conte para nós, e corrigiremos a história.
+
+As regras estão no [Contrato Social](SOCIAL-CONTRACT.md) e nos arquivos para os quais ele aponta. Se uma palavra for nova para você, o [Glossário](GLOSSARY.md) explica.
+
+## 1. Uma pessoa que usa um produto e lê o cartão dele
+
+Ana compra uma pequena estação meteorológica de hardware aberto chamada Nimbo. A caixa não diz "aprovado" nem "testado". Na página de quem a fez, ela lê que o Nimbo é um projeto membro do Ayni Commons. Qualquer um pode dizer isso. Então ela procura o Nimbo na lista de [Canais oficiais](OFFICIAL.md), Projetos membros. Ele está lá. Ela não é engenheira. Abre o cartão curto no README do projeto.
+
+```
+Cartão Ayni Commons: estação meteorológica Nimbo
+Dono: Nimbo Makers, um grupo de três voluntários
+Versão básica gratuita: sim. Licença: CERN-OHL (projeto), MIT (código), CC BY-SA (guias), código aberto
+Custo: versão gratuita, mais um mapa hospedado, com mensalidade
+Funções só pagas: nenhuma
+Fechado: o firmware do chip de rádio, feito pelo fabricante; não existe um aberto
+Dados pessoais: só se você usar o mapa; nota de dados: DATA-NOTE.md
+Dispositivo: sim; o que ele faz e nunca faz: WHAT-IT-DOES.md
+Relatar um problema: a página de issues do projeto; segurança: SECURITY.md
+```
+
+Ana fica sabendo o que está comprando e quem é o dono. Ela também sabe o que ser membro não diz. Ninguém testou o Nimbo por ela. O cartão é uma promessa pública que ela pode conferir.
+
+O Nimbo não precisa de conta para a sua função principal. Se um recurso precisa da rede, o projeto diz exatamente para quê. Meses depois, Ana fica curiosa para saber como ele mede o vento. O primeiro guia é curto e simples. Há links para guias mais profundos. Ela lê duas páginas e para. Tudo bem.
+
+O mapa opcional pergunta a Ana com clareza antes de coletar qualquer coisa. A telemetria, que é a estação informando como ela a usa, fica desligada até que ela a ligue. Anos depois, o projeto encerra o suporte. A estação continua funcionando. Ela nunca teve um jeito de ser desligada à distância.
+
+Regras: [Contrato Social](SOCIAL-CONTRACT.md), promessas 1 a 6. O cartão: [Projetos](PROJECTS.md), A lista de requisitos.
+
+## 2. Um novo contribuidor
+
+Bruno está aprendendo a programar. Ele não tem certeza se o seu inglês é bom o bastante. Encontra um repositório, o lugar onde um projeto guarda seus arquivos. Lê o guia de contribuição.
+
+Ele corrige um errinho em um guia. Envia como um pull request, que é uma mensagem dizendo "por favor, incorpore a minha mudança". Escreve no idioma que consegue, com uma ajudinha de um tradutor automático. Ninguém corrige o inglês dele.
+
+Ele acrescenta uma linha de sign-off ao seu commit, que é a mudança salva. A linha diz que ele a escreveu, ou que pode compartilhá-la sob a licença do projeto. Ele mantém os seus direitos autorais.
+
+Bruno usou uma ferramenta de IA para uma frase. Ele diz isso no pull request. Ele entende o que enviou.
+
+Mantenedor é a pessoa que decide o que entra. Ela lê a mudança do Bruno depois de alguns dias. Faz uma pergunta, e Bruno responde. Então ela faz o merge, ou seja, incorpora a mudança ao projeto. Bruno agora é um contribuidor.
+
+Errar é normal aqui. Se Bruno tivesse esquecido o sign-off, a mantenedora teria mostrado a ele o único comando para corrigir.
+
+Regras: [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir e Ferramentas de IA. Idioma: veja o [README](README.md), Idioma.
+
+## 3. Alguém que ajuda sem programar
+
+Elena é professora. Ela não programa. Lê o Contrato Social e gosta.
+
+O primeiro guia de um projeto tem uma frase que ela não consegue acompanhar. Ela abre uma issue, que é uma nota pública, dizendo qual frase e por quê. Um mantenedor agradece e reescreve.
+
+Elena fala espanhol. Ela se oferece para traduzir um guia curto. A tradução diz no topo que é uma tradução e tem um link para o texto em inglês.
+
+Mais tarde, ela testa um dispositivo usando só o primeiro guia. Anota cada passo em que ficou travada. Essa lista ajuda o projeto mais do que código ajudaria.
+
+Elena nunca escreve uma linha de código. Mesmo assim, é uma contribuidora.
+
+Regras: [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir. Ideias do que fazer: [Canais oficiais](OFFICIAL.md), Ajuda necessária esta semana.
+
+## 4. Um projeto entra e depois sai
+
+Carla monta um pequeno kit de sensores. Ela quer um lugar para o projeto e alguma visibilidade. Abre uma issue no repositório `.github` da organização, propondo o projeto.
+
+As pessoas comentam por 14 dias. O fundador decide e dá os motivos. O projeto entra.
+
+Carla cumpre a lista de requisitos. O projeto tem uma licença aberta, um README claro, uma nota de dados e um jeito de relatar problemas de segurança. Ela rotula com honestidade qualquer parte fechada. Coloca o cartão do projeto no README. Em troca, o projeto ganha um lugar, visibilidade e uma linha na lista de projetos membros.
+
+Dois anos depois, Carla acrescenta um recurso que quebra uma promessa. Alguém avisa a ela em público. Eles conversam primeiro. Se não fosse corrigido, ela receberia um aviso por escrito e 30 dias para corrigir.
+
+Mais adiante, Carla decide sair. Ela é livre para ir embora a qualquer momento. O repositório dela volta para a conta dela. O fundador nunca fica com ele. Os usuários dos serviços dela recebem 90 dias de aviso e um jeito de exportar e excluir seus dados. Ela mantém o código, o nome e a renda. A lista passa a dizer que o projeto saiu, quando e por quê. Ela deixa de dizer que é um projeto membro.
+
+Regras: [Projetos](PROJECTS.md), seções 1 a 5.
+
+## 5. Um serviço pago
+
+O projeto do Diego faz um produto inventado, um painel de sensores. A versão gratuita faz tudo o que uma pessoa precisa, com os próprios dados. Uma edição paga acrescenta login corporativo, que só organizações precisam. O cartão dele cita essa função pelo nome.
+
+```
+Custo: versão gratuita, mais a edição Empresa
+Funções só pagas: login corporativo (SAML)
+Fechado: código do login corporativo, rotulado "parte fechada: edição paga"
+```
+
+Uma pessoa em casa não perde nada ficando na versão gratuita. As correções de segurança e a exportação de dados chegam a ela no mesmo dia. Essa é a regra "completo para indivíduos". Diego também pode vender hospedagem e suporte.
+
+O painel coleta um endereço de e-mail. Por isso, antes de começar, Diego publica uma nota de dados e as pessoas comentam por 14 dias. O painel pede consentimento em palavras simples. Se você recusar, os downloads e as atualizações gratuitos continuam funcionando.
+
+Diego fica com o que o serviço ganha. O Coletivo não leva nenhuma parte.
+
+Regras: [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; [Dados e privacidade](DATA-AND-PRIVACY.md), seções 3, 6 e 7.
+
+## 6. Um aplicativo que ainda não se encaixa
+
+Eli tem um aplicativo de anotações. Ele tem um nível gratuito e um nível Pro, liberado por uma chave. Desde a primeira abertura, envia análises de uso a um serviço externo. Pede um e-mail antes do download. Dois módulos que Eli escreveu são fechados.
+
+Do jeito que está, o aplicativo não pode entrar. Eli pergunta primeiro em uma issue. Juntos, eles encontram as mudanças. Os recursos Pro vão para o repositório aberto. Em vez disso, Eli vende sincronização hospedada e suporte. A análise de uso passa a ser opt-in, por uma ferramenta que só segue as instruções de Eli. O download não pede e-mail. Eli abre os dois módulos.
+
+Eli publica uma nota de dados e propõe o projeto. As pessoas comentam por 14 dias. O projeto entra.
+
+Regras: [Projetos](PROJECTS.md), a tabela no começo. [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro? [Dados e privacidade](DATA-AND-PRIVACY.md), seções 1 a 4. [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+
+## 7. O que as histórias têm em comum
+
+- Todo mundo pode começar na hora e aprender mais no seu ritmo.
+- Ninguém paga com seus dados pessoais.
+- Quem quer olhar por dentro pode.
+- Quem quer sair pode, e leva o que é seu.
+- As decisões são públicas, com motivos.
+
+## 8. O que as histórias deixam de fora
+
+- Estamos só começando. Por enquanto o fundador lidera, e as decisões serão compartilhadas conforme a comunidade crescer. Veja [Governança](GOVERNANCE.md).
+- Respondemos assim que pudermos.
+- Algumas perguntas ainda estão em aberto. Veja [Perguntas em aberto](OPEN-QUESTIONS.md).
+- Se você vir algo que estas histórias contam errado, conte para nós em hello@ayni-cmns.org ou abra uma issue.

@@ -1,0 +1,51 @@
+# Domande aperte
+Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
+Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../OPEN-QUESTIONS.md).
+
+Sono cose che abbiamo deliberatamente lasciato indecise. Preferiamo chiedere che tirare a indovinare. Aspettano le prime persone che si uniranno, e le tue idee.
+
+Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repository `.github` dell'organizzazione o scrivi a hello@ayni-cmns.org. Non serve essere esperti, né saper programmare.
+
+## 1. Sostenere il Collettivo
+
+- Quale intermediario riceverà le donazioni in denaro? Vedi [Chi possiede cosa](OWNERSHIP.md), Sostenere il Collettivo. Esempi, senza dire nulla sulle loro condizioni: un fiscal host, cioè un ente esterno senza scopo di lucro che custodisce denaro per progetti open source (Open Source Collective e Software Freedom Conservancy sono tra i più noti); più avanti, un'associazione tutta nostra. Le donazioni in denaro restano in attesa finché non scegliamo, in pubblico, con i primi membri. Fino ad allora accettiamo solo lavoro, beni e spese pagate direttamente.
+- Chi decide come usare le donazioni al Collettivo? Oggi decide il fondatore, in pubblico, e l'uso è registrato in [Canali ufficiali](OFFICIAL.md), Donazioni ricevute. Dovrebbe diventare una decisione condivisa con la prossima governance.
+
+## 2. Progetti e licenze
+
+- Come dovrebbe raccogliere la concessione di ogni contributore un progetto che vende licenze commerciali? Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze commerciali. Per ora ogni progetto pubblica il proprio testo.
+- Il proprietario di un dispositivo di sicurezza, come una chiave o una serratura, può installarci una propria versione compilata? Ogni progetto dice cosa permette, e perché. Vedi [Dispositivi aperti](OPEN-DEVICES.md), Cosa non fa mai un dispositivo. Questo è ancora aperto.
+- Dove passa esattamente il confine tra una persona e un'organizzazione: per esempio una famiglia, o un gruppo di amici che condividono un'installazione? Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro.
+- Come gestiamo i contributori minorenni? Questo è ancora aperto. Finché non decidiamo, se hai meno di 18 anni, per favore chiedi a un manutentore prima di inviare una modifica.
+
+## 3. Persone e ruoli
+
+- Come può una segnalazione di condotta sul fondatore avere una via indipendente? Chi diventa il secondo contatto? Vedi [Codice di Condotta](CODE_OF_CONDUCT.md), Segnalare.
+- Chi diventa la persona di continuità? Vedi [Governance](GOVERNANCE.md), Continuità.
+- Chi altro dovrebbe poter aiutare con le segnalazioni di sicurezza? Vedi [Sicurezza](SECURITY.md).
+
+## 4. Governance
+
+- Come sarà la governance condivisa? Che tipo di consiglio, e come si scelgono i suoi membri? Vedi [Governance](GOVERNANCE.md), Quando arrivano i membri.
+- Come si può sostituire il custode? Come si può fare ricorso contro una decisione del custode?
+- Cosa succede ai progetti fondatori e all'elenco dei progetti membri se il fondatore lascia il Collettivo?
+- Che peso hanno questi documenti? Li chiamiamo un accordo di comunità, e non è stato deciso altro.
+- I manutentori dei progetti del fondatore dovrebbero contare per la governance condivisa? Oggi contano, perché sono i primi progetti. Alcune persone conterebbero solo i progetti che il fondatore non possiede.
+
+## 5. Lingua e diffusione
+
+- Quali lingue traduciamo dopo? Le pagine esistono in inglese, portoghese (Brasile) e italiano.
+- Come ci assicuriamo che i documenti siano facili da leggere per chi non è tecnico? Se una parola o una frase ti ha fatto perdere il filo, per favore dillo.
+
+## 6. Qualsiasi altra cosa
+
+- Cosa abbiamo lasciato fuori di proposito che secondo te conta? Dicci.
+
+## 7. Come risponderemo
+
+Risponderemo in pubblico, con le motivazioni, man mano che arrivano i primi membri. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni.
+
+Quando una domanda ha una risposta, esce da questo file e va nel file a cui appartiene la sua regola.
+
+Chi ha competenze legali, di design, di traduzione o altre è benvenuto se vuole aiutare con queste domande. Un aiuto sulle donazioni, sulla concessione del contributore e sul peso di questi documenti sarebbe particolarmente prezioso. Per favore, fatti sentire.

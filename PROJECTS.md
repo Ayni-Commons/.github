@@ -1,0 +1,126 @@
+# Projects
+Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
+A community agreement, written in plain words. It will grow with the people who join.
+
+**Joining is a public promise, not a badge. Please read this before you propose.** Users will read your card and rely on it. Anyone can check it, and a project that stops keeping it is taken off the list of member projects.
+
+| You can | You cannot |
+|---|---|
+| Sell paid editions with functions only organisations need, and hosting and support | Sell as paid-only anything an individual needs, or move a free function to a paid edition |
+| Keep closed, with a label: third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service | Keep closed anything the free version needs |
+| Ask for an account in an optional hosted service | Ask for a sign-up, an email or a form before downloads, updates or documentation |
+| Collect data with consent asked first | Turn analytics on by default, or pass data to an advertising or analytics company |
+| Use a permissive, copyleft or non-commercial licence, and say which | Use a licence that only lets people read the source |
+| Sell a paid edition or service next to the free one | Join with no free basic version for individuals |
+| Say you are a member project while you are on the list of member projects | Say "approved", "certified" or "tested by", or say you are a member project when you are not on the list |
+
+**What you get:** a home, a link, shared documents, and a young community that you can help shape. Not sure your project fits? Open an issue titled "Question: does my project fit?" first. Asking costs nothing, and we are glad to help.
+
+To send a change to a project you need none of this. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. This file is for people who propose or run a project. The rules behind the table are in [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privacy](DATA-AND-PRIVACY.md); and [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences and Closed parts. Words are in [GLOSSARY.md](GLOSSARY.md). The promises are in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+
+## 1. Joining
+
+1. Anyone can propose a project, or suggest that one join. The proposal names the project owner: the person or group of maintainers that leads the project. A project does not join without its owner's agreement. The first projects are Reyin, Giano and GianOS; see each repository for its licence and plans.
+2. Open an issue in the organisation's `.github` repository, using the template in section 6.
+3. The proposal stays open for public comment for 14 days. If the project runs a service that collects personal data, put its data note in the proposal. See [Data and privacy](DATA-AND-PRIVACY.md), Before a data-collecting service starts.
+4. The founder then decides, in public, with reasons. See [Governance](GOVERNANCE.md), How decisions are made. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted. A project that wants only visibility is not.
+5. The founder's own projects are founding projects. They are member projects like any other: same checklist, same practical test, same notices. The list states the founder's interest. See [Governance](GOVERNANCE.md), Interests.
+6. Competing with a project of the founder, or with its paid edition or service, is never a reason to refuse, warn or remove a project. Where a project does compete, the founder says so in the decision.
+7. A project may join without moving its repository. It stays in its owner's account and the Collective lists it by link. A project that wants no dependence on the founder joins this way. If a project moves into the organisation, its project owner keeps administrator access to it.
+
+## 2. The checklist
+
+A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true on the day the project joins.** "Not yet, by this date" is allowed only for the depth of documentation and guides. That means items 2 and 6, and the device layers in [Open devices](OPEN-DEVICES.md).
+
+1. **A free basic version for individuals, with its source published** under a permissive, copyleft or non-commercial licence. A licence that only lets people read the source does not count. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
+2. **A README** that says what the product does and what it never does.
+3. **A data note, and nothing on the never-list.** No selling or sharing of personal data. Analytics and telemetry are off by default. See [Data and privacy](DATA-AND-PRIVACY.md), What never happens and The data note.
+4. **Essential services need no account**, no email and no form. See [Data and privacy](DATA-AND-PRIVACY.md), Essential services.
+5. **Complete for individuals.** The free version does everything an individual needs; only functions that matter just to organisations are paid-only, and the free version never shrinks. See [Who owns what](OWNERSHIP.md), May a project earn money.
+6. **A contribution guide.** See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing.
+7. **The code of conduct.** See [Code of conduct](CODE_OF_CONDUCT.md).
+8. **A way to report security problems.** See [Security](SECURITY.md).
+9. **Honest labels, and closed parts of three kinds only:** third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service. None is needed by the free version. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+
+### The project card
+
+The README of a member project has a section named "Ayni Commons". It starts with a short card that a person who is not technical can read. Under it come the nine checklist items, each with a link, as the evidence behind the card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself. A gap with no date and no plan is a problem in the sense of section 4.
+
+```
+Ayni Commons card: <project name>
+Owner: <who owns this project>
+Free basic version: yes. Licence: <names>, <open source (permissive) / open source (copyleft) / source published, non-commercial>
+Cost: free version, plus <paid edition or service, or nothing>
+Paid-only functions: <list, or none>
+Closed: <"nothing", or what stays closed and why>
+Personal data: <"collects nothing", or a link to the data note>
+Device: <"no", or a link to what this device does and what it never does>
+Report a problem: <where; and where for security problems>
+```
+
+A card says only what is true today. A card that is wrong is a problem in the sense of section 4.
+
+Membership is a public commitment that can be checked and ended. It is not a certificate. The Collective tests and audits nothing.
+
+A project that makes a device also fills in the self-check in [Open devices](OPEN-DEVICES.md), Self-check.
+
+## 3. What a project gets
+
+- A home in the organisation on GitHub, or a listing that links to its own repository (section 1).
+- A line in the public list of member projects. See [Official places](OFFICIAL.md), Member projects. It repeats the main facts of the project's card.
+- Shared documents, and a community that is just starting and that you can help shape.
+
+The project keeps its code, its own name, its income and its decisions. The Collective takes no share. See [Who owns what](OWNERSHIP.md), Who owns what.
+
+## 4. When there is a problem
+
+Anyone can point out that a project does not keep the checklist. Anyone may also run the practical test on a member project and publish the result. See [Who owns what](OWNERSHIP.md), The practical test. The steps are these.
+
+1. **Talk first.** Raise it in public in the project's repository, or write to hello@ayni-cmns.org. The project owner and the person who raised it try to settle it. This lasts at most 14 days.
+2. **Public written notice.** If talking has not settled it, the founder reads the complaint. If a rule is not kept, the founder posts a notice in public. It names the checklist item or promise concerned, and says why. It states any interest the founder has, such as competing with the founder's own projects. The project has 30 days to fix it. It stays listed, and the list links to the notice. The project may answer in public, and the founder replies before deciding whether it is fixed. If no rule is broken, the founder closes the complaint in public, with reasons. A complaint that repeats a decided one is closed with a link.
+3. **Leaving.** If the problem is still there after 30 days, the project leaves the Collective (section 5).
+
+**Urgent harm to users.** The founder may take the project off the list of member projects at once, and explain why in public. Examples: personal data being sold or leaked, an update that locks users out, a product sold as a member project that is not the project that joined. The founder names the harm and who is at risk. The removal lasts at most 30 days. By then the founder posts the ordinary notice or puts the project back on the list. It never touches the repository, its access or its contents.
+
+**Change of owner.** A change of project owner, including a sale of the company that owns the project, is announced in public before it happens. The new owner confirms the checklist in public within 30 days. Until then the list marks the project "owner changing". For data, the buyer is an outside party. See [Data and privacy](DATA-AND-PRIVACY.md), Your data: export and deletion.
+
+The checks on the founder's power are: the notice is public, the reasons are public, and the project can leave with its code and name. See [Governance](GOVERNANCE.md), The founder as steward. How a decision can be appealed is still open. If the problem is in the founder's own project, the notice says so and the founder asks for public comment before acting. A failed practical test stands until it is fixed. [Open questions](OPEN-QUESTIONS.md) lists what is still open.
+
+## 5. Leaving
+
+**By choice.** A project can leave at any time.
+
+1. The project owner takes the repository out of the organisation. A project that never moved in is simply delisted. On request, the founder transfers the repository to the owner's own account. The founder never deletes it, keeps it or holds it back.
+2. The list records that the project left, with the date, and links the reasons. A project that has left no longer says it is a member project. The list is what readers should trust.
+3. Users of any service get 90 days of notice, and a way to export and delete their data. See [Data and privacy](DATA-AND-PRIVACY.md), Your data: export and deletion.
+4. Promises already made about data the project holds stay with that data. If the data note said "never sold", it stays so after the project leaves.
+
+**By notice, or when asked to leave.** A project that did not fix a problem (section 4) leaves in the same way. It keeps its code, its name and its income. It only leaves the list. The founder does not take a project's repository, its name or its income, and does not remove a project in secret.
+
+What was released under an open licence stays open. See [Social contract](SOCIAL-CONTRACT.md), Open stays open.
+
+If a project leaves, the list says so, with the date. The record of the decision stays public.
+
+## 6. Proposal template
+
+Copy this into a new issue. Short answers are fine.
+
+```
+Project name:
+What it does (3 lines):
+What it never does:
+The card (section 2), filled in as a draft: owner, licence, cost, closed
+parts, personal data, device, where to report a problem.
+Repository link. Will it stay where it is, or move into the organisation?
+Any personal interest the founder or others should know about:
+Checklist (section 2): tick each item, or say what is missing and by when.
+
+Six questions. A "yes" to 1, 3, 4, 5 or 6 is not allowed: fix it first (see the table).
+1. Does a paid edition or service hold a function that an individual needs, or one that used to be free?
+2. Is any part closed? If yes: who wrote it, what it does, why it is closed.
+3. Do downloads, updates or documentation need an account, an email or a form?
+4. Are analytics, telemetry or crash reports on before the user says yes?
+5. Does any outside company get users' data and use it for its own purposes?
+6. Is there no free basic version for individuals, or does the licence only let people read the source?
+```
