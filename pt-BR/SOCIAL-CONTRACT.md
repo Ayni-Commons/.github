@@ -1,0 +1,98 @@
+# Contrato Social
+Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
+Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../SOCIAL-CONTRACT.md).
+
+Boas-vindas. Leia este texto primeiro. Leva cerca de cinco minutos. Outros arquivos voltam para cá quando falam das promessas.
+
+## 1. O que ser membro diz a você
+
+O Ayni Commons é uma casa para software aberto e hardware aberto, e uma comunidade das pessoas que os fazem e os usam. Recebemos pessoas de todos os países e culturas.
+
+Um projeto na lista de projetos membros se comprometeu publicamente com as nove promessas abaixo. Ele mostra como cumpre cada uma no seu cartão. Se deixar de cumprir, é retirado da lista. O cartão é uma seção curta no README do projeto. Ele mostra quem é o dono do projeto, quanto custa, o que é só pago, o que continua fechado e quais dados são coletados.
+
+Para conferir, procure o projeto em [Canais oficiais](OFFICIAL.md), Projetos membros. Qualquer um pode dizer que é membro, então o que vale é a lista.
+
+Ser membro não diz mais do que isso. Nós não testamos nem auditamos produtos. Não diz nada sobre qualidade, segurança ou suporte. Hoje a verificação é feita por evidências públicas, que qualquer pessoa pode ler e questionar. Ser membro é um compromisso público que pode ser conferido e encerrado. Não é um certificado.
+
+A comunidade está aberta para você. Qualquer pessoa pode usar, ler, comentar, contribuir e propor um projeto. As regras são poucas e firmes: estas promessas, a lista de requisitos, o Código de Conduta e decisões tomadas em público.
+
+## 2. Quem somos e o que queremos
+
+O nome vem de ayni, uma prática andina. Quando alguém ajuda você, você retribui essa ajuda quando outras pessoas precisarem. É nessa ideia que nos apoiamos.
+
+Também nos apoiamos em duas outras ideias. Um cidadão global é alguém que participa de um mundo compartilhado, além das fronteiras de um país. Um desenvolvedor cidadão é alguém que não é engenheiro profissional e mesmo assim pode moldar as próprias ferramentas. Você não precisa programar para participar.
+
+Queremos que você seja livre para entender como funcionam os dispositivos que usa todos os dias, na profundidade que escolher. Você sempre pode olhar por dentro, e nós ajudamos você a chegar lá. Você pode começar a usar um produto na hora e aprender mais no seu ritmo. Todo mundo pode usar serviços básicos e essenciais de graça, sem entregar nem vender seus dados pessoais.
+
+## 3. Nossas nove promessas
+
+### 1. Aberto
+
+Todo projeto membro oferece pelo menos uma versão básica que uma pessoa pode usar de graça. Ele publica o código-fonte (os planos a partir dos quais o produto é feito) sob uma licença que permite a qualquer pessoa estudar, modificar e compartilhar. No caso de hardware, publica também os arquivos de projeto. Acrescenta guias, dos primeiros passos aos detalhes mais profundos. Quando um nível de detalhe ainda não foi escrito, o projeto diz isso.
+
+### 2. Claro desde o primeiro dia
+
+Um produto está pronto para usar desde a primeira página do seu guia. Essa página diz o que ele faz e o que nunca faz. Dali em diante, vá tão fundo quanto a sua curiosidade levar. Ajudamos em cada passo.
+
+### 3. Seu dispositivo continua seu
+
+A função principal de um dispositivo funciona sem uma conta. Um projeto nunca cria um jeito de desligar ou bloquear, à distância, um dispositivo que vendeu, deu, emprestou ou alugou. Se um produto precisa da rede, o projeto diz exatamente para quê.
+
+### 4. Serviços essenciais são gratuitos e privados
+
+Serviços essenciais são gratuitos. Não pedem conta nem dados pessoais. Essencial é aquilo de que uma pessoa precisa para usar, entender, consertar, proteger ou deixar um produto. Isso inclui o código-fonte e a documentação, os downloads, as atualizações e os avisos de segurança, e a exportação dos seus próprios dados.
+
+### 5. Nenhuma venda nem compartilhamento de dados pessoais
+
+Nenhum serviço vende ou compartilha dados pessoais. Isso vale para serviços gratuitos e pagos, e vale para sempre. A telemetria (um produto informando como você o usa) fica desligada, a menos que você a ligue.
+
+### 6. Edições e serviços pagos são bem-vindos, com um piso
+
+A versão gratuita faz tudo o que uma pessoa precisa. Só funções que interessam apenas a organizações podem ser só pagas. Um projeto também pode vender hospedagem, operação e suporte.
+
+Um serviço só pode coletar dados pessoais com consentimento claro. O projeto pergunta antes e diz a finalidade. Se você recusar, nenhum serviço essencial é bloqueado.
+
+### 7. O que é aberto continua aberto
+
+O que um projeto liberou sob sua licença não é retirado. A versão básica gratuita continua gratuita.
+
+### 8. Siga as regras ou saia
+
+Um projeto que não quiser seguir estas regras deixa o Coletivo. Ele é retirado da lista de projetos membros. Mantém seu código, seu nome e sua renda. O aviso e os motivos continuam públicos.
+
+Se você vir um projeto quebrar uma promessa, conte para nós em hello@ayni-cmns.org. Você não precisa de conta no GitHub.
+
+### 9. As decisões são públicas, e com motivos
+
+Qualquer pessoa pode ler o que foi decidido e por quê.
+
+## 4. Onde estão os detalhes
+
+- O cartão e a lista de requisitos: [Projetos](PROJECTS.md), A lista de requisitos.
+- Dispositivos abertos: [Dispositivos abertos](OPEN-DEVICES.md).
+- Serviços gratuitos, consentimento e os seus dados: [Dados e privacidade](DATA-AND-PRIVACY.md).
+- Ganhar dinheiro e a regra "completo para indivíduos": [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
+- Licenças: [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
+- Quem é membro: [Canais oficiais](OFFICIAL.md), Projetos membros.
+- Sair ou ser convidado a sair: [Projetos](PROJECTS.md), Saída.
+- Como as decisões são tomadas: [Governança](GOVERNANCE.md). Palavras: [Glossário](GLOSSARY.md).
+
+## 5. O que ainda não podemos prometer
+
+Estamos só começando. Queremos ser honestos sobre a fase em que estamos.
+
+- Por enquanto o fundador lidera e tem a palavra final, em público. Conforme a comunidade crescer, as decisões serão compartilhadas. O interesse do próprio fundador está declarado em [Governança](GOVERNANCE.md), Interesses.
+- Respondemos assim que pudermos.
+- Ainda não decidimos todas as questões. Veja [Perguntas em aberto](OPEN-QUESTIONS.md). A sua opinião é bem-vinda.
+
+**Limites honestos.**
+
+- Não temos como obrigar um projeto a cumprir uma promessa depois que ele sai. Só podemos registrar em público que ele saiu, e por quê.
+- Não temos como impedir que alguém determinado copie um trabalho aberto. É isso que significa ser aberto.
+- Qualquer pessoa pode se passar por nós ou dizer que é membro. Confie apenas nos canais e na lista de [Canais oficiais](OFFICIAL.md).
+- Por enquanto, estas promessas dependem da palavra do fundador. O que mantém essa palavra honesta é o registro público e a sua liberdade de sair e de fazer um fork (tirar a sua própria cópia e seguir em frente).
+
+As promessas acima são firmes. O fundador se comprometeu a não enfraquecê-las. O que conta como enfraquecer, e como uma mudança é feita, está em [Governança](GOVERNANCE.md), Mudar estes documentos.
+
+Estas palavras vão mudar conforme os primeiros membros chegarem. Ficaríamos felizes em ter você ajudando a escrevê-las.
