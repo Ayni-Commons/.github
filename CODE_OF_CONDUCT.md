@@ -1,5 +1,6 @@
 # Code of Conduct
 Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
 A community agreement, written in plain words. It will grow with the people who join.
 
 We want everyone to feel welcome here. This code applies to every space of the Collective and its member projects. That means issues, pull requests, chats and events.
@@ -16,20 +17,20 @@ These are examples, not a full list. Use your judgement and ask if unsure.
 
 ## 2. Reporting
 
-Each project handles conduct in its own spaces. It tells conduct@ayni-cmns.org only when it needs help or the matter concerns the Collective.
-
 To report, write to a maintainer of the project where it happened. For the Collective's shared spaces, or about a project's maintainers, write to conduct@ayni-cmns.org.
+
+Each project handles conduct in its own spaces. It tells conduct@ayni-cmns.org only when it needs help or the matter concerns the Collective.
 
 A report made in bad faith, or as spam, can be closed with one line of reason. If it was public, the reason is public too.
 
-For now the founder reads reports sent to conduct@ayni-cmns.org. If a report is about the founder, the person may make it in public, or to a maintainer they trust. Finding a second, independent contact is one of the first roles the community wants to fill. See [Open questions](OPEN-QUESTIONS.md).
+For now the founder reads reports sent to conduct@ayni-cmns.org. If a report is about the founder, the person may make it in public, or to a maintainer they trust. A second, independent contact is one of the first roles the community wants to fill. See [Open questions](OPEN-QUESTIONS.md).
 
 A report about the founder made in public follows this code too: it is about behaviour and publishes no private information. The founder answers it in the same place, and takes no conduct step against the person for having made it.
 
 ## 3. Privacy and fairness
 
 - The reporter's name is not shared unless the reporter agrees.
-- Nobody may retaliate (punish or treat badly) against a person who reports in good faith. A report does not shield your own other behaviour.
+- Nobody may retaliate (punish or treat badly) against a person who reports in good faith. Making a report does not excuse the rest of your behaviour.
 - The person reported hears what they are said to have done, and may answer.
 - Reports are about behaviour, not about opinions.
 - Reports are handled with care for everyone involved.

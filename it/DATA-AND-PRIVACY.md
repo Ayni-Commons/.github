@@ -4,20 +4,20 @@ Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../DATA-AND-PRIVACY.md).
 
-Questo file è per ogni progetto membro e per ogni servizio del Collettivo. Ti dice cosa succede ai tuoi dati e cosa deve fare un progetto. Le promesse che ci stanno dietro sono in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md). I termini sono spiegati in [GLOSSARY.md](GLOSSARY.md).
+Questo file è per ogni progetto membro e per ogni servizio del Collettivo. Ti dice cosa succede ai tuoi dati e cosa deve fare un progetto. Le promesse che ci stanno dietro sono nel [Contratto sociale](SOCIAL-CONTRACT.md). I termini sono spiegati nel [Glossario](GLOSSARY.md).
 
 ## 1. Servizi essenziali
 
 1. Tutti possono usare i servizi essenziali gratuitamente. Non chiedono un account né dati personali.
-2. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o lasciare un prodotto:
+2. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o smettere di usare un prodotto:
    - sorgente e documentazione;
    - download;
    - aggiornamenti e avvisi di sicurezza;
    - esportazione dei propri dati.
 3. Un servizio essenziale non è mai a pagamento, mai dietro un login, e mai legato al consenso per qualcos'altro.
 4. Un progetto può conservare i dati tecnici di connessione, come dice la sezione 2, e nient'altro.
-5. Un test: se una persona non potesse usare, riparare, mettere in sicurezza o lasciare il prodotto senza quel servizio, allora è essenziale.
-6. Un servizio ospitato gestito dal progetto può chiedere un account. Il prodotto in sé, eseguito dal repository aperto, non ne ha mai bisogno.
+5. Un test: se una persona non potesse usare, riparare, mettere in sicurezza o smettere di usare il prodotto senza quel servizio, allora è essenziale.
+6. Un servizio online gestito dal progetto può chiedere un account. Il prodotto in sé, eseguito dal repository aperto, non ne ha mai bisogno.
 
 ## 2. Cosa non succede mai
 
@@ -26,7 +26,7 @@ In qualsiasi servizio, gratuito o a pagamento, un progetto membro non fa mai qua
 1. Vendere dati personali.
 2. Condividere dati personali.
 3. Basare pubblicità o profilazione sui dati degli utenti.
-4. Addestrare modelli sui dati degli utenti senza un opt-in separato.
+4. Addestrare modelli sui dati degli utenti senza un consenso separato.
 5. Fare del consenso una condizione per un servizio essenziale.
 
 I dati ricavati dai dati degli utenti, come un profilo, un punteggio, un elenco o un modello addestrato, seguono le stesse regole.
@@ -38,7 +38,7 @@ I dati ricavati dai dati degli utenti, come un profilo, un punteggio, un elenco 
 - **Incaricato**: un fornitore che lavora sui dati solo seguendo le istruzioni del progetto, per il progetto. Non può usare i dati per nessuno scopo suo. Un fornitore di hosting può esserlo. Dare dati a un incaricato non è condivisione. La nota sui dati nomina ogni incaricato (sezione 7). Un'azienda collegata al titolare del progetto non è mai un incaricato. Uno strumento che usa i dati per scopi propri non è un incaricato, comunque lo si chiami. Uno strumento di analisi d'uso, di pubblicità o di rapporti sugli arresti anomali può essere uno strumento di questo tipo. Questo vale anche per il sito web di un progetto.
 - **Telemetria**: qualsiasi dato che un prodotto invia sul suo uso o sul suo dispositivo senza che la persona lo chieda in quel momento.
 
-**Dati di connessione.** L'indirizzo da cui arriva una richiesta, e dati tecnici simili, si conservano al massimo 30 giorni. La nota sui dati può indicare un tempo più lungo, con il motivo.
+**Dati di connessione.** L'indirizzo da cui arriva una richiesta, e dati tecnici simili, si conservano per 30 giorni o meno, a meno che la nota sui dati non indichi un tempo più lungo e il motivo.
 
 ## 3. Consenso
 
@@ -51,7 +51,7 @@ Un servizio che non è essenziale può raccogliere dati personali solo con il co
 5. **Facile da ritirare.** Ritirarlo è facile quanto darlo. Non richiede più passaggi.
 6. **Chiesto una volta.** Un rifiuto va rispettato. La stessa domanda non viene riproposta a ogni avvio.
 
-Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rifiuta può comunque usare, riparare, mettere in sicurezza e lasciare il prodotto.
+Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rifiuta può comunque usare, riparare, mettere in sicurezza e smettere di usare il prodotto.
 
 ## 4. Telemetria
 
@@ -68,22 +68,22 @@ Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rif
 4. Esportazione e cancellazione sono gratuite.
 5. Quando un progetto lascia il Collettivo o chiude un servizio, gli utenti ricevono 90 giorni di preavviso e un modo per esportare e cancellare. Vedi [Progetti](PROJECTS.md), Uscire.
 6. Le promesse già fatte sui dati che un progetto detiene restano con quei dati.
-7. Un acquirente è una parte esterna. Se il progetto, o l'azienda che detiene i dati, cambia di mano, i dati non passano al nuovo titolare se non sono rispettate le regole sul consenso della sezione 3. Gli utenti vengono avvisati prima e possono prima esportare e cancellare.
+7. Un acquirente conta come parte esterna. Se il progetto, o l'azienda che detiene i dati, cambia proprietario, i dati non passano al nuovo titolare se non sono rispettate le regole sul consenso della sezione 3. Gli utenti vengono avvisati prima e possono prima esportare e cancellare.
 
 ## 6. Prima che parta un servizio che raccoglie dati
 
-Un servizio che raccoglie dati personali è un servizio che raccoglie dati. Prima che parta:
+Un «servizio che raccoglie dati» è un servizio che raccoglie dati personali. Prima che parta:
 
 1. La sua nota sui dati (sezione 7) è pubblicata.
 2. Resta aperta ai commenti pubblici per 14 giorni.
 3. Il titolare del progetto risponde ai commenti in pubblico.
 4. Se il servizio è del fondatore, il fondatore lo dice nell'avviso. Vedi [Governance](GOVERNANCE.md), Interessi.
 
-Un servizio che già funziona quando il suo progetto entra fa lo stesso, e non è elencato come progetto membro finché non l'ha fatto. I dati raccolti prima con altre condizioni sono indicati nella nota sui dati, e ogni condivisione cessa prima che il progetto venga elencato. Un cambiamento importante (nuovo tipo di dati, nuovo scopo, nuovo incaricato) ripete questa sezione.
+Un servizio che già funziona quando il suo progetto entra fa lo stesso, e il progetto non viene elencato finché non l'ha fatto. I dati raccolti prima con altre condizioni sono indicati nella nota sui dati, e ogni condivisione cessa prima che il progetto venga elencato. Un cambiamento importante (nuovo tipo di dati, nuovo scopo, nuovo incaricato) ripete questa sezione.
 
 ## 7. La nota sui dati
 
-Ogni progetto membro pubblica una nota sui dati. È breve, sta nel repository o nel sito del progetto ed ha un link dal README. Se il progetto non raccoglie nulla, la nota dice: «Questo progetto non raccoglie nulla.»
+Ogni progetto membro pubblica una nota sui dati. È breve, si trova nel repository o nel sito del progetto, e il README rimanda a essa. Se il progetto non raccoglie nulla, la nota dice: «Questo progetto non raccoglie nulla».
 
 Altrimenti è una piccola tabella.
 
@@ -97,7 +97,7 @@ Nella nota ci sono anche, in una riga ciascuno:
 - per quanto tempo si conservano i dati tecnici di connessione;
 - dove chiedere l'esportazione o la cancellazione.
 
-Il Collettivo pubblica una propria nota sui dati, per i suoi indirizzi di contatto, condotta e sicurezza e per il suo elenco delle donazioni.
+Il Collettivo pubblica una propria nota sui dati, per i suoi indirizzi di contatto, comportamento e sicurezza e per il suo elenco delle donazioni.
 
 ### Modello
 

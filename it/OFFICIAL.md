@@ -13,7 +13,7 @@ Ti diamo il benvenuto. Questo è l'unico elenco dei canali ufficiali del Collett
 | Organizzazione GitHub | Ayni-Commons |
 | Sito web | ayni-cmns.org |
 | Contatto generale | hello@ayni-cmns.org |
-| Segnalazioni di condotta | conduct@ayni-cmns.org |
+| Segnalazioni sul comportamento | conduct@ayni-cmns.org |
 | Segnalazioni di sicurezza | security@ayni-cmns.org |
 | Novità | Il sito web, ayni-cmns.org, e l'organizzazione GitHub |
 
@@ -47,12 +47,12 @@ Lavoro, beni e spese pagate direttamente:
 
 Le donazioni saranno elencate qui, con un ringraziamento, man mano che arrivano.
 
-## 4. Cerchiamo aiuto questa settimana
+## 4. Cerchiamo aiuto ora
 
 Non ti serve un account GitHub. Scrivi a hello@ayni-cmns.org.
 
-- Leggi il [Contratto Sociale](SOCIAL-CONTRACT.md) e dicci quali parole o frasi non sono chiare.
-- Traduci il Contratto Sociale nella tua lingua, e segnalalo come traduzione.
+- Leggi il [Contratto sociale](SOCIAL-CONTRACT.md) e dicci quali parole o frasi non sono chiare.
+- Traduci il Contratto sociale nella tua lingua, e segnalalo come traduzione.
 - Prova Reyin e annota cosa ti ha confuso.
 - Rispondi a una domanda in [Domande aperte](OPEN-QUESTIONS.md).
 

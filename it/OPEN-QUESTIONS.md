@@ -1,9 +1,10 @@
 # Domande aperte
 Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../OPEN-QUESTIONS.md).
 
-Sono cose che abbiamo deliberatamente lasciato indecise. Preferiamo chiedere che tirare a indovinare. Aspettano le prime persone che si uniranno, e le tue idee.
+Sono questioni che abbiamo scelto di non decidere ancora. Preferiamo chiedere che tirare a indovinare. Aspettano le prime persone che si uniranno, e le tue idee.
 
 Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repository `.github` dell'organizzazione o scrivi a hello@ayni-cmns.org. Non serve essere esperti, né saper programmare.
 
@@ -14,15 +15,15 @@ Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repos
 
 ## 2. Progetti e licenze
 
-- Come dovrebbe raccogliere la concessione di ogni contributore un progetto che vende licenze commerciali? Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze commerciali. Per ora ogni progetto pubblica il proprio testo.
-- Il proprietario di un dispositivo di sicurezza, come una chiave o una serratura, può installarci una propria versione compilata? Ogni progetto dice cosa permette, e perché. Vedi [Dispositivi aperti](OPEN-DEVICES.md), Cosa non fa mai un dispositivo. Questo è ancora aperto.
-- Dove passa esattamente il confine tra una persona e un'organizzazione: per esempio una famiglia, o un gruppo di amici che condividono un'installazione? Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro.
+- Un progetto che vende licenze commerciali come dovrebbe raccogliere la concessione di ogni contributore? Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze commerciali. Per ora ogni progetto pubblica il proprio testo.
+- Ogni dispositivo di sicurezza, come una chiave o una serratura, dovrebbe permettere al proprietario di installarci una propria versione compilata? Oggi ogni progetto dice nel livello 1 cosa permette, e perché. Vedi [Dispositivi aperti](OPEN-DEVICES.md), Cosa non fa mai un dispositivo.
+- Dove passa esattamente il confine tra una persona e un'organizzazione: per esempio una famiglia, o un gruppo di amici che condividono un'installazione? Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 - Come gestiamo i contributori minorenni? Questo è ancora aperto. Finché non decidiamo, se hai meno di 18 anni, per favore chiedi a un manutentore prima di inviare una modifica.
 
 ## 3. Persone e ruoli
 
-- Come può una segnalazione di condotta sul fondatore avere una via indipendente? Chi diventa il secondo contatto? Vedi [Codice di Condotta](CODE_OF_CONDUCT.md), Segnalare.
-- Chi diventa la persona di continuità? Vedi [Governance](GOVERNANCE.md), Continuità.
+- Come può una segnalazione sul comportamento del fondatore avere una via indipendente? Chi diventa il secondo contatto? Vedi [Codice di condotta](CODE_OF_CONDUCT.md), Segnalare.
+- Chi diventa la persona di riferimento per la continuità? Vedi [Governance](GOVERNANCE.md), Continuità.
 - Chi altro dovrebbe poter aiutare con le segnalazioni di sicurezza? Vedi [Sicurezza](SECURITY.md).
 
 ## 4. Governance
@@ -31,7 +32,7 @@ Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repos
 - Come si può sostituire il custode? Come si può fare ricorso contro una decisione del custode?
 - Cosa succede ai progetti fondatori e all'elenco dei progetti membri se il fondatore lascia il Collettivo?
 - Che peso hanno questi documenti? Li chiamiamo un accordo di comunità, e non è stato deciso altro.
-- I manutentori dei progetti del fondatore dovrebbero contare per la governance condivisa? Oggi contano, perché sono i primi progetti. Alcune persone conterebbero solo i progetti che il fondatore non possiede.
+- I manutentori dei progetti del fondatore dovrebbero essere conteggiati per la governance condivisa? Oggi lo sono, perché sono i primi progetti. Alcune persone conterebbero solo i progetti che il fondatore non possiede.
 
 ## 5. Lingua e diffusione
 
@@ -40,7 +41,7 @@ Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repos
 
 ## 6. Qualsiasi altra cosa
 
-- Cosa abbiamo lasciato fuori di proposito che secondo te conta? Dicci.
+- Cosa abbiamo lasciato fuori di proposito che secondo te conta? Diccelo.
 
 ## 7. Come risponderemo
 

@@ -3,7 +3,7 @@ Version 0.7 · Ayni Commons, in incubation · 2026-12-03
 
 A community agreement, written in plain words. It will grow with the people who join.
 
-This file is for every member project and every service of the Collective. It tells you what happens to your data, and what a project must do. The promises behind it are in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md). Terms are explained in [GLOSSARY.md](GLOSSARY.md).
+This file is for every member project and every service of the Collective. It tells you what happens to your data, and what a project must do. The promises behind it are in the [Social Contract](SOCIAL-CONTRACT.md). Terms are explained in the [Glossary](GLOSSARY.md).
 
 ## 1. Essential services
 
@@ -37,7 +37,7 @@ Data made from users' data, such as a profile, a score, a list or a trained mode
 - **Helper**: a provider that works on data only on the project's instructions, for the project. It may not use the data for anything of its own. A hosting provider can be one. Giving data to a helper is not sharing. The data note names every helper (section 7). A company related to the project owner is never a helper. A tool that uses the data for its own purposes is not a helper, whatever it is called. An analytics, advertising or crash-report tool can be such a tool. This covers a project's website too.
 - **Telemetry**: any data a product sends about its use or its device without the person asking for that at that moment.
 
-**Connection data.** The address a request comes from, and similar technical data, is kept at most 30 days. The data note may give a longer time, with the reason.
+**Connection data.** The address a request comes from, and similar technical data, is kept for 30 days or less, unless the data note gives a longer time and the reason.
 
 ## 3. Consent
 
@@ -78,7 +78,7 @@ A service that collects personal data is a data-collecting service. Before it st
 3. The project owner answers comments in public.
 4. If the service is the founder's own, the founder says so in the notice. See [Governance](GOVERNANCE.md), Interests.
 
-A service that already runs when its project joins does the same, and is not listed as a member project until it has. Data collected earlier under other terms is named in the data note, and any sharing stops before the project is listed. A big change (new kind of data, new purpose, new helper) repeats this section.
+A service that already runs when its project joins does the same, and the project is not listed until the service has done so. Data collected earlier under other terms is named in the data note, and any sharing stops before the project is listed. A big change (new kind of data, new purpose, new helper) repeats this section.
 
 ## 7. The data note
 

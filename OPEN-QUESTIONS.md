@@ -1,5 +1,6 @@
 # Open questions
 Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
 A community agreement, written in plain words. It will grow with the people who join.
 
 These are things we have deliberately not decided. We would rather ask than guess. They wait for the first people who join, and for your ideas.
@@ -14,7 +15,7 @@ If you can help with any of them, please open an issue in the organisation's `.g
 ## 2. Projects and licences
 
 - How should a project that sells commercial licences collect each contributor's grant? See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Commercial licences. For now each project publishes its own text.
-- Can the owner of a security device, such as a key or a lock, install their own build on it? Each project says what it allows, and why. See [Open devices](OPEN-DEVICES.md), What a device never does. This is still open.
+- Should every security device, such as a key or a lock, let its owner install their own build? Today each project says in layer 1 what it allows, and why. See [Open devices](OPEN-DEVICES.md), What a device never does.
 - Where exactly is the line between an individual and an organisation: for example a family, or a group of friends sharing one installation? See [Who owns what](OWNERSHIP.md), May a project earn money.
 - How do we handle contributors who are minors? This is still open. Until we decide, if you are under 18, please ask a maintainer before you send a change.
 

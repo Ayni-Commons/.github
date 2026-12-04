@@ -1,26 +1,27 @@
 # Social Contract
 Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
 A community agreement, written in plain words. It will grow with the people who join.
 
-Welcome. Read this first. It takes about five minutes. Other files link back here for the promises.
+Welcome. Read this before the other documents. It takes about five minutes. Other files link back here for the promises.
 
 ## 1. What membership tells you
 
 Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. We welcome people from every country and culture.
 
-A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. It is taken off the list if it stops. The card is a short section in the project's README. It shows who owns the project, what it costs, what is paid-only, what stays closed and what data it collects.
+A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. If it stops keeping them, it comes off the list. The card is a short section in the project's README. It shows who owns the project, what it costs, what is paid-only, what stays closed and what data it collects.
 
 To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim to be a member, so the list is what counts.
 
 Membership does not tell you more. We do not test or audit products. It says nothing about quality, safety or support. Today the check is public evidence that anyone can read and question. Membership is a public commitment that can be checked and ended. It is not a certificate.
 
-The community is open to you. Anyone can use, read, comment, contribute and propose a project. The rules are few and firm: these promises, the project checklist, the code of conduct, and decisions made in public.
+The community is open to you. Anyone can use, read, comment, contribute and propose a project. The rules are few and firm: these promises, the project checklist, the Code of Conduct, and decisions made in public.
 
 ## 2. Who we are and what we want
 
 The name comes from ayni, an Andean practice. When someone helps you, you return the help when others need it. We build on that idea.
 
-We also build on two more ideas. A global citizen is someone who takes part in a shared world beyond one country. A citizen developer is someone who is not a professional engineer and can still shape their own tools. You do not need to program to take part.
+Two more ideas guide us. A global citizen takes part in a shared world beyond one country. A citizen developer is not a professional engineer, and can still shape their own tools. You do not need to program to take part.
 
 We want you to be free to understand how the devices you use every day work, at the depth you choose. You can always look inside, and we help you get there. You can start using a product right away and learn more at your own pace. Everyone can use basic, essential services free of charge, without handing over or selling their personal data.
 

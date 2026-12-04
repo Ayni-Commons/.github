@@ -1,27 +1,28 @@
-# Contratto Sociale
+# Contratto sociale
 Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../SOCIAL-CONTRACT.md).
 
-Ti diamo il benvenuto. Leggi prima questo documento: ci vogliono circa cinque minuti. Gli altri file rimandano qui per le promesse.
+Ti diamo il benvenuto. Leggi questo documento prima degli altri: ci vogliono circa cinque minuti. Gli altri file rimandano qui per le promesse.
 
 ## 1. Cosa ti dice l'essere membro
 
-Ayni Commons è una casa per il software aperto e l'hardware aperto, e una comunità di persone che li creano e li usano. Diamo il benvenuto a persone di ogni paese e di ogni cultura.
+Ayni Commons è una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Diamo il benvenuto a persone di ogni paese e di ogni cultura.
 
-Un progetto presente nell'elenco dei progetti membri si è impegnato pubblicamente a rispettare le nove promesse qui sotto. Sulla sua scheda mostra come mantiene ciascuna. Se smette, viene tolto dall'elenco. La scheda è una breve sezione nel README del progetto. Mostra chi è il titolare del progetto, quanto costa, cosa è solo a pagamento, cosa resta chiuso e quali dati raccoglie.
+Un progetto presente nell'elenco dei progetti membri si è impegnato pubblicamente a rispettare le nove promesse qui sotto. Sulla sua scheda mostra come mantiene ciascuna. Se smette di mantenerle, viene tolto dall'elenco. La scheda è una breve sezione nel README del progetto. Mostra chi è il titolare del progetto, quanto costa, cosa è solo a pagamento, cosa resta chiuso e quali dati raccoglie.
 
 Per controllare, cerca il progetto in [Canali ufficiali](OFFICIAL.md), Progetti membri. Chiunque può dire di essere membro, quindi conta l'elenco.
 
 L'essere membro non ti dice altro. Non testiamo né verifichiamo i prodotti. Non dice nulla su qualità, sicurezza o assistenza. Oggi il controllo consiste in prove pubbliche che chiunque può leggere e mettere in discussione. Essere membro è un impegno pubblico che si può controllare e che può finire. Non è un certificato.
 
-La comunità è aperta a te. Chiunque può usare, leggere, commentare, contribuire e proporre un progetto. Le regole sono poche e ferme: queste promesse, la lista di controllo dei progetti, il Codice di Condotta e le decisioni prese in pubblico.
+La comunità è aperta a te. Chiunque può usare, leggere, commentare, contribuire e proporre un progetto. Le regole sono poche e ferme: queste promesse, la lista di controllo dei progetti, il Codice di condotta e le decisioni prese in pubblico.
 
 ## 2. Chi siamo e cosa vogliamo
 
-Il nome viene da ayni, una pratica andina. Quando qualcuno ti aiuta, tu restituisci l'aiuto quando gli altri ne hanno bisogno. Costruiamo su questa idea.
+Il nome viene da ayni, una pratica andina. Quando qualcuno ti aiuta, tu restituisci l'aiuto quando gli altri ne hanno bisogno. Su questa idea fondiamo il nostro lavoro.
 
-Costruiamo anche su altre due idee. Un cittadino globale è una persona che partecipa a un mondo condiviso, oltre i confini di un paese. Un cittadino sviluppatore è una persona che non fa l'ingegnere di professione e può comunque dare forma ai propri strumenti. Per partecipare non serve saper programmare.
+Ci ispiriamo anche ad altre due idee. Un cittadino del mondo partecipa a un mondo condiviso, oltre i confini di un paese. Un cittadino sviluppatore non fa l'ingegnere di professione e può comunque dare forma ai propri strumenti. Per partecipare non serve saper programmare.
 
 Vogliamo che tu abbia la libertà di capire come funzionano i dispositivi che usi ogni giorno, alla profondità che scegli tu. Puoi sempre guardarci dentro, e ti aiutiamo ad arrivarci. Puoi iniziare a usare subito un prodotto e imparare di più con i tuoi tempi. Tutti possono usare gratuitamente i servizi di base, quelli essenziali, senza consegnare né vendere i propri dati personali.
 
@@ -29,7 +30,7 @@ Vogliamo che tu abbia la libertà di capire come funzionano i dispositivi che us
 
 ### 1. Aperto
 
-Ogni progetto membro offre almeno una versione base che una persona può usare gratuitamente. Pubblica il sorgente (i piani da cui nasce il prodotto) con una licenza che permette a chiunque di studiarlo, modificarlo e condividerlo. Per l'hardware pubblica anche i file di progetto. Aggiunge guide, dai primi passi fino al dettaglio profondo. Dove un livello di dettaglio non è ancora scritto, il progetto lo dice.
+Ogni progetto membro offre almeno una versione base che una persona può usare gratuitamente. Pubblica il sorgente (le istruzioni da cui si costruisce il prodotto) con una licenza che permette a chiunque di studiarlo, modificarlo e condividerlo. Per l'hardware pubblica anche i file di progettazione. Aggiunge guide, dai primi passi fino al dettaglio profondo. Dove un livello di dettaglio non è ancora scritto, il progetto lo dice.
 
 ### 2. Chiaro dal primo giorno
 
@@ -37,11 +38,11 @@ Un prodotto è pronto da usare fin dalla prima pagina della sua guida. Quella pa
 
 ### 3. Il tuo dispositivo resta tuo
 
-Il compito principale di un dispositivo funziona senza un account. Un progetto non costruisce mai un modo per spegnere o bloccare a distanza un dispositivo che ha venduto, regalato, prestato o noleggiato. Se un prodotto ha bisogno della rete, il progetto dice esattamente per cosa.
+Il compito principale di un dispositivo si svolge senza account. Un progetto non costruisce mai un modo per spegnere o bloccare a distanza un dispositivo che ha venduto, regalato, prestato o noleggiato. Se un prodotto ha bisogno della rete, il progetto dice esattamente per cosa.
 
-### 4. I servizi essenziali sono gratuiti e privati
+### 4. I servizi essenziali sono gratuiti e rispettano la privacy
 
-I servizi essenziali sono gratuiti. Non chiedono un account né dati personali. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o lasciare un prodotto. Comprende sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
+I servizi essenziali sono gratuiti. Non chiedono un account né dati personali. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o smettere di usare un prodotto. Comprende sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
 
 ### 5. Nessuna vendita né condivisione dei dati personali
 
@@ -49,7 +50,7 @@ Nessun servizio vende o condivide dati personali. Vale per i servizi gratuiti e 
 
 ### 6. Le edizioni e i servizi a pagamento sono benvenuti, con un minimo garantito
 
-La versione gratuita fa tutto ciò che serve a una persona. Solo le funzioni che interessano soltanto alle organizzazioni possono essere solo a pagamento. Un progetto può anche vendere hosting, gestione e assistenza.
+La versione gratuita fa tutto ciò che serve a una persona. Solo le funzioni che servono esclusivamente alle organizzazioni possono essere riservate alla versione a pagamento. Un progetto può anche vendere hosting, gestione e assistenza.
 
 Un servizio può raccogliere dati personali solo con un consenso chiaro. Il progetto lo chiede prima e indica lo scopo. Se rifiuti, nessun servizio essenziale viene bloccato.
 
@@ -61,7 +62,7 @@ Ciò che un progetto ha rilasciato con la sua licenza non viene ritirato. La ver
 
 Un progetto che non vuole seguire queste regole lascia il Collettivo. Viene tolto dall'elenco dei progetti membri. Tiene il suo codice, il suo nome e le sue entrate. L'avviso e le sue motivazioni restano pubblici.
 
-Se vedi un progetto rompere una promessa, per favore scrivici a hello@ayni-cmns.org. Non ti serve un account GitHub.
+Se vedi un progetto che non mantiene una promessa, per favore scrivici a hello@ayni-cmns.org. Non ti serve un account GitHub.
 
 ### 9. Le decisioni si prendono in pubblico, con le motivazioni
 
@@ -72,7 +73,7 @@ Chiunque può leggere cosa è stato deciso e perché.
 - La scheda e la lista di controllo: [Progetti](PROJECTS.md), La lista di controllo.
 - Dispositivi aperti: [Dispositivi aperti](OPEN-DEVICES.md).
 - Servizi gratuiti, consenso e i tuoi dati: [Dati e privacy](DATA-AND-PRIVACY.md).
-- Guadagnare e la regola «completa per le persone»: [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro.
+- Guadagnare e la regola «completa per le persone»: [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 - Licenze: [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
 - Chi è membro: [Canali ufficiali](OFFICIAL.md), Progetti membri.
 - Uscire o essere invitati a uscire: [Progetti](PROJECTS.md), Uscire.

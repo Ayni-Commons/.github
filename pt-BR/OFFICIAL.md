@@ -1,5 +1,6 @@
 # Canais oficiais
 Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../OFFICIAL.md).
 
@@ -18,11 +19,11 @@ Boas-vindas. Esta é a única lista dos canais oficiais do Coletivo, dos projeto
 
 Tudo o que não está listado aqui não é o Ayni Commons. Hoje o Coletivo não recebe dinheiro, e ninguém pode fazer isso em seu nome; páginas de doação que pagam a uma pessoa valem apenas para o projeto dessa própria pessoa. O Coletivo nunca pede dinheiro por mensagem privada e nunca envia um link de pagamento. Se você vir um, escreva para hello@ayni-cmns.org.
 
-O fundador mantém cada canal acima para o Coletivo, não para uso particular. Veja [Governança](GOVERNANCE.md), O fundador como guardião.
+O fundador guarda cada canal acima para o Coletivo, e não para uso particular. Veja [Governança](GOVERNANCE.md), O fundador como guardião.
 
 ## 2. Necessidades em aberto
 
-Contas que um apoiador pode pagar. Você paga direto ao fornecedor, na conta do próprio Coletivo lá, nunca a uma pessoa. Depois escreva para hello@ayni-cmns.org, para que a doação possa ser listada na seção 3. Para bens, pergunte antes em hello@ayni-cmns.org.
+Contas que um apoiador pode pagar. Você paga diretamente ao fornecedor, na conta que o Coletivo tem nesse fornecedor, nunca a uma pessoa. Depois escreva para hello@ayni-cmns.org, para que a doação possa ser listada na seção 3. Para materiais e equipamentos, pergunte antes em hello@ayni-cmns.org.
 
 | O quê | Fornecedor | Cerca de quanto | Quando |
 |---|---|---|---|
@@ -32,10 +33,10 @@ As necessidades em aberto serão listadas aqui quando as tivermos.
 
 ## 3. Doações recebidas
 
-Trabalho, bens e contas pagas diretamente:
+Trabalho, materiais e equipamentos, e contas pagas diretamente:
 
 - O fundador mantém esta lista e decide como as doações são usadas, em público.
-- Quem doa e prefere é listado como "um apoiador". A lista não mostra nenhum dado privado de quem doa.
+- Quem preferir aparece apenas como "um apoiador". A lista não mostra nenhum dado privado de quem doa.
 - Para uma conta, "O quê" diz para que ela serviu, como "nome de domínio, um ano", com o valor. Você pode comparar com o seu próprio recibo.
 - O fundador não usa uma doação para fins pessoais. Uma conta do Coletivo é uma conta de trabalho compartilhado, como o domínio e a hospedagem dos documentos.
 - Quando as doações em dinheiro começarem, elas são acrescentadas aqui, com o intermediário nomeado.
@@ -46,7 +47,7 @@ Trabalho, bens e contas pagas diretamente:
 
 As doações serão listadas aqui, com agradecimento, conforme chegarem.
 
-## 4. Ajuda necessária esta semana
+## 4. Ajuda necessária agora
 
 Você não precisa de conta no GitHub. Escreva para hello@ayni-cmns.org.
 

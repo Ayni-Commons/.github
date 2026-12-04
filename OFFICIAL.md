@@ -22,7 +22,7 @@ The founder holds each place above for the Collective, not for private use. See 
 
 ## 2. Open needs
 
-Bills a supporter may pay. You pay the provider straight, on the Collective's own account there, never a person. Then tell hello@ayni-cmns.org, so the gift can be listed in section 3. For goods, ask first at hello@ayni-cmns.org.
+Bills a supporter may pay. You pay the provider directly, on the Collective's own account there, never a person. Then tell hello@ayni-cmns.org, so the gift can be listed in section 3. For goods, ask first at hello@ayni-cmns.org.
 
 | What | Provider | About how much | When |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Work, goods and bills paid directly:
 
 Gifts will be listed here, with thanks, as they arrive.
 
-## 4. Help wanted this week
+## 4. Help wanted now
 
 You do not need a GitHub account. Write to hello@ayni-cmns.org.
 

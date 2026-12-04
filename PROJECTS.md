@@ -17,7 +17,7 @@ A community agreement, written in plain words. It will grow with the people who 
 
 **What you get:** a home, a link, shared documents, and a young community that you can help shape. Not sure your project fits? Open an issue titled "Question: does my project fit?" first. Asking costs nothing, and we are glad to help.
 
-To send a change to a project you need none of this. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. This file is for people who propose or run a project. The rules behind the table are in [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privacy](DATA-AND-PRIVACY.md); and [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences and Closed parts. Words are in [GLOSSARY.md](GLOSSARY.md). The promises are in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+To send a change to a project you need none of this. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. This file is for people who propose or run a project. The rules behind the table are in [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privacy](DATA-AND-PRIVACY.md); and [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences and Closed parts. Words are in the [Glossary](GLOSSARY.md). The promises are in the [Social Contract](SOCIAL-CONTRACT.md).
 
 ## 1. Joining
 
@@ -39,7 +39,7 @@ A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true 
 4. **Essential services need no account**, no email and no form. See [Data and privacy](DATA-AND-PRIVACY.md), Essential services.
 5. **Complete for individuals.** The free version does everything an individual needs; only functions that matter just to organisations are paid-only, and the free version never shrinks. See [Who owns what](OWNERSHIP.md), May a project earn money.
 6. **A contribution guide.** See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing.
-7. **The code of conduct.** See [Code of conduct](CODE_OF_CONDUCT.md).
+7. **The Code of Conduct.** See [Code of Conduct](CODE_OF_CONDUCT.md).
 8. **A way to report security problems.** See [Security](SECURITY.md).
 9. **Honest labels, and closed parts of three kinds only:** third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service. None is needed by the free version. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
 
@@ -98,7 +98,7 @@ The checks on the founder's power are: the notice is public, the reasons are pub
 
 **By notice, or when asked to leave.** A project that did not fix a problem (section 4) leaves in the same way. It keeps its code, its name and its income. It only leaves the list. The founder does not take a project's repository, its name or its income, and does not remove a project in secret.
 
-What was released under an open licence stays open. See [Social contract](SOCIAL-CONTRACT.md), Open stays open.
+What was released under an open licence stays open. See [Social Contract](SOCIAL-CONTRACT.md), Open stays open.
 
 If a project leaves, the list says so, with the date. The record of the decision stays public.
 

@@ -1,5 +1,6 @@
 # Projetos
 Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../PROJECTS.md).
 
@@ -7,7 +8,7 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 
 | Você pode | Você não pode |
 |---|---|
-| Vender edições pagas com funções que só organizações precisam, além de hospedagem e suporte | Vender como função só paga algo de que um indivíduo precise, nem passar uma função gratuita para uma edição paga |
+| Vender edições pagas com funções de que só organizações precisam, além de hospedagem e suporte | Vender como exclusivo da versão paga algo de que um indivíduo precise, nem passar uma função gratuita para uma edição paga |
 | Manter fechado, com um rótulo: peças de terceiros sem substituto aberto, funções de edição paga voltadas só a organizações e o código privado de um serviço hospedado pago | Manter fechado qualquer coisa de que a versão gratuita precise |
 | Pedir uma conta em um serviço hospedado opcional | Pedir cadastro, e-mail ou formulário antes de downloads, atualizações ou documentação |
 | Coletar dados, pedindo o consentimento antes | Ligar a análise de uso por padrão, ou repassar dados a uma empresa de publicidade ou de análise |
@@ -17,7 +18,7 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 
 **O que você recebe:** um lugar, um link, documentos compartilhados e uma comunidade jovem que você pode ajudar a moldar. Não tem certeza de que o seu projeto se encaixa? Abra antes uma issue com o título "Pergunta: meu projeto se encaixa?". Perguntar não custa nada, e teremos prazer em ajudar.
 
-Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir. Este arquivo é para quem propõe ou conduz um projeto. As regras por trás da tabela estão em [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; em [Dados e privacidade](DATA-AND-PRIVACY.md); e em [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças e Partes fechadas. As palavras estão em [GLOSSARY.md](GLOSSARY.md). As promessas estão em [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir. Este arquivo é para quem propõe ou conduz um projeto. As regras por trás da tabela estão em [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; em [Dados e privacidade](DATA-AND-PRIVACY.md); e em [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças e Partes fechadas. As palavras estão no [Glossário](GLOSSARY.md). As promessas estão no [Contrato Social](SOCIAL-CONTRACT.md).
 
 ## 1. Entrada
 
@@ -27,7 +28,7 @@ Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [L
 4. Depois, o fundador decide, em público, com motivos. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido. Um projeto que quer só visibilidade não é.
 5. Os projetos do próprio fundador são projetos fundadores. São projetos membros como quaisquer outros: mesma lista de requisitos, mesmo teste prático, mesmos avisos. A lista declara o interesse do fundador. Veja [Governança](GOVERNANCE.md), Interesses.
 6. Concorrer com um projeto do fundador, ou com a edição ou o serviço pago dele, nunca é motivo para recusar, advertir ou remover um projeto. Quando um projeto de fato concorre, o fundador diz isso na decisão.
-7. Um projeto pode entrar sem mudar de repositório. Ele fica na conta do seu dono e o Coletivo o lista por link. Um projeto que não quer depender do fundador entra assim. Se um projeto passar para dentro da organização, o dono do projeto mantém acesso de administrador a ele.
+7. Um projeto pode entrar sem transferir o seu repositório. Ele fica na conta do seu dono, e o Coletivo põe na lista um link para ele. Um projeto que não quer depender do fundador entra assim. Se um projeto for transferido para a organização, o dono do projeto mantém acesso de administrador a ele.
 
 ## 2. A lista de requisitos
 
@@ -37,7 +38,7 @@ Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já 
 2. **Um README** que diz o que o produto faz e o que nunca faz.
 3. **Uma nota de dados, e nada que conste da lista do que nunca acontece.** Nenhuma venda nem compartilhamento de dados pessoais. Análise de uso e telemetria ficam desligadas por padrão. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), O que nunca acontece e A nota de dados.
 4. **Serviços essenciais não pedem conta**, nem e-mail, nem formulário. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Serviços essenciais.
-5. **Completo para indivíduos.** A versão gratuita faz tudo de que um indivíduo precisa; só funções que interessam apenas a organizações são só pagas, e a versão gratuita nunca encolhe. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
+5. **Completo para indivíduos.** A versão gratuita faz tudo de que um indivíduo precisa; só as funções que interessam apenas a organizações ficam exclusivas da versão paga, e a versão gratuita nunca encolhe. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 6. **Um guia de contribuição.** Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir.
 7. **O Código de Conduta.** Veja [Código de Conduta](CODE_OF_CONDUCT.md).
 8. **Um jeito de relatar problemas de segurança.** Veja [Segurança](SECURITY.md).
@@ -81,24 +82,24 @@ Qualquer pessoa pode apontar que um projeto não cumpre a lista de requisitos. Q
 2. **Aviso público por escrito.** Se a conversa não resolveu, o fundador lê a reclamação. Se uma regra não está sendo cumprida, o fundador publica um aviso em público. Ele cita o item da lista de requisitos ou a promessa em questão e diz por quê. Declara qualquer interesse que o fundador tenha, como concorrer com os projetos do próprio fundador. O projeto tem 30 dias para corrigir. Ele continua listado, e a lista tem um link para o aviso. O projeto pode responder em público, e o fundador responde antes de decidir se foi corrigido. Se nenhuma regra foi quebrada, o fundador encerra a reclamação em público, com motivos. Uma reclamação que repete uma já decidida é encerrada com um link.
 3. **Saída.** Se o problema continuar depois de 30 dias, o projeto deixa o Coletivo (seção 5).
 
-**Dano urgente aos usuários.** O fundador pode retirar o projeto da lista de projetos membros na hora e explicar o motivo em público. Exemplos: dados pessoais sendo vendidos ou vazados, uma atualização que impede os usuários de acessar o produto, um produto vendido como projeto membro que não é o projeto que entrou. O fundador nomeia o dano e quem está em risco. A retirada dura no máximo 30 dias. Até lá, o fundador publica o aviso comum ou devolve o projeto à lista de projetos membros. Isso nunca toca o repositório, o acesso a ele ou o seu conteúdo.
+**Dano urgente aos usuários.** O fundador pode retirar o projeto da lista de projetos membros na hora e explicar o motivo em público. Exemplos: dados pessoais sendo vendidos ou vazados, uma atualização que impede os usuários de acessar o produto, um produto vendido como projeto membro que não é o projeto que entrou. O fundador nomeia o dano e quem está em risco. A retirada dura no máximo 30 dias. Até lá, o fundador publica o aviso comum ou devolve o projeto à lista de projetos membros. A retirada nunca afeta o repositório, o acesso a ele ou o seu conteúdo.
 
 **Mudança de dono.** Uma mudança de dono do projeto, inclusive a venda da empresa que é dona do projeto, é anunciada em público antes de acontecer. O novo dono confirma a lista de requisitos em público em até 30 dias. Até lá, a lista marca o projeto como "troca de dono em andamento". Quanto aos dados, o comprador é uma parte externa. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
 
-Os limites ao poder do fundador são: o aviso é público, os motivos são públicos, e o projeto pode sair com seu código e seu nome. Veja [Governança](GOVERNANCE.md), O fundador como guardião. Como recorrer de uma decisão ainda está em aberto. Se o problema está num projeto do próprio fundador, o aviso diz isso e o fundador pede comentários públicos antes de agir. Um teste prático reprovado vale até ser corrigido. [Perguntas em aberto](OPEN-QUESTIONS.md) lista o que ainda está em aberto.
+Os limites ao poder do fundador são: o aviso é público, os motivos são públicos, e o projeto pode sair com seu código e seu nome. Veja [Governança](GOVERNANCE.md), O fundador como guardião. Como recorrer de uma decisão ainda está em aberto. Se o problema está num projeto do próprio fundador, o aviso diz isso e o fundador pede comentários públicos antes de agir. Uma reprovação no teste prático continua valendo até que o problema seja corrigido. [Perguntas em aberto](OPEN-QUESTIONS.md) lista o que ainda está em aberto.
 
 ## 5. Saída
 
 **Por escolha.** Um projeto pode sair a qualquer momento.
 
-1. O dono do projeto tira o repositório da organização. Um projeto que nunca se mudou para dentro é simplesmente retirado da lista. A pedido, o fundador transfere o repositório para a conta do próprio dono. O fundador nunca o apaga, nunca fica com ele e nunca o retém.
+1. O dono do projeto tira o repositório da organização. Um projeto que nunca foi transferido para a organização é simplesmente retirado da lista. A pedido, o fundador transfere o repositório para a conta do próprio dono. O fundador nunca o apaga, nunca fica com ele e nunca o retém.
 2. A lista registra que o projeto saiu, com a data, e tem um link para os motivos. Um projeto que saiu deixa de dizer que é um projeto membro. É na lista que os leitores devem confiar.
-3. Os usuários de qualquer serviço recebem 90 dias de aviso e um jeito de exportar e excluir seus dados. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
+3. Os usuários de qualquer serviço recebem aviso com 90 dias de antecedência e um jeito de exportar e excluir seus dados. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
 4. As promessas já feitas sobre os dados que o projeto guarda ficam com esses dados. Se a nota de dados dizia "nunca vendidos", continua assim depois que o projeto sai.
 
-**Por aviso, ou quando pedem para sair.** Um projeto que não corrigiu um problema (seção 4) sai do mesmo modo. Ele mantém seu código, seu nome e sua renda. Só sai da lista. O fundador não toma o repositório, o nome nem a renda de um projeto, e não remove um projeto em segredo.
+**Por aviso, ou quando é convidado a sair.** Um projeto que não corrigiu um problema (seção 4) sai do mesmo modo. Ele mantém seu código, seu nome e sua renda. Só sai da lista. O fundador não toma o repositório, o nome nem a renda de um projeto, e não remove um projeto em segredo.
 
-O que foi liberado sob uma licença aberta continua aberto. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
+O que foi publicado sob uma licença aberta continua aberto. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
 
 Se um projeto sai, a lista diz isso, com a data. O registro da decisão continua público.
 

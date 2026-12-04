@@ -20,13 +20,13 @@ Grazie di aiutarci a tenere al sicuro le persone. Questo file dice come segnalar
 1. Rispondiamo appena possiamo.
 2. Ti diciamo cosa decidiamo, e perché.
 3. Risolviamo il problema, poi lo comunichiamo agli utenti con un avviso pubblico.
-4. Ti citiamo nell'avviso, se vuoi. Dicci come vuoi essere nominato, o che non vuoi nessuna citazione.
+4. Ti citiamo nell'avviso, se vuoi. Dicci con quale nome vuoi comparire, o che non vuoi nessuna citazione.
 5. Le correzioni e gli avvisi di sicurezza sono gratuiti e aperti a tutti. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Servizi essenziali.
-6. Una segnalazione fatta in buona fede non è mai un motivo per trattarti male. Non protegge altri comportamenti. Vedi [Codice di Condotta](CODE_OF_CONDUCT.md).
+6. Una segnalazione fatta in buona fede non è mai un motivo per trattarti male. Non mette al riparo dalle conseguenze di altri comportamenti. Vedi [Codice di condotta](CODE_OF_CONDUCT.md).
 
 ## 3. Oggi e domani
 
-Per ora le segnalazioni le legge il fondatore. Se la segnalazione riguarda il lavoro del fondatore, dillo. Trovare un secondo contatto indipendente è uno dei primi ruoli che la comunità vuole coprire. Vedi [Domande aperte](OPEN-QUESTIONS.md).
+Per ora le segnalazioni le legge il fondatore. Se la segnalazione riguarda il lavoro del fondatore, dillo. Un secondo contatto indipendente è uno dei primi ruoli che la comunità vuole coprire. Vedi [Domande aperte](OPEN-QUESTIONS.md).
 
 ## 4. Modello per un progetto
 
