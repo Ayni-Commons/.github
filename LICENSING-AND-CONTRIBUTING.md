@@ -77,9 +77,9 @@ A member project may have a closed part in only three cases:
 2. A function of a paid edition that matters just to organisations. See [Who owns what](OWNERSHIP.md), May a project earn money.
 3. The private code of a hosted paid service, such as billing.
 
-Code that a chip's maker fixes inside the chip when it makes the chip is not counted as a closed part when all of these are true: it is the maker's own code; the project does not write it, order it, load it, update it or ship it in its own program; and the project cannot replace it. Anything the project puts on a chip or builds into its own program is a closed part of case 1, for example a maker's radio program, start-up program or library. The Closed parts line of the card names each chip that holds code fixed inside it, and its maker.
+Code that a chip's maker fixes inside the chip when it makes the chip is not counted as a closed part if all of these are true: it is the maker's own code; the project does not write it, order it, load it, update it or ship it in its own program; and the project cannot replace it. Anything the project puts on a chip or builds into its own program is a closed part of case 1, for example a maker's radio program, start-up program or library. The Closed parts line of the card names each chip that holds code fixed inside it, and its maker.
 
-The free version never needs a closed part. Code that the free version needs is never closed. Each closed part:
+The free version never needs a closed part made by the project, its owner or a company related to them. Code of their own that the free version needs is never closed. Each closed part:
 
 1. Is **labelled** in the README: what it is, who made it, why it is closed.
 2. Is named in the build steps, with the place where it goes. It is not hidden.

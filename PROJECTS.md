@@ -8,7 +8,7 @@ A community agreement, written in plain words. It will grow with the people who 
 | You can | You cannot |
 |---|---|
 | Sell paid editions with functions only organisations need, and hosting and support | Sell as paid-only anything an individual needs, or move a free function to a paid edition |
-| Keep closed, with a label: third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service | Keep closed anything the free version needs |
+| Keep closed, with a label: third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service | Keep closed anything made by you, or by a company related to you, that the free version needs |
 | Ask for an account in an optional hosted service | Ask for a sign-up, an email or a form before downloads, updates or documentation |
 | Collect data with consent asked first | Turn analytics on by default, or pass data to an advertising or analytics company |
 | Use a permissive, copyleft or non-commercial licence, and say which | Use a licence that only lets people read the source |
@@ -43,11 +43,11 @@ A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true 
 6. **A contribution guide.** See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing.
 7. **The Code of Conduct.** See [Code of Conduct](CODE_OF_CONDUCT.md).
 8. **A way to report security problems.** See [Security](SECURITY.md).
-9. **Honest labels, and closed parts of three kinds only:** third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service. None is needed by the free version. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+9. **Honest labels, and closed parts of three kinds only:** third-party pieces with no open replacement, organisation-only functions of a paid edition, and the private code of a hosted paid service. The free version never needs a closed part made by the project. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
 
 ### The project card
 
-Every member project has a card: a short statement that a person who is not technical can read. The full card is in a file named `AYNI-COMMONS.md` at the top of the repository. Under it come the nine checklist items, each with a link, as the evidence behind the card. The README has a section named "Ayni Commons" with the card in brief, in one paragraph that links to the full card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself, but a date may move at most twice; a third move is a problem in the sense of section 4. A gap with no date and no plan is a problem in the sense of section 4.
+Every member project has a card: a short statement that a person who is not technical can read. The full card is in a file named `AYNI-COMMONS.md` at the top of the repository. Under it come the nine checklist items, each with a link, as the evidence behind the card. The README has a section named "Ayni Commons" with the card in brief, in a few lines that link to the full card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself, but a date may move at most twice; a third move is a problem in the sense of section 4. A gap with no date and no plan is a problem in the sense of section 4.
 
 ```
 **Ayni Commons card: <project name>.** <What it is, in one sentence.> Member since <month and year>.
@@ -57,10 +57,10 @@ Every member project has a card: a short statement that a person who is not tech
 - **Openness:** <Open source / Open core / Source published, non-commercial>. <One sentence.>
 - **Licence:** <kind · identifier>. <Which part each licence covers.>
 - **Free version:** <what it holds>
-- **Paid parts:** <Yes / Planned / No>. <What is sold.>
+- **Paid parts:** <None / None today / Only and the parts>. <What it is, by name.> <Planned: the parts (a name).>
 - **Only in the paid version:** <each function by name, or "Nothing.">
-- **Closed parts:** <Yes / Planned / No>. <What is closed, who made it and why.> <Each chip with code fixed inside it, and its maker.>
-- **Collects your data:** <Yes / Planned / No>. <When and what, with a link to the data note.>
+- **Closed parts:** <None / None today / Only and the parts>. <What it is.> <Planned: the parts (a name).> <Who made each part and why it is closed; for another maker's piece that the product needs, what stops working without it.> <Not counted: code that the maker fixed inside each chip, with the chip and its maker.>
+- **Collects your data:** <Nothing / Nothing today / Only and the parts>. <What is kept and what for, with a link to the data note.> <Planned: the parts (a name).>
 - **Device or software:** <A device / Software>. <For a device, a link to what it does and what it never does.>
 - **How to contribute:** <How to send a change; any agreement; any commercial licence.>
 - **Report a problem:** <Where; and where for security problems.>
@@ -74,12 +74,16 @@ The paragraph in the README:
 
 ```
 **Member project of Ayni Commons.** State: <state>. Owner: <owner>.
-Openness: <kind>. Licence: <kind · identifier>.
-Paid parts: <yes / planned / no> · Closed parts: <yes / planned / no> · Collects your data: <yes / planned / no>.
+Openness: <kind>. The other two kinds: <the other two>. Licence: <kind · identifier>.
+
+- Paid parts: <head> (<what it is>). <Planned: the parts (a name).>
+- Closed parts: <head> (<what it is>). <Planned: the parts (a name).>
+- Collects your data: <head> (<what it is>). <Planned: the parts (a name).>
+
 [Read the full card](AYNI-COMMONS.md). The project's own public promise, not a certificate.
 ```
 
-**Openness.** The project picks its kind of openness, and its answer words, by the rules below. A wrong kind or word makes the card wrong, which is a problem in the sense of section 4. There are three kinds. Take the first that is true:
+**Openness.** The project picks its kind of openness, and its answers, by the rules below. A wrong kind or answer makes the card wrong, which is a problem in the sense of section 4. There are three kinds. Take the first that is true:
 
 1. The source of the free version (the program, or a device's design files) is under a non-commercial licence, in whole or in part: **Source published, non-commercial**, or in short "Non-commercial use only". The source is published. Anyone may use, study, change and share it, but not sell it or use it commercially without the owner's agreement. This is not open source.
 2. The project has, or has announced, a closed part of its own, or a paid function that only organisations need: **Open core**. The version for individuals is open source and complete. Some parts of the project's own are, or will be, paid or closed, within the limits in [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts. If all of these are only announced, the card says "Open core · parts for organisations planned".
@@ -87,26 +91,49 @@ Paid parts: <yes / planned / no> · Closed parts: <yes / planned / no> · Collec
 
 A closed part made by someone else (not the project owner or a company related to it), a paid service that only runs the free version, and a commercial licence sold beside the project's licence do not change the kind. The lines of the card show them. The three kinds are not grades: each says in which way a project is open.
 
-**Answer words.** Paid parts, Closed parts and Collects your data start with one of three words:
+**Answers.** Paid parts, Closed parts and Collects your data each answer in up to three short lines:
 
-- **Yes**: it exists today.
-- **Planned**: it does not exist today, and the project has announced it.
-- **No**: it does not exist, and nothing of the kind is announced.
+1. **The head**, in bold, from the closed set below: the word for none, or "Only" and the parts that are true, in the order of the table, joined by "and" (for data, by "or").
+2. **What it is**, in the project's own words, in 60 characters or fewer. For data: what is kept, and what for. It may be left out when the head needs no name, such as "None".
+3. **Planned:** when something is announced and does not exist yet, the announced parts and a short name in brackets. Beside something that exists today, it starts "Planned too:".
 
-What is announced is "planned", never "no". When "yes" and "planned" are both true, the word is "yes", and the sentence names both. One is enough for "yes": a single thing on sale or on offer; a single part without published source that the project ships or loads, someone else's included, except code inside a chip (below); anything kept about a person in any part of the project, such as an optional service, an account or the record of a sale.
+| Cell | None, and nothing announced | None today, something announced | Parts, after "Only" |
+|---|---|---|---|
+| Paid parts | None | None today | the device itself; optional extras; a commercial licence; parts for organisations |
+| Closed parts | None | None today | another maker's piece; code in paid parts |
+| Collects your data | Nothing | Nothing today | if you turn it on; with an account; when you buy. Or, alone: "Only connection data" |
+
+The cases named below are those of [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+
+- **The device itself**: the project sells the device, ready-made or as a kit. The plans stay free.
+- **Optional extras**: something a person may want and never needs, such as the project running, hosting or supporting the free version for a fee.
+- **A commercial licence**: the code is also sold under a commercial licence, and the licence line names it.
+- **Parts for organisations**: a paid edition, function, tool or service that only organisations need.
+- **Another maker's piece**: a closed part of case 1, made by someone else, that the project ships or loads. If the product needs it, the full card says what stops working without it.
+- **Code in paid parts**: closed code of the project's own, of case 2 or 3.
+- **Connection data**: the one thing kept is technical connection data. See [Data and privacy](DATA-AND-PRIVACY.md), What never happens.
+- **If you turn it on**: an optional function, or telemetry, sends data. It is off until the person turns it on, and it asks first.
+- **With an account**: an optional hosted service keeps data about the people who sign up.
+- **When you buy**: the record of a sale.
+
+The head and what it is speak of today. A single one counts: a single thing on sale or on offer; a single part without published source that the project ships or loads, someone else's included, except code inside a chip (below); anything kept about a person in any part of the project. What is announced is never left out: a head with "today" always has its "Planned" line, and an announced part is never "None". "None" under Closed parts stands alone only when no chip of the product holds code fixed inside it by its maker; otherwise "Not counted:" names each such chip and its maker. "Nothing" means the data note says "This project collects nothing." "Only" is true because the rules of membership allow nothing else; a project that cannot truthfully say "only" has a problem in the sense of section 4. In running text the head is in lower case and what it is stands in brackets: "Closed parts: only another maker's piece (the radio program, by the chip's maker)."
 
 **Licence.** One line: the kind of licence in one word, then the licence's name with its version. Examples: "Permissive · MIT or Apache-2.0", "Copyleft · AGPL-3.0-or-later and CERN-OHL-S-2.0". A commercial licence sold beside it is named at the end: "; also a commercial licence".
 
-**Code inside a chip.** Code that a chip's maker fixes inside the chip when it makes the chip is not counted as a closed part when all of these are true: it is the maker's own code; the project does not write it, order it, load it, update it or ship it in its own program; and the project cannot replace it. Anything the project puts on a chip or builds into its own program is a closed part of case 1, for example a maker's radio program, start-up program or library. The Closed parts line of the card names each chip that holds code fixed inside it, and its maker. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+**Code inside a chip.** Code that a chip's maker fixes inside the chip when it makes the chip is not counted as a closed part if all of these are true: it is the maker's own code; the project does not write it, order it, load it, update it or ship it in its own program; and the project cannot replace it. Anything the project puts on a chip or builds into its own program is a closed part of case 1, for example a maker's radio program, start-up program or library. The Closed parts line of the card names each chip that holds code fixed inside it, and its maker. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
 
-**Shorter forms.** A shorter form of the card, such as the paragraph in the README, keeps the owner, the kind of openness, the licence line, the three answer words and the line about the public promise. It links to the full card, and never says anything the full card does not.
+**Shorter forms.** A shorter form of the card, such as the paragraph in the README, keeps the owner, the kind of openness with the other two kinds, the licence line, the three answers (the head, what it is and any Planned line) and the line about the public promise. It links to the full card, and never says anything the full card does not.
 
 An invented example of the paragraph, for Vereda, a walking app:
 
 ```
 **Member project of Ayni Commons.** State: released. Owner: Vereda, a company of five people.
-Openness: source published, non-commercial. Licence: Non-commercial · PolyForm-Noncommercial-1.0.0; also a commercial licence.
-Paid parts: yes · Closed parts: yes · Collects your data: yes.
+Openness: source published, non-commercial. The other two kinds: open source, open core. Licence: Non-commercial · PolyForm-Noncommercial-1.0.0; also a commercial licence.
+
+- Paid parts: only a commercial licence and parts for organisations (Vereda Clubs: routes and member lists for walking clubs).
+- Closed parts: only code in paid parts (the code of Vereda Clubs and its payment code).
+- Collects your data: only with an account (your email address and your walks, for the free backup).
+
 [Read the full card](AYNI-COMMONS.md). The project's own public promise, not a certificate.
 ```
 
@@ -173,7 +200,7 @@ Checklist (section 2): tick each item, or say what is missing and by when.
 
 Six questions. A "yes" to 1, 3, 4, 5 or 6 is not allowed: fix it first (see the table).
 1. Does a paid edition or service hold a function that an individual needs, or one that used to be free?
-2. Is any part closed? If yes: who wrote it, what it does, why it is closed.
+2. Is any part closed? If yes: who wrote it, what it does, why it is closed, and what stops working without it.
 3. Do downloads, updates or documentation need an account, an email or a form?
 4. Are analytics, telemetry or crash reports on before the user says yes?
 5. Does any outside company get users' data and use it for its own purposes?

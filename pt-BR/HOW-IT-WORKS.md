@@ -16,14 +16,14 @@ Ana compra uma pequena estação meteorológica de hardware aberto chamada Nimbo
 Cartão Ayni Commons: estação meteorológica Nimbo (um exemplo inventado). Uma pequena estação meteorológica para a sua casa. Membro desde janeiro de 2027.
 
 Dono: Nimbo Makers, um grupo de três voluntários.
-Estado: Lançado. Você já pode montar uma.
+Estado: Lançado. Você já pode montar uma, ou comprar uma pronta.
 Abertura: Código aberto. Tudo o que o projeto faz é publicado. Uma parte, do fabricante do chip, é fechada.
 Licença: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. A primeira cobre os arquivos de design (hardware aberto): as versões modificadas precisam continuar abertas. A segunda cobre o programa (código aberto): qualquer pessoa pode reutilizá-lo. Guias: CC-BY-SA-4.0, livres para compartilhar e modificar.
 Versão gratuita: os arquivos de design para montar uma, o programa que roda nela e os guias.
-Partes pagas: Sim. Um mapa online opcional, operado pelo projeto, com mensalidade.
+Partes pagas: Só o próprio dispositivo e extras opcionais. Estações prontas; um mapa online, com mensalidade.
 Só na versão paga: Nada. O programa do mapa também é publicado; você paga para o projeto operá-lo.
-Partes fechadas: Sim. Uma parte: o programa de rádio que o projeto carrega no chip, escrito pelo fabricante do chip. O código-fonte dele não é publicado e não existe um aberto.
-Coleta seus dados: Sim. Só se você ligar o mapa, e ele pergunta antes. A estação sozinha não coleta nada.
+Partes fechadas: Só uma peça de outro fabricante. O programa de rádio, do fabricante do chip. O projeto o carrega no chip. O código-fonte dele não é publicado e não existe um aberto. Sem ele a estação continua medindo, mas não consegue enviar as leituras.
+Coleta seus dados: Só se você ativar. As leituras da estação e o lugar dela, para o mapa. Ele pergunta antes. A estação sozinha não coleta nada.
 Dispositivo ou programa: Um dispositivo. Funciona sem conta. Ninguém consegue desligá-la à distância.
 Como contribuir: Qualquer pessoa pode enviar uma mudança. Quem está começando é bem-vindo.
 Relatar um problema: a página de problemas do projeto. Problemas de segurança: em privado, como diz a página de segurança.
@@ -91,9 +91,9 @@ O projeto do Diego faz um produto inventado, um painel de sensores. A versão gr
 
 ```
 Abertura: Open core.
-Partes pagas: Sim. A edição Empresa.
+Partes pagas: Só partes para organizações. A edição Empresa.
 Só na versão paga: login corporativo (SAML: um único login para todas as ferramentas de uma empresa).
-Partes fechadas: Sim. O código do login corporativo, rotulado "parte fechada: edição paga".
+Partes fechadas: Só código das partes pagas. O código do login corporativo, rotulado "parte fechada: edição paga".
 ```
 
 Uma pessoa em casa não perde nada ficando na versão gratuita. As correções de segurança e a exportação de dados chegam a ela no mesmo dia. Essa é a regra "completo para indivíduos". Diego também pode vender hospedagem e suporte.

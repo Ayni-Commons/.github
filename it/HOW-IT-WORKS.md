@@ -16,14 +16,14 @@ Ana compra una piccola stazione meteo con hardware aperto, che si chiama Nimbo. 
 Scheda Ayni Commons: stazione meteo Nimbo (un esempio inventato). Una piccola stazione meteo per casa tua. Membro da gennaio 2027.
 
 Titolare: Nimbo Makers, un gruppo di tre volontari.
-Stato: Disponibile. Puoi già costruirne una.
+Stato: Disponibile. Puoi già costruirne una, o comprarne una già pronta.
 Apertura: Open source. Il progetto pubblica tutto. Una parte, del produttore del chip, è chiusa.
 Licenza: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. La prima copre i file di progettazione (hardware aperto): le versioni modificate devono restare aperte. La seconda copre il programma (open source): chiunque può riutilizzarlo. Guide: CC-BY-SA-4.0, libere da condividere e modificare.
 Versione gratuita: i file di progettazione per costruirne una, il programma che la fa funzionare e le guide.
-Parti a pagamento: Sì. Una mappa online facoltativa, gestita dal progetto, con canone mensile.
+Parti a pagamento: Solo il dispositivo stesso e extra facoltativi. Stazioni già pronte; una mappa online, con canone mensile.
 Solo nella versione a pagamento: Niente. Anche il programma della mappa è pubblicato; paghi perché il progetto la gestisca.
-Parti chiuse: Sì. Una parte: il programma radio che il progetto carica sul chip, scritto dal produttore del chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto.
-Raccoglie i tuoi dati: Sì. Solo se attivi la mappa, e te lo chiede prima. La stazione da sola non raccoglie nulla.
+Parti chiuse: Solo un pezzo di un altro produttore. Il programma radio, del produttore del chip. Il progetto lo carica sul chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto. Senza di esso la stazione misura ancora, ma non può inviare le letture.
+Raccoglie i tuoi dati: Solo se lo attivi. Le letture della stazione e il suo luogo, per la mappa. Te lo chiede prima. La stazione da sola non raccoglie nulla.
 Dispositivo o programma: Un dispositivo. Funziona senza account. Nessuno può spegnerla a distanza.
 Come contribuire: Chiunque può proporre una modifica. Chi è alle prime armi è benvenuto.
 Segnala un problema: la pagina dei problemi del progetto. Problemi di sicurezza: in privato, come dice la pagina sulla sicurezza.
@@ -91,9 +91,9 @@ Il progetto di Diego realizza un prodotto inventato, una dashboard per sensori. 
 
 ```
 Apertura: Open core.
-Parti a pagamento: Sì. L'edizione Company.
+Parti a pagamento: Solo parti per le organizzazioni. L'edizione Company.
 Solo nella versione a pagamento: single sign-on aziendale (SAML: un unico accesso per tutti gli strumenti di un'azienda).
-Parti chiuse: Sì. Il codice del single sign-on aziendale, etichettato "parte chiusa: edizione a pagamento".
+Parti chiuse: Solo codice delle parti a pagamento. Il codice del single sign-on aziendale, etichettato "parte chiusa: edizione a pagamento".
 ```
 
 Una persona a casa non perde nulla restando sulla versione gratuita. Le correzioni di sicurezza e l'esportazione dei dati le arrivano lo stesso giorno. Questa è la regola «completa per le persone». Diego può anche vendere hosting e assistenza.

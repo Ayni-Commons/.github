@@ -15,6 +15,7 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Ayni Commons, o Coletivo**: uma casa para software e hardware abertos, e uma comunidade de quem os cria e os usa. É formado pelo fundador, pelos projetos membros e pelas pessoas que participam dos seus canais oficiais. Usar ou fazer um fork destes documentos não torna ninguém parte dele.
 - **Cartão do projeto**: o cartão curto de um projeto membro, completo no seu repositório e resumido no seu README. Ele diz o que é o projeto, quem é o dono, o seu estado, de que maneira ele é aberto, a licença, o que é pago, o que continua fechado, quais dados são coletados, se é um dispositivo ou um programa, como contribuir e onde relatar um problema. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Cidadão global**: uma pessoa que participa de um mundo compartilhado, além das fronteiras de um país.
+- **Código das partes pagas**: uma resposta em Partes fechadas no cartão do projeto: código fechado do próprio projeto, em uma edição paga para organizações ou em um serviço hospedado pago. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Código-fonte**: as instruções a partir das quais um produto é feito. Para software, o texto do programa. Para hardware, os arquivos de design.
 - **Commit**: uma mudança salva nos arquivos de um projeto, com uma nota curta sobre o que mudou.
 - **Compartilhamento**: deixar que alguém que não seja o dono do projeto tenha ou use dados pessoais, por dinheiro, por um favor ou de graça. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
@@ -25,6 +26,7 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Dono do projeto**: a pessoa ou o grupo que controla o repositório de um projeto e decide por ele. Se for uma empresa ou um grupo, o README o nomeia e diz quem o controla. O projeto pertence a ele, que fica com o que o projeto ganha.
 - **Edição ou serviço pago**: qualquer coisa que um projeto ou o seu dono cobre em relação ao produto. Isso inclui edições pagas, hospedagem, assinaturas, chaves de licença, aplicativos, complementos e suporte.
 - **Enfraquecer uma promessa**: veja [Governança](GOVERNANCE.md), Mudar estes documentos.
+- **Extras opcionais**: uma resposta em Partes pagas no cartão do projeto: algo pago que uma pessoa pode querer e de que nunca precisa. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Firmware**: o programa gravado dentro de um dispositivo.
 - **Fork**: a sua própria cópia de um projeto, para que você possa seguir em frente sem o original.
 - **Função principal**: toda função que a camada 1 (`WHAT-IT-DOES.md`), o README ou as páginas de venda dizem que um dispositivo faz, exceto funções que por natureza precisam do servidor de outra pessoa, como enviar mensagem a outra pessoa.
@@ -43,6 +45,8 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos. No cartão do projeto, é um dos três tipos de abertura: algumas partes do próprio projeto são, ou serão, pagas ou fechadas, dentro das regras sobre partes fechadas. Veja Abertura.
 - **Opt-in**: algo que fica desligado até que você escolha ligá-lo.
 - **Parte fechada**: uma peça de um produto cujo código-fonte não é publicado. Só três tipos são permitidos, cada um com um rótulo. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas. O código fixado dentro de um chip pelo fabricante não conta, nas condições dadas lá.
+- **Partes para organizações**: uma resposta em Partes pagas no cartão do projeto: uma edição, função, ferramenta ou serviço pago de que só organizações precisam. Veja [Projetos](PROJECTS.md), O cartão do projeto.
+- **Peça de outro fabricante**: uma resposta em Partes fechadas no cartão do projeto: uma parte fechada feita por outra pessoa, sem substituto aberto. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Projeto fundador**: um projeto membro que pertence ao fundador ou é controlado por ele. Ele cumpre todas as regras de um projeto membro, e o interesse do fundador é listado ao lado dele.
 - **Projeto membro**: um projeto que foi admitido e cumpre as regras. Ele pode dizer que é um projeto membro do Ayni Commons. Um projeto fundador é um.
 - **Pull request**: uma mensagem que diz "por favor, incorpore a minha mudança ao seu projeto". Um mantenedor a lê antes de ela ser incorporada.

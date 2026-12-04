@@ -78,9 +78,9 @@ Un progetto membro può avere una parte chiusa solo in tre casi:
 2. Una funzione di un'edizione a pagamento che interessa soltanto alle organizzazioni. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 3. Il codice privato di un servizio online a pagamento, come la fatturazione.
 
-Il codice che il produttore di un chip fissa dentro il chip quando lo fabbrica non conta come parte chiusa quando tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore.
+Il codice che il produttore di un chip fissa dentro il chip nel fabbricarlo non conta come parte chiusa se tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore.
 
-La versione gratuita non ha mai bisogno di una parte chiusa. Il codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
+La versione gratuita non ha mai bisogno di una parte chiusa fatta dal progetto, dal suo titolare o da un'azienda collegata a loro. Il loro codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
 
 1. È **etichettata** nel README: cos'è, chi l'ha fatta, perché è chiusa.
 2. È nominata nei passaggi di compilazione, con il posto dove va. Non è nascosta.

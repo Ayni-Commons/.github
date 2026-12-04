@@ -9,7 +9,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 | Puoi | Non puoi |
 |---|---|
 | Vendere edizioni a pagamento con funzioni che servono solo alle organizzazioni, più hosting e assistenza | Rendere disponibile solo a pagamento qualcosa che serve a una persona, o spostare una funzione gratuita in un'edizione a pagamento |
-| Tenere chiuso, con un'etichetta: pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio online a pagamento | Tenere chiuso qualsiasi cosa serva alla versione gratuita |
+| Tenere chiuso, con un'etichetta: pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio online a pagamento | Tenere chiuso qualsiasi cosa fatta da te, o da un'azienda collegata a te, che serva alla versione gratuita |
 | Chiedere un account in un servizio online facoltativo | Chiedere una registrazione, un'e-mail o un modulo prima di download, aggiornamenti o documentazione |
 | Raccogliere dati chiedendo prima il consenso | Attivare l'analisi d'uso per impostazione predefinita, o passare dati a un'azienda di pubblicità o di analisi d'uso |
 | Usare una licenza permissiva, copyleft o non commerciale, dicendo quale | Usare una licenza che permette solo di leggere il sorgente |
@@ -44,11 +44,11 @@ Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 so
 6. **Una guida ai contributi.** Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire.
 7. **Il Codice di condotta.** Vedi [Codice di condotta](CODE_OF_CONDUCT.md).
 8. **Un modo per segnalare i problemi di sicurezza.** Vedi [Sicurezza](SECURITY.md).
-9. **Etichette oneste, e parti chiuse solo di tre tipi:** pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio online a pagamento. Nessuna di queste serve alla versione gratuita. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+9. **Etichette oneste, e parti chiuse solo di tre tipi:** pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio online a pagamento. La versione gratuita non ha mai bisogno di una parte chiusa fatta dal progetto. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
 
 ### La scheda del progetto
 
-Ogni progetto membro ha una scheda: una breve dichiarazione che anche una persona non tecnica può leggere. La scheda completa si trova in un file chiamato `AYNI-COMMONS.md`, in cima al repository. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Il README ha una sezione chiamata «Ayni Commons» con la scheda in breve, in un paragrafo che rimanda alla scheda completa. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte; un terzo spostamento è un problema nel senso della sezione 4. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
+Ogni progetto membro ha una scheda: una breve dichiarazione che anche una persona non tecnica può leggere. La scheda completa si trova in un file chiamato `AYNI-COMMONS.md`, in cima al repository. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Il README ha una sezione chiamata «Ayni Commons» con la scheda in breve, in poche righe che rimandano alla scheda completa. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte; un terzo spostamento è un problema nel senso della sezione 4. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
 
 ```
 **Scheda Ayni Commons: <nome del progetto>.** <Che cos'è, in una frase.> Membro da <mese e anno>.
@@ -58,10 +58,10 @@ Ogni progetto membro ha una scheda: una breve dichiarazione che anche una person
 - **Apertura:** <Open source / Open core / Sorgente pubblicato, non commerciale>. <Una frase.>
 - **Licenza:** <tipo · identificativo>. <Quale parte copre ciascuna licenza.>
 - **Versione gratuita:** <cosa contiene>
-- **Parti a pagamento:** <Sì / In programma / No>. <Cosa si vende.>
+- **Parti a pagamento:** <Nessuna / Nessuna oggi / Solo e le parti>. <Che cos'è, per nome.> <In programma: le parti (un nome).>
 - **Solo nella versione a pagamento:** <ogni funzione per nome, oppure «Niente.»>
-- **Parti chiuse:** <Sì / In programma / No>. <Cosa è chiuso, chi l'ha fatto e perché.> <Ogni chip con codice fissato al suo interno, e il suo produttore.>
-- **Raccoglie i tuoi dati:** <Sì / In programma / No>. <Quando e cosa, con un link alla nota sui dati.>
+- **Parti chiuse:** <Nessuna / Nessuna oggi / Solo e le parti>. <Che cos'è.> <In programma: le parti (un nome).> <Chi ha fatto ogni parte e perché è chiusa; per un pezzo di un altro produttore che serve al prodotto, cosa smette di funzionare senza di esso.> <Non conta: codice che il produttore ha fissato dentro ogni chip, con il chip e il suo produttore.>
+- **Raccoglie i tuoi dati:** <Nulla / Nulla oggi / Solo e le parti>. <Cosa si conserva e a che scopo, con un link alla nota sui dati.> <In programma: le parti (un nome).>
 - **Dispositivo o programma:** <Un dispositivo / Un programma>. <Per un dispositivo, un link a cosa fa e cosa non fa mai.>
 - **Come contribuire:** <Come proporre una modifica; eventuali accordi; eventuale licenza commerciale.>
 - **Segnala un problema:** <Dove; e dove per i problemi di sicurezza.>
@@ -75,12 +75,16 @@ Il paragrafo nel README:
 
 ```
 **Progetto membro di Ayni Commons.** Stato: <stato>. Titolare: <titolare>.
-Apertura: <tipo>. Licenza: <tipo · identificativo>.
-Parti a pagamento: <sì / in programma / no> · Parti chiuse: <sì / in programma / no> · Raccoglie i tuoi dati: <sì / in programma / no>.
+Apertura: <tipo>. Gli altri due tipi: <gli altri due>. Licenza: <tipo · identificativo>.
+
+- Parti a pagamento: <inizio> (<che cos'è>). <In programma: le parti (un nome).>
+- Parti chiuse: <inizio> (<che cos'è>). <In programma: le parti (un nome).>
+- Raccoglie i tuoi dati: <inizio> (<che cos'è>). <In programma: le parti (un nome).>
+
 [Leggi la scheda completa](AYNI-COMMONS.md). Promessa pubblica del progetto stesso, non un certificato.
 ```
 
-**Apertura.** Il progetto sceglie il suo tipo di apertura, e le sue parole di risposta, con le regole qui sotto. Un tipo o una parola sbagliati rendono sbagliata la scheda, e questo è un problema nel senso della sezione 4. Ci sono tre tipi. Vale il primo che è vero:
+**Apertura.** Il progetto sceglie il suo tipo di apertura, e le sue risposte, con le regole qui sotto. Un tipo o una risposta sbagliati rendono sbagliata la scheda, e questo è un problema nel senso della sezione 4. Ci sono tre tipi. Vale il primo che è vero:
 
 1. Il sorgente della versione gratuita (il programma, o i file di progettazione di un dispositivo) ha una licenza non commerciale, in tutto o in parte: **Sorgente pubblicato, non commerciale**, in breve «Solo uso non commerciale». Il sorgente è pubblicato. Chiunque può usarlo, studiarlo, modificarlo e condividerlo, ma non venderlo né usarlo commercialmente senza l'accordo del titolare. Non è open source.
 2. Il progetto ha, o ha annunciato, una parte chiusa propria, o una funzione a pagamento che serve solo alle organizzazioni: **Open core**. La versione per le persone è open source e completa. Alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse, nei limiti di [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse. Se sono tutte solo annunciate, la scheda dice «Open core · parti per le organizzazioni in programma».
@@ -88,26 +92,49 @@ Parti a pagamento: <sì / in programma / no> · Parti chiuse: <sì / in programm
 
 Una parte chiusa fatta da altri (non dal titolare del progetto né da un'azienda collegata), un servizio a pagamento che si limita a far funzionare la versione gratuita e una licenza commerciale venduta accanto a quella del progetto non cambiano il tipo. Le righe della scheda li mostrano. I tre tipi non sono voti: ognuno dice in che modo un progetto è aperto.
 
-**Parole di risposta.** Parti a pagamento, Parti chiuse e Raccoglie i tuoi dati iniziano con una di tre parole:
+**Risposte.** Parti a pagamento, Parti chiuse e Raccoglie i tuoi dati rispondono, ciascuna, in tre righe brevi al massimo:
 
-- **Sì**: esiste oggi.
-- **In programma**: oggi non esiste, e il progetto l'ha annunciato.
-- **No**: non esiste, e non è annunciato niente del genere.
+1. **L'inizio**, in grassetto, dall'insieme chiuso qui sotto: la parola per nessuna, oppure «Solo» e le parti vere, nell'ordine della tabella, unite da «e» (per i dati, da «o»).
+2. **Che cos'è**, con le parole del progetto stesso, in 60 caratteri o meno. Per i dati: cosa si conserva, e a che scopo. Si può omettere quando l'inizio non ha bisogno di un nome, come «Nessuna».
+3. **In programma:** quando qualcosa è annunciato e non esiste ancora, le parti annunciate e un nome breve tra parentesi. Accanto a qualcosa che esiste già oggi, inizia con «In programma anche:».
 
-Ciò che è annunciato è «in programma», mai «no». Quando valgono sia «sì» sia «in programma», la parola è «sì», e la frase li nomina entrambi. Ne basta uno per «sì»: una sola cosa in vendita o offerta; una sola parte senza sorgente pubblicato che il progetto distribuisce o carica, anche di altri, tranne il codice dentro un chip (più sotto); qualsiasi dato conservato su una persona in qualsiasi parte del progetto, come un servizio facoltativo, un account o la registrazione di una vendita.
+| Riga | Nessuna, e niente annunciato | Nessuna oggi, qualcosa annunciato | Parti, dopo «Solo» |
+|---|---|---|---|
+| Parti a pagamento | Nessuna | Nessuna oggi | il dispositivo stesso; extra facoltativi; una licenza commerciale; parti per le organizzazioni |
+| Parti chiuse | Nessuna | Nessuna oggi | un pezzo di un altro produttore; codice delle parti a pagamento |
+| Raccoglie i tuoi dati | Nulla | Nulla oggi | se lo attivi; con un account; quando compri. Oppure, da solo: «Solo dati di connessione» |
+
+I casi citati qui sotto sono quelli di [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+
+- **Il dispositivo stesso**: il progetto vende il dispositivo, già pronto o in kit. I progetti per costruirlo restano gratuiti.
+- **Extra facoltativi**: qualcosa che una persona può volere e di cui non ha mai bisogno, come il progetto che gestisce, ospita o assiste la versione gratuita a pagamento.
+- **Una licenza commerciale**: il codice è venduto anche con una licenza commerciale, e la riga della licenza la nomina.
+- **Parti per le organizzazioni**: un'edizione, una funzione, uno strumento o un servizio a pagamento che serve solo alle organizzazioni.
+- **Un pezzo di un altro produttore**: una parte chiusa del caso 1, fatta da qualcun altro, che il progetto distribuisce o carica. Se il prodotto ne ha bisogno, la scheda completa dice cosa smette di funzionare senza di esso.
+- **Codice delle parti a pagamento**: codice chiuso proprio del progetto, del caso 2 o 3.
+- **Dati di connessione**: l'unica cosa conservata sono i dati tecnici di connessione. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Cosa non succede mai.
+- **Se lo attivi**: una funzione facoltativa, o la telemetria, invia dati. Resta disattivata finché la persona non la attiva, e chiede prima.
+- **Con un account**: un servizio online facoltativo conserva dati sulle persone che si iscrivono.
+- **Quando compri**: la registrazione di una vendita.
+
+L'inizio e il che cos'è parlano di oggi. Ne basta uno: una sola cosa in vendita o offerta; una sola parte senza sorgente pubblicato che il progetto distribuisce o carica, anche di altri, tranne il codice dentro un chip (più sotto); qualsiasi dato conservato su una persona in qualsiasi parte del progetto. Ciò che è annunciato non resta mai fuori: un inizio con «oggi» ha sempre la sua riga «In programma», e una parte annunciata non è mai «Nessuna». «Nessuna» in Parti chiuse sta da sola solo quando nessun chip del prodotto contiene codice fissato al suo interno dal produttore; altrimenti «Non conta:» nomina ciascuno di quei chip e il suo produttore. «Nulla» vuol dire che la nota sui dati dice «Questo progetto non raccoglie nulla». «Solo» è vero perché le regole per essere membri non permettono altro; un progetto che non può dire «solo» con verità ha un problema nel senso della sezione 4. In un testo continuo l'inizio va in minuscolo e il che cos'è sta tra parentesi: «Parti chiuse: solo un pezzo di un altro produttore (il programma radio, del produttore del chip)».
 
 **Licenza.** Una riga: il tipo di licenza in una parola, poi il nome della licenza con la sua versione. Esempi: «Permissiva · MIT o Apache-2.0», «Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0». Una licenza commerciale venduta accanto è indicata alla fine: «; anche una licenza commerciale».
 
-**Codice dentro un chip.** Il codice che il produttore di un chip fissa dentro il chip quando lo fabbrica non conta come parte chiusa quando tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+**Codice dentro un chip.** Il codice che il produttore di un chip fissa dentro il chip nel fabbricarlo non conta come parte chiusa se tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
 
-**Forme più brevi.** Una forma più breve della scheda, come il paragrafo nel README, mantiene il titolare, il tipo di apertura, la riga della licenza, le tre parole di risposta e la riga sulla promessa pubblica. Rimanda alla scheda completa e non dice mai nulla che la scheda completa non dica.
+**Forme più brevi.** Una forma più breve della scheda, come il paragrafo nel README, mantiene il titolare, il tipo di apertura con gli altri due tipi, la riga della licenza, le tre risposte (l'inizio, che cos'è e l'eventuale riga In programma) e la riga sulla promessa pubblica. Rimanda alla scheda completa e non dice mai nulla che la scheda completa non dica.
 
 Un esempio inventato del paragrafo, per Vereda, un'app per camminate:
 
 ```
 **Progetto membro di Ayni Commons.** Stato: disponibile. Titolare: Vereda, un'azienda di cinque persone.
-Apertura: sorgente pubblicato, non commerciale. Licenza: Non commerciale · PolyForm-Noncommercial-1.0.0; anche una licenza commerciale.
-Parti a pagamento: sì · Parti chiuse: sì · Raccoglie i tuoi dati: sì.
+Apertura: sorgente pubblicato, non commerciale. Gli altri due tipi: open source, open core. Licenza: Non commerciale · PolyForm-Noncommercial-1.0.0; anche una licenza commerciale.
+
+- Parti a pagamento: solo una licenza commerciale e parti per le organizzazioni (Vereda Club: percorsi ed elenchi dei soci per gruppi).
+- Parti chiuse: solo codice delle parti a pagamento (il codice di Vereda Club e il suo codice dei pagamenti).
+- Raccoglie i tuoi dati: solo con un account (la tua email e le tue camminate, per la copia gratuita).
+
 [Leggi la scheda completa](AYNI-COMMONS.md). Promessa pubblica del progetto stesso, non un certificato.
 ```
 
@@ -174,7 +201,7 @@ Lista di controllo (sezione 2): spunta ogni voce, oppure di' cosa manca ed entro
 
 Sei domande. Un "sì" alle domande 1, 3, 4, 5 o 6 non è ammesso: prima correggi (vedi la tabella).
 1. Un'edizione o un servizio a pagamento contiene una funzione che serve a una persona, o una che prima era gratuita?
-2. Qualche parte è chiusa? Se sì: chi l'ha scritta, cosa fa, perché è chiusa.
+2. Qualche parte è chiusa? Se sì: chi l'ha scritta, cosa fa, perché è chiusa, e cosa smette di funzionare senza di essa.
 3. Download, aggiornamenti o documentazione richiedono un account, un'e-mail o un modulo?
 4. L'analisi d'uso, la telemetria o i rapporti sugli arresti anomali sono attivi prima che l'utente dica di sì?
 5. Qualche azienda esterna riceve i dati degli utenti e li usa per i propri scopi?

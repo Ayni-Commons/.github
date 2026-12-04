@@ -15,14 +15,14 @@ Ana buys a small open-hardware weather station called Nimbo. Nimbo is invented f
 Ayni Commons card: Nimbo weather station (an invented example). A small weather station for your home. Member since January 2027.
 
 Owner: Nimbo Makers, a group of three volunteers.
-State: Released. You can build one today.
+State: Released. You can build one, or buy one ready-made, today.
 Openness: Open source. All the project makes is published. One part, by the chip's maker, is closed.
 Licence: Copyleft · CERN-OHL-S-2.0 and Permissive · MIT. The first covers the design files (open hardware): changed versions must stay open. The second covers the program (open source): anyone may reuse it. Guides: CC-BY-SA-4.0, free to share and change.
 Free version: the design files to build one, the program that runs it and the guides.
-Paid parts: Yes. An optional online map run by the project, with a monthly fee.
+Paid parts: Only the device itself and optional extras. Ready-made stations; an online map, with a monthly fee.
 Only in the paid version: Nothing. The map's program is published too; you pay for the project to run it.
-Closed parts: Yes. One part: the radio program that the project loads onto the chip, written by the chip's maker. Its source is not published and no open one exists.
-Collects your data: Yes. Only if you turn on the map, and it asks first. The station alone collects nothing.
+Closed parts: Only another maker's piece. The radio program, by the chip's maker. The project loads it onto the chip. Its source is not published and no open one exists. Without it the station still measures, but cannot send its readings.
+Collects your data: Only if you turn it on. The station's readings and its place, for the map. It asks first. The station alone collects nothing.
 Device or software: A device. It works without an account. Nobody can switch it off from a distance.
 How to contribute: Anyone can send a change. First-timers are welcome.
 Report a problem: the project's page for problems. Security problems: privately, as its security page says.
@@ -90,9 +90,9 @@ Diego's project makes an invented product, a sensor dashboard. Its free version 
 
 ```
 Openness: Open core.
-Paid parts: Yes. The Company edition.
+Paid parts: Only parts for organisations. The Company edition.
 Only in the paid version: company sign-on (SAML: one login for all of a company's tools).
-Closed parts: Yes. The company sign-on code, labelled "closed part: paid edition".
+Closed parts: Only code in paid parts. The company sign-on code, labelled "closed part: paid edition".
 ```
 
 A person at home loses nothing by staying on the free version. Security fixes and data export reach it the same day. This is the rule "complete for individuals". Diego may also sell hosting and support.

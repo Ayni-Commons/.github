@@ -9,7 +9,7 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 | Você pode | Você não pode |
 |---|---|
 | Vender edições pagas com funções de que só organizações precisam, além de hospedagem e suporte | Vender como exclusivo da versão paga algo de que um indivíduo precise, nem passar uma função gratuita para uma edição paga |
-| Manter fechado, com um rótulo: peças de terceiros sem substituto aberto, funções de edição paga voltadas só a organizações e o código privado de um serviço hospedado pago | Manter fechado qualquer coisa de que a versão gratuita precise |
+| Manter fechado, com um rótulo: peças de terceiros sem substituto aberto, funções de edição paga voltadas só a organizações e o código privado de um serviço hospedado pago | Manter fechado qualquer coisa feita por você, ou por uma empresa ligada a você, de que a versão gratuita precise |
 | Pedir uma conta em um serviço hospedado opcional | Pedir cadastro, e-mail ou formulário antes de downloads, atualizações ou documentação |
 | Coletar dados, pedindo o consentimento antes | Ligar a análise de uso por padrão, ou repassar dados a uma empresa de publicidade ou de análise |
 | Usar uma licença permissiva, copyleft ou não comercial, e dizer qual | Usar uma licença que só deixa as pessoas lerem o código-fonte |
@@ -44,11 +44,11 @@ Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já 
 6. **Um guia de contribuição.** Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir.
 7. **O Código de Conduta.** Veja [Código de Conduta](CODE_OF_CONDUCT.md).
 8. **Um jeito de relatar problemas de segurança.** Veja [Segurança](SECURITY.md).
-9. **Rótulos honestos, e partes fechadas de apenas três tipos:** peças de terceiros sem substituto aberto, funções de edição paga voltadas só a organizações e o código privado de um serviço hospedado pago. Nenhuma delas é necessária para a versão gratuita. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+9. **Rótulos honestos, e partes fechadas de apenas três tipos:** peças de terceiros sem substituto aberto, funções de edição paga voltadas só a organizações e o código privado de um serviço hospedado pago. A versão gratuita nunca precisa de uma parte fechada feita pelo projeto. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
 
 ### O cartão do projeto
 
-Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não técnica consegue ler. O cartão completo fica em um arquivo chamado `AYNI-COMMONS.md` no topo do repositório. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. O README tem uma seção chamada "Ayni Commons" com o cartão resumido, em um parágrafo que leva ao cartão completo. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação, mas uma data pode mudar no máximo duas vezes; uma terceira mudança é um problema no sentido da seção 4. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
+Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não técnica consegue ler. O cartão completo fica em um arquivo chamado `AYNI-COMMONS.md` no topo do repositório. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. O README tem uma seção chamada "Ayni Commons" com o cartão resumido, em poucas linhas que levam ao cartão completo. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação, mas uma data pode mudar no máximo duas vezes; uma terceira mudança é um problema no sentido da seção 4. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
 
 ```
 **Cartão Ayni Commons: <nome do projeto>.** <O que é, em uma frase.> Membro desde <mês e ano>.
@@ -58,10 +58,10 @@ Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não t
 - **Abertura:** <Código aberto / Open core / Código-fonte publicado, não comercial>. <Uma frase.>
 - **Licença:** <tipo · identificador>. <Que parte cada licença cobre.>
 - **Versão gratuita:** <o que ela inclui>
-- **Partes pagas:** <Sim / Em planejamento / Não>. <O que é vendido.>
+- **Partes pagas:** <Nenhuma / Nenhuma hoje / Só e as partes>. <O que é, pelo nome.> <Em planejamento: as partes (um nome).>
 - **Só na versão paga:** <cada função pelo nome, ou "Nada.">
-- **Partes fechadas:** <Sim / Em planejamento / Não>. <O que é fechado, quem fez e por quê.> <Cada chip com código fixado dentro dele, e o seu fabricante.>
-- **Coleta seus dados:** <Sim / Em planejamento / Não>. <Quando e o quê, com um link para a nota de dados.>
+- **Partes fechadas:** <Nenhuma / Nenhuma hoje / Só e as partes>. <O que é.> <Em planejamento: as partes (um nome).> <Quem fez cada parte e por que é fechada; para uma peça de outro fabricante de que o produto precisa, o que deixa de funcionar sem ela.> <Não conta: código que o fabricante fixou dentro de cada chip, com o chip e o seu fabricante.>
+- **Coleta seus dados:** <Nada / Nada hoje / Só e as partes>. <O que é guardado e para quê, com um link para a nota de dados.> <Em planejamento: as partes (um nome).>
 - **Dispositivo ou programa:** <Um dispositivo / Um programa>. <Para um dispositivo, um link para o que ele faz e o que nunca faz.>
 - **Como contribuir:** <Como enviar uma mudança; qualquer acordo; qualquer licença comercial.>
 - **Relatar um problema:** <Onde; e onde, para problemas de segurança.>
@@ -75,12 +75,16 @@ O parágrafo no README:
 
 ```
 **Projeto membro do Ayni Commons.** Estado: <estado>. Dono: <dono>.
-Abertura: <tipo>. Licença: <tipo · identificador>.
-Partes pagas: <sim / em planejamento / não> · Partes fechadas: <sim / em planejamento / não> · Coleta seus dados: <sim / em planejamento / não>.
+Abertura: <tipo>. Os outros dois tipos: <os outros dois>. Licença: <tipo · identificador>.
+
+- Partes pagas: <começo> (<o que é>). <Em planejamento: as partes (um nome).>
+- Partes fechadas: <começo> (<o que é>). <Em planejamento: as partes (um nome).>
+- Coleta seus dados: <começo> (<o que é>). <Em planejamento: as partes (um nome).>
+
 [Ver o cartão completo](AYNI-COMMONS.md). Promessa pública do próprio projeto, não um certificado.
 ```
 
-**Abertura.** O projeto escolhe o seu tipo de abertura, e as suas palavras de resposta, pelas regras abaixo. Um tipo ou uma palavra errada torna o cartão errado, o que é um problema no sentido da seção 4. São três tipos. Fique com o primeiro que for verdadeiro:
+**Abertura.** O projeto escolhe o seu tipo de abertura, e as suas respostas, pelas regras abaixo. Um tipo ou uma resposta errada torna o cartão errado, o que é um problema no sentido da seção 4. São três tipos. Fique com o primeiro que for verdadeiro:
 
 1. O código-fonte da versão gratuita (o programa, ou os arquivos de design de um dispositivo) está sob uma licença não comercial, no todo ou em parte: **Código-fonte publicado, não comercial**, ou, de forma curta, "Só uso não comercial". O código-fonte é publicado. Qualquer pessoa pode usar, estudar, modificar e compartilhar, mas não pode vendê-lo nem usá-lo comercialmente sem a concordância do dono. Não é código aberto.
 2. O projeto tem, ou já anunciou, uma parte fechada própria, ou uma função paga de que só organizações precisam: **Open core**. A versão para indivíduos é de código aberto e completa. Algumas partes do próprio projeto são, ou serão, pagas ou fechadas, dentro dos limites de [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas. Se todas elas só foram anunciadas, o cartão diz "Open core · partes para organizações em planejamento".
@@ -88,26 +92,49 @@ Partes pagas: <sim / em planejamento / não> · Partes fechadas: <sim / em plane
 
 Uma parte fechada feita por terceiros (não pelo dono do projeto nem por uma empresa ligada a ele), um serviço pago que só opera a versão gratuita e uma licença comercial vendida ao lado da licença do projeto não mudam o tipo. As linhas do cartão mostram esses casos. Os três tipos não são notas: cada um diz de que maneira um projeto é aberto.
 
-**Palavras de resposta.** Partes pagas, Partes fechadas e Coleta seus dados começam com uma de três palavras:
+**Respostas.** Partes pagas, Partes fechadas e Coleta seus dados respondem, cada uma, em até três linhas curtas:
 
-- **Sim**: existe hoje.
-- **Em planejamento**: não existe hoje, e o projeto já anunciou.
-- **Não**: não existe, e nada do tipo foi anunciado.
+1. **O começo**, em negrito, do conjunto fechado abaixo: a palavra para nenhuma, ou "Só" e as partes que são verdade, na ordem da tabela, unidas por "e" (para dados, por "ou").
+2. **O que é**, nas palavras do próprio projeto, em 60 caracteres ou menos. Para dados: o que é guardado, e para quê. Pode ficar de fora quando o começo não precisa de nome, como "Nenhuma".
+3. **Em planejamento:** quando algo foi anunciado e ainda não existe, as partes anunciadas e um nome curto entre parênteses. Ao lado de algo que já existe hoje, começa com "Também em planejamento:".
 
-O que foi anunciado é "em planejamento", nunca "não". Quando "sim" e "em planejamento" valem ao mesmo tempo, a palavra é "sim", e a frase cita os dois. Basta um para "sim": uma única coisa à venda ou oferecida; uma única parte sem código-fonte publicado que o projeto distribui ou carrega, inclusive de terceiros, exceto o código dentro de um chip (abaixo); qualquer dado guardado sobre uma pessoa em qualquer parte do projeto, como um serviço opcional, uma conta ou o registro de uma venda.
+| Linha | Nenhuma, e nada anunciado | Nenhuma hoje, algo anunciado | Partes, depois de "Só" |
+|---|---|---|---|
+| Partes pagas | Nenhuma | Nenhuma hoje | o próprio dispositivo; extras opcionais; uma licença comercial; partes para organizações |
+| Partes fechadas | Nenhuma | Nenhuma hoje | uma peça de outro fabricante; código das partes pagas |
+| Coleta seus dados | Nada | Nada hoje | se você ativar; com uma conta; quando você compra. Ou, sozinho: "Só dados de conexão" |
+
+Os casos citados abaixo são os de [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+
+- **O próprio dispositivo**: o projeto vende o dispositivo, pronto ou como kit. Os planos continuam gratuitos.
+- **Extras opcionais**: algo que uma pessoa pode querer e de que nunca precisa, como o projeto operar, hospedar ou dar suporte à versão gratuita mediante pagamento.
+- **Uma licença comercial**: o código também é vendido sob uma licença comercial, e a linha da licença a cita.
+- **Partes para organizações**: uma edição, função, ferramenta ou serviço pago de que só organizações precisam.
+- **Uma peça de outro fabricante**: uma parte fechada do caso 1, feita por outra pessoa, que o projeto distribui ou carrega. Se o produto precisa dela, o cartão completo diz o que deixa de funcionar sem ela.
+- **Código das partes pagas**: código fechado do próprio projeto, do caso 2 ou 3.
+- **Dados de conexão**: a única coisa guardada são dados técnicos de conexão. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), O que nunca acontece.
+- **Se você ativar**: uma função opcional, ou a telemetria, envia dados. Fica desligada até a pessoa ativá-la, e pergunta antes.
+- **Com uma conta**: um serviço hospedado opcional guarda dados sobre as pessoas que se cadastram.
+- **Quando você compra**: o registro de uma venda.
+
+O começo e o que é falam de hoje. Basta um: uma única coisa à venda ou oferecida; uma única parte sem código-fonte publicado que o projeto distribui ou carrega, inclusive de terceiros, exceto o código dentro de um chip (abaixo); qualquer dado guardado sobre uma pessoa em qualquer parte do projeto. O que foi anunciado nunca fica de fora: um começo com "hoje" sempre tem a sua linha "Em planejamento", e uma parte anunciada nunca é "Nenhuma". "Nenhuma" em Partes fechadas fica sozinha só quando nenhum chip do produto guarda código fixado dentro dele pelo fabricante; caso contrário, "Não conta:" cita cada um desses chips e o seu fabricante. "Nada" quer dizer que a nota de dados diz "Este projeto não coleta nada." "Só" é verdade porque as regras para ser membro não permitem mais nada; um projeto que não pode dizer "só" com verdade tem um problema no sentido da seção 4. Em texto corrido, o começo fica em minúscula e o que é fica entre parênteses: "Partes fechadas: só uma peça de outro fabricante (o programa de rádio, do fabricante do chip)."
 
 **Licença.** Uma linha: o tipo de licença em uma palavra, depois o nome da licença com a versão. Exemplos: "Permissiva · MIT ou Apache-2.0", "Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0". Uma licença comercial vendida ao lado dela aparece no fim: "; também uma licença comercial".
 
-**Código dentro de um chip.** O código que o fabricante de um chip fixa dentro do chip quando o fabrica não conta como parte fechada quando tudo isto é verdade: é código do próprio fabricante; o projeto não o escreve, não o encomenda, não o carrega, não o atualiza nem o distribui no seu próprio programa; e o projeto não pode substituí-lo. Tudo o que o projeto coloca em um chip ou inclui no seu próprio programa é uma parte fechada do caso 1, por exemplo um programa de rádio, um programa de inicialização ou uma biblioteca do fabricante. A linha Partes fechadas do cartão cita cada chip que guarda código fixado dentro dele, e o seu fabricante. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+**Código dentro de um chip.** O código que o fabricante de um chip fixa dentro do chip ao fabricá-lo não conta como parte fechada se tudo isto for verdade: é código do próprio fabricante; o projeto não o escreve, não o encomenda, não o carrega, não o atualiza nem o distribui no seu próprio programa; e o projeto não pode substituí-lo. Tudo o que o projeto coloca em um chip ou inclui no seu próprio programa é uma parte fechada do caso 1, por exemplo um programa de rádio, um programa de inicialização ou uma biblioteca do fabricante. A linha Partes fechadas do cartão cita cada chip que guarda código fixado dentro dele, e o seu fabricante. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
 
-**Formas mais curtas.** Uma forma mais curta do cartão, como o parágrafo no README, mantém o dono, o tipo de abertura, a linha da licença, as três palavras de resposta e a linha sobre a promessa pública. Ela leva ao cartão completo e nunca diz nada que o cartão completo não diga.
+**Formas mais curtas.** Uma forma mais curta do cartão, como o parágrafo no README, mantém o dono, o tipo de abertura com os outros dois tipos, a linha da licença, as três respostas (o começo, o que é e qualquer linha Em planejamento) e a linha sobre a promessa pública. Ela leva ao cartão completo e nunca diz nada que o cartão completo não diga.
 
 Um exemplo fictício do parágrafo, para o Vereda, um aplicativo de caminhadas:
 
 ```
 **Projeto membro do Ayni Commons.** Estado: lançado. Dono: Vereda, uma empresa de cinco pessoas.
-Abertura: código-fonte publicado, não comercial. Licença: Não comercial · PolyForm-Noncommercial-1.0.0; também uma licença comercial.
-Partes pagas: sim · Partes fechadas: sim · Coleta seus dados: sim.
+Abertura: código-fonte publicado, não comercial. Os outros dois tipos: código aberto, open core. Licença: Não comercial · PolyForm-Noncommercial-1.0.0; também uma licença comercial.
+
+- Partes pagas: só uma licença comercial e partes para organizações (Vereda Clubes: rotas e listas de sócios para clubes).
+- Partes fechadas: só código das partes pagas (o código do Vereda Clubes e o seu código de pagamento).
+- Coleta seus dados: só com uma conta (o seu e-mail e as suas caminhadas, para a cópia gratuita).
+
 [Ver o cartão completo](AYNI-COMMONS.md). Promessa pública do próprio projeto, não um certificado.
 ```
 
@@ -174,7 +201,7 @@ Lista de requisitos (seção 2): marque cada item, ou diga o que falta e até qu
 
 Seis perguntas. Um "sim" para 1, 3, 4, 5 ou 6 não é permitido: corrija primeiro (veja a tabela).
 1. Uma edição ou serviço pago tem uma função de que um indivíduo precisa, ou que antes era gratuita?
-2. Alguma parte é fechada? Se sim: quem a escreveu, o que faz, por que é fechada.
+2. Alguma parte é fechada? Se sim: quem a escreveu, o que faz, por que é fechada, e o que deixa de funcionar sem ela.
 3. Downloads, atualizações ou documentação exigem conta, e-mail ou formulário?
 4. Análise de uso, telemetria ou relatórios de falha ficam ligados antes de o usuário dizer sim?
 5. Alguma empresa externa recebe dados dos usuários e os usa para os próprios fins?
