@@ -102,7 +102,7 @@ La prossima governance viene scritta quando sono vere due cose. Cinque manutento
 
 Si occuperanno di un consiglio e del modo in cui si può sostituire il custode. Qualunque governance venga dopo mantiene le promesse del Contratto sociale, a meno che una modifica non segua la sezione 4. Fino ad allora, questo file resta valido.
 
-Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto. Il primo esce a dicembre 2027.
+Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto. Il Collettivo è stato pubblicato a dicembre 2026, quindi il primo resoconto copre il suo primo anno ed esce a dicembre 2027.
 
 Niente qui è una struttura definitiva. È un primo schizzo.
 

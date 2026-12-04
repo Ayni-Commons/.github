@@ -25,7 +25,7 @@ To send a change to a project you need none of this. See [Licensing and contribu
 1. Anyone can propose a project, or suggest that one join. The proposal names the project owner: the person or group of maintainers that leads the project. A project does not join without its owner's agreement. The first projects are Reyin, Giano and GianOS; see each repository for its licence and plans.
 2. Open an issue in the organisation's `.github` repository, using the template in section 6.
 3. The proposal stays open for public comment for 14 days. If the project runs a service that collects personal data, put its data note in the proposal. See [Data and privacy](DATA-AND-PRIVACY.md), Before a data-collecting service starts.
-4. The founder then decides, in public, with reasons, within 14 days after comments close. If the founder misses that limit, the founder posts the reason and a new date in the same issue. See [Governance](GOVERNANCE.md), How decisions are made. Before listing, the founder reads each checklist item and its link; this is not a test or an audit of the product. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted. Visibility alone is not a reason to admit a project; keeping the checklist is.
+4. The founder then decides, in public, with reasons, within 14 days after comments close. If the founder misses that limit, the founder posts the reason and a new date in the same issue. That date may move once, with a reason. See [Governance](GOVERNANCE.md), How decisions are made. Before listing, the founder reads each checklist item and its link; this is not a test or an audit of the product. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted, except during the wait in section 5. Visibility alone is not a reason to admit a project; keeping the checklist is.
 5. The founder's own projects are founding projects. They are member projects like any other: same checklist, same practical test, same notices. The list states the founder's interest. See [Governance](GOVERNANCE.md), Interests.
 6. Competing with a project of the founder, or with its paid edition or service, is never a reason to refuse, warn or remove a project. Where a project does compete, the founder says so in the decision.
 7. A project may join without moving its repository. It stays in its owner's account and the Collective lists it by link. A project that wants no dependence on the founder joins this way. If a project moves into the organisation, its project owner keeps administrator access to it.
@@ -59,7 +59,7 @@ Every member project has a card: a short statement that a person who is not tech
 - **Free version:** <what it holds>
 - **Paid parts:** <Yes / Planned / No>. <What is sold.>
 - **Only in the paid version:** <each function by name, or "Nothing.">
-- **Closed parts:** <Yes / Planned / No>. <What is closed, who made it and why.>
+- **Closed parts:** <Yes / Planned / No>. <What is closed, who made it and why.> <Each chip with code fixed inside it, and its maker.>
 - **Collects your data:** <Yes / Planned / No>. <When and what, with a link to the data note.>
 - **Device or software:** <A device / Software>. <For a device, a link to what it does and what it never does.>
 - **How to contribute:** <How to send a change; any agreement; any commercial licence.>
@@ -79,13 +79,13 @@ Paid parts: <yes / planned / no> · Closed parts: <yes / planned / no> · Collec
 [Read the full card](AYNI-COMMONS.md). The project's own public promise, not a certificate.
 ```
 
-**Openness.** It is one of three kinds. Take the first that is true:
+**Openness.** The project picks its kind of openness, and its answer words, by the rules below. A wrong kind or word makes the card wrong, which is a problem in the sense of section 4. There are three kinds. Take the first that is true:
 
 1. The source of the free version (the program, or a device's design files) is under a non-commercial licence, in whole or in part: **Source published, non-commercial**, or in short "Non-commercial use only". The source is published. Anyone may use, study, change and share it, but not sell it or use it commercially without the owner's agreement. This is not open source.
-2. The project has, or has announced, a closed part of its own, or a paid function that only organisations need: **Open core**. The version for individuals is open source and complete. Some parts of the project's own are, or will be, paid or closed. If all of these are only announced, the card says "Open core · parts for organisations planned".
+2. The project has, or has announced, a closed part of its own, or a paid function that only organisations need: **Open core**. The version for individuals is open source and complete. Some parts of the project's own are, or will be, paid or closed, within the limits in [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts. If all of these are only announced, the card says "Open core · parts for organisations planned".
 3. Otherwise: **Open source**. Everything the project makes is published under open licences: open source for the software, open hardware for a device. Nothing of its own is closed.
 
-A closed part made by someone else, a paid service that only runs the free version, and a commercial licence sold beside the project's licence do not change the kind. The lines of the card show them.
+A closed part made by someone else (not the project owner or a company related to it), a paid service that only runs the free version, and a commercial licence sold beside the project's licence do not change the kind. The lines of the card show them. The three kinds are not grades: each says in which way a project is open.
 
 **Answer words.** Paid parts, Closed parts and Collects your data start with one of three words:
 
@@ -93,11 +93,11 @@ A closed part made by someone else, a paid service that only runs the free versi
 - **Planned**: it does not exist today, and the project has announced it.
 - **No**: it does not exist, and nothing of the kind is announced.
 
-What is announced is "planned", never "no". When "yes" and "planned" are both true, the word is "yes", and the sentence names both.
+What is announced is "planned", never "no". When "yes" and "planned" are both true, the word is "yes", and the sentence names both. One is enough for "yes": a single thing on sale or on offer; a single part without published source that the project ships or loads, someone else's included, except code inside a chip (below); anything kept about a person in any part of the project, such as an optional service, an account or the record of a sale.
 
 **Licence.** One line: the kind of licence in one word, then the licence's name with its version. Examples: "Permissive · MIT or Apache-2.0", "Copyleft · AGPL-3.0-or-later and CERN-OHL-S-2.0". A commercial licence sold beside it is named at the end: "; also a commercial licence".
 
-**Code inside a chip.** Code that a chip's maker builds into the chip itself is not counted as a closed part. The Closed parts line says so. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+**Code inside a chip.** Code that a chip's maker fixes inside the chip when it makes the chip is not counted as a closed part when all of these are true: it is the maker's own code; the project does not write it, order it, load it, update it or ship it in its own program; and the project cannot replace it. Anything the project puts on a chip or builds into its own program is a closed part of case 1, for example a maker's radio program, start-up program or library. The Closed parts line of the card names each chip that holds code fixed inside it, and its maker. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
 
 **Shorter forms.** A shorter form of the card, such as the paragraph in the README, keeps the owner, the kind of openness, the licence line, the three answer words and the line about the public promise. It links to the full card, and never says anything the full card does not.
 
@@ -149,7 +149,7 @@ The checks on the founder's power are: the notice is public, the reasons are pub
 3. Users of any service get 90 days of notice, and a way to export and delete their data. See [Data and privacy](DATA-AND-PRIVACY.md), Your data: export and deletion.
 4. Promises already made about data the project holds stay with that data. If the data note said "never sold", it stays so after the project leaves.
 
-**By notice, or when asked to leave.** A project that did not fix a problem (section 4) leaves in the same way. It keeps its code, its name and its income. It only leaves the list. It may propose again six months after the day it left the list, and the new proposal links the notice. The founder does not take a project's repository, its name or its income, and does not remove a project in secret.
+**By notice, or when asked to leave.** A project that did not fix a problem (section 4) leaves in the same way. It keeps its code, its name and its income. It only leaves the list. A project that left after a notice, or while a notice was open, may propose again six months after the day it left the list, and the new proposal links the notice. The founder does not take a project's repository, its name or its income, and does not remove a project in secret.
 
 What was released under an accepted licence stays under that licence. It is not taken back. See [Social Contract](SOCIAL-CONTRACT.md), Open stays open.
 

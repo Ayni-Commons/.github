@@ -74,11 +74,11 @@ Alcuni progetti vogliono vendere il loro codice con una licenza commerciale sepa
 
 Un progetto membro può avere una parte chiusa solo in tre casi:
 
-1. Un pezzo fatto da qualcun altro, senza un sostituto aperto. Esempi: il firmware del produttore di un chip, un carattere tipografico.
+1. Un pezzo fatto da qualcun altro, senza un sostituto aperto. Esempi: il programma radio del produttore di un chip che il progetto carica sul chip, un carattere tipografico.
 2. Una funzione di un'edizione a pagamento che interessa soltanto alle organizzazioni. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 3. Il codice privato di un servizio online a pagamento, come la fatturazione.
 
-Il codice che il produttore di un chip inserisce nel chip stesso, che il progetto non distribuisce e non può sostituire, non conta come parte chiusa. La scheda del progetto lo dice.
+Il codice che il produttore di un chip fissa dentro il chip quando lo fabbrica non conta come parte chiusa quando tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore.
 
 La versione gratuita non ha mai bisogno di una parte chiusa. Il codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
 

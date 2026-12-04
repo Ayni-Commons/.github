@@ -26,7 +26,7 @@ Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi
 1. Chiunque può proporre un progetto, o suggerire che ne entri uno. La proposta indica il titolare del progetto: la persona o il gruppo di manutentori che lo guida. Un progetto non entra senza l'accordo del suo titolare. I primi progetti sono Reyin, Giano e GianOS; vedi ogni repository per la sua licenza e i suoi piani.
 2. Apri una issue nel repository `.github` dell'organizzazione, usando il modello della sezione 6.
 3. La proposta resta aperta ai commenti pubblici per 14 giorni. Se il progetto gestisce un servizio che raccoglie dati personali, metti la sua nota sui dati nella proposta. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Prima che parta un servizio che raccoglie dati.
-4. Poi il fondatore decide, in pubblico, con le motivazioni, entro 14 giorni dalla chiusura dei commenti. Se il fondatore non rispetta questo termine, pubblica il motivo e una nuova data nella stessa issue. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni. Prima di inserire il progetto nell'elenco, il fondatore legge ogni voce della lista di controllo e il suo link; non è un test né una verifica del prodotto. Un rifiuto indica la voce della lista di controllo o la promessa in questione. Un progetto che rispetta la lista di controllo viene ammesso. La sola visibilità non è un motivo per ammettere un progetto; rispettare la lista di controllo sì.
+4. Poi il fondatore decide, in pubblico, con le motivazioni, entro 14 giorni dalla chiusura dei commenti. Se il fondatore non rispetta questo termine, pubblica il motivo e una nuova data nella stessa issue. Quella data può spostarsi una volta, con un motivo. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni. Prima di inserire il progetto nell'elenco, il fondatore legge ogni voce della lista di controllo e il suo link; non è un test né una verifica del prodotto. Un rifiuto indica la voce della lista di controllo o la promessa in questione. Un progetto che rispetta la lista di controllo viene ammesso, salvo durante l'attesa della sezione 5. La sola visibilità non è un motivo per ammettere un progetto; rispettare la lista di controllo sì.
 5. I progetti del fondatore sono progetti fondatori. Sono progetti membri come tutti gli altri: stessa lista di controllo, stessa prova pratica, stessi avvisi. L'elenco dichiara l'interesse del fondatore. Vedi [Governance](GOVERNANCE.md), Interessi.
 6. Fare concorrenza a un progetto del fondatore, o alla sua edizione o al suo servizio a pagamento, non è mai un motivo per rifiutare, avvisare o rimuovere un progetto. Dove un progetto fa concorrenza, il fondatore lo dice nella decisione.
 7. Un progetto può entrare senza spostare il suo repository. Resta nell'account del suo titolare e il Collettivo lo elenca tramite un link. Un progetto che non vuole dipendere dal fondatore entra così. Se un progetto si sposta nell'organizzazione, il suo titolare ne mantiene l'accesso da amministratore.
@@ -60,7 +60,7 @@ Ogni progetto membro ha una scheda: una breve dichiarazione che anche una person
 - **Versione gratuita:** <cosa contiene>
 - **Parti a pagamento:** <Sì / In programma / No>. <Cosa si vende.>
 - **Solo nella versione a pagamento:** <ogni funzione per nome, oppure «Niente.»>
-- **Parti chiuse:** <Sì / In programma / No>. <Cosa è chiuso, chi l'ha fatto e perché.>
+- **Parti chiuse:** <Sì / In programma / No>. <Cosa è chiuso, chi l'ha fatto e perché.> <Ogni chip con codice fissato al suo interno, e il suo produttore.>
 - **Raccoglie i tuoi dati:** <Sì / In programma / No>. <Quando e cosa, con un link alla nota sui dati.>
 - **Dispositivo o programma:** <Un dispositivo / Un programma>. <Per un dispositivo, un link a cosa fa e cosa non fa mai.>
 - **Come contribuire:** <Come proporre una modifica; eventuali accordi; eventuale licenza commerciale.>
@@ -80,13 +80,13 @@ Parti a pagamento: <sì / in programma / no> · Parti chiuse: <sì / in programm
 [Leggi la scheda completa](AYNI-COMMONS.md). Promessa pubblica del progetto stesso, non un certificato.
 ```
 
-**Apertura.** È di uno di tre tipi. Vale il primo che è vero:
+**Apertura.** Il progetto sceglie il suo tipo di apertura, e le sue parole di risposta, con le regole qui sotto. Un tipo o una parola sbagliati rendono sbagliata la scheda, e questo è un problema nel senso della sezione 4. Ci sono tre tipi. Vale il primo che è vero:
 
 1. Il sorgente della versione gratuita (il programma, o i file di progettazione di un dispositivo) ha una licenza non commerciale, in tutto o in parte: **Sorgente pubblicato, non commerciale**, in breve «Solo uso non commerciale». Il sorgente è pubblicato. Chiunque può usarlo, studiarlo, modificarlo e condividerlo, ma non venderlo né usarlo commercialmente senza l'accordo del titolare. Non è open source.
-2. Il progetto ha, o ha annunciato, una parte chiusa propria, o una funzione a pagamento che serve solo alle organizzazioni: **Open core**. La versione per le persone è open source e completa. Alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse. Se sono tutte solo annunciate, la scheda dice «Open core · parti per le organizzazioni in programma».
+2. Il progetto ha, o ha annunciato, una parte chiusa propria, o una funzione a pagamento che serve solo alle organizzazioni: **Open core**. La versione per le persone è open source e completa. Alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse, nei limiti di [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse. Se sono tutte solo annunciate, la scheda dice «Open core · parti per le organizzazioni in programma».
 3. Altrimenti: **Open source**. Tutto ciò che il progetto realizza è pubblicato con licenze aperte: open source per il software, hardware aperto per un dispositivo. Nulla di suo è chiuso.
 
-Una parte chiusa fatta da altri, un servizio a pagamento che si limita a far funzionare la versione gratuita e una licenza commerciale venduta accanto a quella del progetto non cambiano il tipo. Le righe della scheda li mostrano.
+Una parte chiusa fatta da altri (non dal titolare del progetto né da un'azienda collegata), un servizio a pagamento che si limita a far funzionare la versione gratuita e una licenza commerciale venduta accanto a quella del progetto non cambiano il tipo. Le righe della scheda li mostrano. I tre tipi non sono voti: ognuno dice in che modo un progetto è aperto.
 
 **Parole di risposta.** Parti a pagamento, Parti chiuse e Raccoglie i tuoi dati iniziano con una di tre parole:
 
@@ -94,11 +94,11 @@ Una parte chiusa fatta da altri, un servizio a pagamento che si limita a far fun
 - **In programma**: oggi non esiste, e il progetto l'ha annunciato.
 - **No**: non esiste, e non è annunciato niente del genere.
 
-Ciò che è annunciato è «in programma», mai «no». Quando valgono sia «sì» sia «in programma», la parola è «sì», e la frase li nomina entrambi.
+Ciò che è annunciato è «in programma», mai «no». Quando valgono sia «sì» sia «in programma», la parola è «sì», e la frase li nomina entrambi. Ne basta uno per «sì»: una sola cosa in vendita o offerta; una sola parte senza sorgente pubblicato che il progetto distribuisce o carica, anche di altri, tranne il codice dentro un chip (più sotto); qualsiasi dato conservato su una persona in qualsiasi parte del progetto, come un servizio facoltativo, un account o la registrazione di una vendita.
 
 **Licenza.** Una riga: il tipo di licenza in una parola, poi il nome della licenza con la sua versione. Esempi: «Permissiva · MIT o Apache-2.0», «Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0». Una licenza commerciale venduta accanto è indicata alla fine: «; anche una licenza commerciale».
 
-**Codice dentro un chip.** Il codice che il produttore di un chip inserisce nel chip stesso non conta come parte chiusa. La riga Parti chiuse lo dice. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+**Codice dentro un chip.** Il codice che il produttore di un chip fissa dentro il chip quando lo fabbrica non conta come parte chiusa quando tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
 
 **Forme più brevi.** Una forma più breve della scheda, come il paragrafo nel README, mantiene il titolare, il tipo di apertura, la riga della licenza, le tre parole di risposta e la riga sulla promessa pubblica. Rimanda alla scheda completa e non dice mai nulla che la scheda completa non dica.
 
@@ -150,7 +150,7 @@ I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni
 3. Gli utenti di qualsiasi servizio ricevono 90 giorni di preavviso e un modo per esportare e cancellare i propri dati. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
 4. Le promesse già fatte sui dati che il progetto detiene restano con quei dati. Se la nota sui dati diceva «mai venduti», così resta dopo che il progetto se n'è andato.
 
-**Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Può proporsi di nuovo sei mesi dopo il giorno in cui ha lasciato l'elenco, e la nuova proposta contiene un link all'avviso. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
+**Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Un progetto uscito dopo un avviso, o mentre un avviso era aperto, può proporsi di nuovo sei mesi dopo il giorno in cui ha lasciato l'elenco, e la nuova proposta contiene un link all'avviso. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
 
 Ciò che è stato rilasciato con una licenza accettata resta con quella licenza. Non viene ritirato. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
 

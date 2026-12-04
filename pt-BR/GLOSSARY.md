@@ -6,7 +6,7 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 
 Estas são as palavras que usamos de um jeito especial e as palavras técnicas que quem chega pode não conhecer. Cada uma tem um único sentido, aqui. Estão em ordem alfabética.
 
-- **Abertura**: o que o cartão do projeto diz sobre o quanto um projeto é aberto. Há três tipos: "Código aberto" (tudo o que o projeto faz é aberto), "Open core" (aberto para indivíduos; algumas partes pagas ou fechadas) e "Código-fonte publicado, não comercial" (código-fonte publicado; sem uso comercial). Uma licença não comercial nunca é chamada de código aberto. Veja [Projetos](PROJECTS.md), O cartão do projeto.
+- **Abertura**: o que o cartão do projeto diz sobre de que maneira um projeto é aberto. Há três tipos: "Código aberto" (tudo o que o projeto faz está sob licenças abertas), "Open core" (aberto para indivíduos; algumas partes pagas ou fechadas) e "Código-fonte publicado, não comercial" (código-fonte publicado; sem uso comercial). Uma licença não comercial nunca é chamada de código aberto. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Ajudante**: um fornecedor externo que lida com dados pessoais apenas para o projeto, por instrução dele, e nunca para os próprios fins. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
 - **Alfa**: uma primeira versão de teste, para quem gosta de experimentar coisas novas.
 - **Apoiador**: uma pessoa ou grupo que ajuda o Coletivo com trabalho, com materiais e equipamentos, ou pagando diretamente uma das suas contas. Doar ao dono de um projeto não faz de você um apoiador do Coletivo.
@@ -40,9 +40,9 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Membro**: forma abreviada de "projeto membro". As pessoas participam sem se tornar membros.
 - **Merge**: incorporar a um projeto uma mudança proposta. Quem faz isso é um mantenedor.
 - **Nota de dados**: uma página pública e curta que diz quais dados pessoais um projeto coleta, por quê, por quanto tempo e quem ajuda a processá-los. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), A nota de dados.
-- **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos. No cartão do projeto, é um dos três tipos de abertura: algumas partes do próprio projeto são, ou serão, pagas ou fechadas. Veja Abertura.
+- **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos. No cartão do projeto, é um dos três tipos de abertura: algumas partes do próprio projeto são, ou serão, pagas ou fechadas, dentro das regras sobre partes fechadas. Veja Abertura.
 - **Opt-in**: algo que fica desligado até que você escolha ligá-lo.
-- **Parte fechada**: uma peça de um produto cujo código-fonte não é publicado. Só três tipos são permitidos, cada um com um rótulo. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+- **Parte fechada**: uma peça de um produto cujo código-fonte não é publicado. Só três tipos são permitidos, cada um com um rótulo. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas. O código fixado dentro de um chip pelo fabricante não conta, nas condições dadas lá.
 - **Projeto fundador**: um projeto membro que pertence ao fundador ou é controlado por ele. Ele cumpre todas as regras de um projeto membro, e o interesse do fundador é listado ao lado dele.
 - **Projeto membro**: um projeto que foi admitido e cumpre as regras. Ele pode dizer que é um projeto membro do Ayni Commons. Um projeto fundador é um.
 - **Pull request**: uma mensagem que diz "por favor, incorpore a minha mudança ao seu projeto". Um mantenedor a lê antes de ela ser incorporada.

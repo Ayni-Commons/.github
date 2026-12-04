@@ -7,7 +7,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi arriva potrebbe non conoscere. Ognuna ha qui un solo significato. Sono in ordine alfabetico.
 
 - **Alpha**: una prima versione di prova, per chi ama provare cose nuove.
-- **Apertura**: ciò che la scheda del progetto dice su quanto è aperto un progetto. Ci sono tre tipi: «Open source» (tutto ciò che il progetto realizza è aperto), «Open core» (aperto per le persone; alcune parti a pagamento o chiuse) e «Sorgente pubblicato, non commerciale» (sorgente pubblicato; nessun uso commerciale). Una licenza non commerciale non si chiama mai open source. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
+- **Apertura**: ciò che la scheda del progetto dice su in che modo un progetto è aperto. Ci sono tre tipi: «Open source» (tutto ciò che il progetto realizza ha licenze aperte), «Open core» (aperto per le persone; alcune parti a pagamento o chiuse) e «Sorgente pubblicato, non commerciale» (sorgente pubblicato; nessun uso commerciale). Una licenza non commerciale non si chiama mai open source. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
 - **Avviso a un progetto**: un messaggio pubblico e scritto del fondatore a un progetto che non rispetta una regola. Indica la voce della lista di controllo o la promessa in questione. Vedi [Progetti](PROJECTS.md), Quando c'è un problema.
 - **Ayni**: una pratica andina di reciprocità. L'aiuto ricevuto viene restituito quando gli altri ne hanno bisogno.
 - **Ayni Commons, il Collettivo**: una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Ne fanno parte il fondatore, i progetti membri e le persone che partecipano ai suoi canali ufficiali. Usare o fare un fork di questi documenti non fa di nessuno una parte del Collettivo.
@@ -36,9 +36,9 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Membro**: abbreviazione di «progetto membro». Le persone partecipano senza diventare membri.
 - **Merge**: l'integrazione in un progetto di una modifica proposta. La fa un manutentore.
 - **Nota sui dati**: una breve pagina pubblica che dice quali dati personali raccoglie un progetto, perché, per quanto tempo e chi aiuta a trattarli. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), La nota sui dati.
-- **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone. Sulla scheda del progetto è uno dei tre tipi di apertura: alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse. Vedi Apertura.
+- **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone. Sulla scheda del progetto è uno dei tre tipi di apertura: alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse, nel rispetto delle regole sulle parti chiuse. Vedi Apertura.
 - **Opt-in**: un'opzione che resta disattivata finché non scegli di attivarla.
-- **Parte chiusa**: un componente di un prodotto il cui sorgente non è pubblicato. Sono ammessi solo tre tipi, ciascuno con un'etichetta. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+- **Parte chiusa**: un componente di un prodotto il cui sorgente non è pubblicato. Sono ammessi solo tre tipi, ciascuno con un'etichetta. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse. Il codice fissato dentro un chip dal produttore non conta, alle condizioni indicate lì.
 - **Progetto fondatore**: un progetto membro posseduto o controllato dal fondatore. Rispetta ogni regola di un progetto membro, e l'interesse del fondatore è elencato accanto.
 - **Progetto membro**: un progetto che è stato ammesso e rispetta le regole. Può dire di essere un progetto membro di Ayni Commons. Un progetto fondatore lo è.
 - **Pull request**: un messaggio che dice «per favore aggiungi la mia modifica al tuo progetto». Un manutentore la legge prima che venga aggiunta.

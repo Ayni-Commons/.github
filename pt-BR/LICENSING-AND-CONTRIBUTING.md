@@ -74,11 +74,11 @@ Alguns projetos querem vender o seu código sob uma licença comercial separada,
 
 Um projeto membro só pode ter uma parte fechada em três casos:
 
-1. Uma peça feita por outra pessoa, sem substituto aberto. Exemplos: o firmware do fabricante de um chip, uma fonte tipográfica.
+1. Uma peça feita por outra pessoa, sem substituto aberto. Exemplos: o programa de rádio do fabricante de um chip que o projeto carrega no chip, uma fonte tipográfica.
 2. Uma função de uma edição paga que interessa apenas a organizações. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 3. O código privado de um serviço hospedado pago, como a cobrança.
 
-O código que o fabricante de um chip grava no próprio chip, que o projeto não distribui e não pode substituir, não conta como parte fechada. O cartão do projeto diz isso.
+O código que o fabricante de um chip fixa dentro do chip quando o fabrica não conta como parte fechada quando tudo isto é verdade: é código do próprio fabricante; o projeto não o escreve, não o encomenda, não o carrega, não o atualiza nem o distribui no seu próprio programa; e o projeto não pode substituí-lo. Tudo o que o projeto coloca em um chip ou inclui no seu próprio programa é uma parte fechada do caso 1, por exemplo um programa de rádio, um programa de inicialização ou uma biblioteca do fabricante. A linha Partes fechadas do cartão cita cada chip que guarda código fixado dentro dele, e o seu fabricante.
 
 A versão gratuita nunca precisa de uma parte fechada. Código de que a versão gratuita precisa nunca é fechado. Cada parte fechada:
 

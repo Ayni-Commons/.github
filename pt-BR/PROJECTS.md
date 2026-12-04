@@ -26,7 +26,7 @@ Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [L
 1. Qualquer pessoa pode propor um projeto, ou sugerir que um entre. A proposta nomeia o dono do projeto: a pessoa ou o grupo de mantenedores que lidera o projeto. Um projeto não entra sem a concordância do seu dono. Os primeiros projetos são Reyin, Giano e GianOS; veja o repositório de cada um para a licença e os planos.
 2. Abra uma issue no repositório `.github` da organização, usando o modelo da seção 6.
 3. A proposta fica aberta a comentários públicos por 14 dias. Se o projeto opera um serviço que coleta dados pessoais, ponha a nota de dados dele na proposta. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Antes de um serviço que coleta dados começar.
-4. Depois, o fundador decide, em público, com motivos, em até 14 dias após o fim dos comentários. Se o fundador perder esse prazo, ele publica o motivo e uma nova data na mesma issue. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Antes de pôr o projeto na lista, o fundador lê cada item da lista de requisitos e o seu link; isso não é um teste nem uma auditoria do produto. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido. A visibilidade, sozinha, não é motivo para admitir um projeto; cumprir a lista de requisitos é.
+4. Depois, o fundador decide, em público, com motivos, em até 14 dias após o fim dos comentários. Se o fundador perder esse prazo, ele publica o motivo e uma nova data na mesma issue. Essa data pode mudar uma vez, com motivo. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Antes de pôr o projeto na lista, o fundador lê cada item da lista de requisitos e o seu link; isso não é um teste nem uma auditoria do produto. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido, exceto durante a espera da seção 5. A visibilidade, sozinha, não é motivo para admitir um projeto; cumprir a lista de requisitos é.
 5. Os projetos do próprio fundador são projetos fundadores. São projetos membros como quaisquer outros: mesma lista de requisitos, mesmo teste prático, mesmos avisos. A lista declara o interesse do fundador. Veja [Governança](GOVERNANCE.md), Interesses.
 6. Concorrer com um projeto do fundador, ou com a edição ou o serviço pago dele, nunca é motivo para recusar, advertir ou remover um projeto. Quando um projeto de fato concorre, o fundador diz isso na decisão.
 7. Um projeto pode entrar sem transferir o seu repositório. Ele fica na conta do seu dono, e o Coletivo põe na lista um link para ele. Um projeto que não quer depender do fundador entra assim. Se um projeto for transferido para a organização, o dono do projeto mantém acesso de administrador a ele.
@@ -60,7 +60,7 @@ Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não t
 - **Versão gratuita:** <o que ela inclui>
 - **Partes pagas:** <Sim / Em planejamento / Não>. <O que é vendido.>
 - **Só na versão paga:** <cada função pelo nome, ou "Nada.">
-- **Partes fechadas:** <Sim / Em planejamento / Não>. <O que é fechado, quem fez e por quê.>
+- **Partes fechadas:** <Sim / Em planejamento / Não>. <O que é fechado, quem fez e por quê.> <Cada chip com código fixado dentro dele, e o seu fabricante.>
 - **Coleta seus dados:** <Sim / Em planejamento / Não>. <Quando e o quê, com um link para a nota de dados.>
 - **Dispositivo ou programa:** <Um dispositivo / Um programa>. <Para um dispositivo, um link para o que ele faz e o que nunca faz.>
 - **Como contribuir:** <Como enviar uma mudança; qualquer acordo; qualquer licença comercial.>
@@ -80,13 +80,13 @@ Partes pagas: <sim / em planejamento / não> · Partes fechadas: <sim / em plane
 [Ver o cartão completo](AYNI-COMMONS.md). Promessa pública do próprio projeto, não um certificado.
 ```
 
-**Abertura.** É um de três tipos. Fique com o primeiro que for verdadeiro:
+**Abertura.** O projeto escolhe o seu tipo de abertura, e as suas palavras de resposta, pelas regras abaixo. Um tipo ou uma palavra errada torna o cartão errado, o que é um problema no sentido da seção 4. São três tipos. Fique com o primeiro que for verdadeiro:
 
 1. O código-fonte da versão gratuita (o programa, ou os arquivos de design de um dispositivo) está sob uma licença não comercial, no todo ou em parte: **Código-fonte publicado, não comercial**, ou, de forma curta, "Só uso não comercial". O código-fonte é publicado. Qualquer pessoa pode usar, estudar, modificar e compartilhar, mas não pode vendê-lo nem usá-lo comercialmente sem a concordância do dono. Não é código aberto.
-2. O projeto tem, ou já anunciou, uma parte fechada própria, ou uma função paga de que só organizações precisam: **Open core**. A versão para indivíduos é de código aberto e completa. Algumas partes do próprio projeto são, ou serão, pagas ou fechadas. Se todas elas só foram anunciadas, o cartão diz "Open core · partes para organizações em planejamento".
+2. O projeto tem, ou já anunciou, uma parte fechada própria, ou uma função paga de que só organizações precisam: **Open core**. A versão para indivíduos é de código aberto e completa. Algumas partes do próprio projeto são, ou serão, pagas ou fechadas, dentro dos limites de [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas. Se todas elas só foram anunciadas, o cartão diz "Open core · partes para organizações em planejamento".
 3. Nos demais casos: **Código aberto**. Tudo o que o projeto faz é publicado sob licenças abertas: código aberto para o software, hardware aberto para um dispositivo. Nada do próprio projeto é fechado.
 
-Uma parte fechada feita por terceiros, um serviço pago que só opera a versão gratuita e uma licença comercial vendida ao lado da licença do projeto não mudam o tipo. As linhas do cartão mostram esses casos.
+Uma parte fechada feita por terceiros (não pelo dono do projeto nem por uma empresa ligada a ele), um serviço pago que só opera a versão gratuita e uma licença comercial vendida ao lado da licença do projeto não mudam o tipo. As linhas do cartão mostram esses casos. Os três tipos não são notas: cada um diz de que maneira um projeto é aberto.
 
 **Palavras de resposta.** Partes pagas, Partes fechadas e Coleta seus dados começam com uma de três palavras:
 
@@ -94,11 +94,11 @@ Uma parte fechada feita por terceiros, um serviço pago que só opera a versão 
 - **Em planejamento**: não existe hoje, e o projeto já anunciou.
 - **Não**: não existe, e nada do tipo foi anunciado.
 
-O que foi anunciado é "em planejamento", nunca "não". Quando "sim" e "em planejamento" valem ao mesmo tempo, a palavra é "sim", e a frase cita os dois.
+O que foi anunciado é "em planejamento", nunca "não". Quando "sim" e "em planejamento" valem ao mesmo tempo, a palavra é "sim", e a frase cita os dois. Basta um para "sim": uma única coisa à venda ou oferecida; uma única parte sem código-fonte publicado que o projeto distribui ou carrega, inclusive de terceiros, exceto o código dentro de um chip (abaixo); qualquer dado guardado sobre uma pessoa em qualquer parte do projeto, como um serviço opcional, uma conta ou o registro de uma venda.
 
 **Licença.** Uma linha: o tipo de licença em uma palavra, depois o nome da licença com a versão. Exemplos: "Permissiva · MIT ou Apache-2.0", "Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0". Uma licença comercial vendida ao lado dela aparece no fim: "; também uma licença comercial".
 
-**Código dentro de um chip.** O código que o fabricante de um chip grava no próprio chip não conta como parte fechada. A linha Partes fechadas diz isso. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+**Código dentro de um chip.** O código que o fabricante de um chip fixa dentro do chip quando o fabrica não conta como parte fechada quando tudo isto é verdade: é código do próprio fabricante; o projeto não o escreve, não o encomenda, não o carrega, não o atualiza nem o distribui no seu próprio programa; e o projeto não pode substituí-lo. Tudo o que o projeto coloca em um chip ou inclui no seu próprio programa é uma parte fechada do caso 1, por exemplo um programa de rádio, um programa de inicialização ou uma biblioteca do fabricante. A linha Partes fechadas do cartão cita cada chip que guarda código fixado dentro dele, e o seu fabricante. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
 
 **Formas mais curtas.** Uma forma mais curta do cartão, como o parágrafo no README, mantém o dono, o tipo de abertura, a linha da licença, as três palavras de resposta e a linha sobre a promessa pública. Ela leva ao cartão completo e nunca diz nada que o cartão completo não diga.
 
@@ -150,7 +150,7 @@ Os limites ao poder do fundador são: o aviso é público, os motivos são públ
 3. Os usuários de qualquer serviço recebem aviso com 90 dias de antecedência e um jeito de exportar e excluir seus dados. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
 4. As promessas já feitas sobre os dados que o projeto guarda ficam com esses dados. Se a nota de dados dizia "nunca vendidos", continua assim depois que o projeto sai.
 
-**Por aviso, ou quando é convidado a sair.** Um projeto que não corrigiu um problema (seção 4) sai do mesmo modo. Ele mantém seu código, seu nome e sua renda. Só sai da lista. Pode propor de novo seis meses depois do dia em que saiu da lista, e a nova proposta traz um link para o aviso. O fundador não toma o repositório, o nome nem a renda de um projeto, e não remove um projeto em segredo.
+**Por aviso, ou quando é convidado a sair.** Um projeto que não corrigiu um problema (seção 4) sai do mesmo modo. Ele mantém seu código, seu nome e sua renda. Só sai da lista. Um projeto que saiu depois de um aviso, ou enquanto um aviso estava aberto, pode propor de novo seis meses depois do dia em que saiu da lista, e a nova proposta traz um link para o aviso. O fundador não toma o repositório, o nome nem a renda de um projeto, e não remove um projeto em segredo.
 
 O que foi publicado sob uma licença aceita continua sob essa licença. Não é retirado. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
 

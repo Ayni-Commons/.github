@@ -15,7 +15,7 @@ If you can help with any of them, please open an issue in the organisation's `.g
 ## 2. Projects and licences
 
 - How should a project that sells commercial licences collect each contributor's grant? See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Commercial licences. For now each project publishes its own text.
-- Must a device project publish layer 4, the design files, on the day it joins, or by the first day the device is sold or shipped? See [Open devices](OPEN-DEVICES.md), Layers of documentation.
+- Must a device project publish layer 4, the design files, on the day it joins, or by the first day the device is sold or shipped? See [Open devices](OPEN-DEVICES.md), Layers of documentation. Today the checklist in [Projects](PROJECTS.md) asks for published source on the day a project joins, and [Open devices](OPEN-DEVICES.md) allows no "not yet" for layer 4. Listing the question changes neither.
 - Should every security device, such as a key or a lock, let its owner install their own build? Today each project says in layer 1 what it allows, and why. See [Open devices](OPEN-DEVICES.md), What a device never does.
 - Where exactly is the line between an individual and an organisation: for example a family, or a group of friends sharing one installation? See [Who owns what](OWNERSHIP.md), May a project earn money.
 - May a project take payments through a payment provider that keeps some of the payer's data for its own records? Today a payment provider is a helper only if it uses the data for nothing of its own. See [Data and privacy](DATA-AND-PRIVACY.md), Four words.

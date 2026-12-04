@@ -11,7 +11,7 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Ayni Commons, the Collective**: a home for open software and open hardware, and a community of the people who make and use them. It is the founder, the member projects, and the people who take part in its official places. Using or forking these documents does not make anyone part of it.
 - **Checklist**: the nine items in Projects that every member project keeps. They are not the nine promises; they show how a project keeps them. See [Projects](PROJECTS.md), The checklist.
 - **Citizen developer**: a person who is not a professional engineer and can still shape their own tools.
-- **Closed part**: a piece of a product whose source is not published. Only three kinds are allowed, each with a label. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+- **Closed part**: a piece of a product whose source is not published. Only three kinds are allowed, each with a label. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts. Code fixed inside a chip by its maker is not counted, on the conditions given there.
 - **Commit**: a saved change to a project's files, with a short note about what changed.
 - **Complete for individuals**: the rule that the free version does everything an individual needs. See [Who owns what](OWNERSHIP.md), May a project earn money.
 - **Contributor**: a person who sends work to a project, such as code, designs, documents or translations.
@@ -33,9 +33,9 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Member project**: a project that has been admitted and keeps the rules. It may say it is a member project of Ayni Commons. A founding project is one.
 - **Merge**: to add a proposed change to a project. A maintainer does it.
 - **Notice to a project**: a public, written message from the founder to a project that does not keep a rule. It names the checklist item or promise concerned. See [Projects](PROJECTS.md), When there is a problem.
-- **Open core**: a free, open version plus paid functions on top. Here the free version must be complete for individuals. On the project card it is one of the three kinds of openness: some parts of the project's own are, or will be, paid or closed. See Openness.
+- **Open core**: a free, open version plus paid functions on top. Here the free version must be complete for individuals. On the project card it is one of the three kinds of openness: some parts of the project's own are, or will be, paid or closed, within the rules on closed parts. See Openness.
 - **Open licence**: a permissive or copyleft licence, what people usually call open source. A non-commercial licence is accepted, but it is not an open licence. See Accepted licence. Outside this entry, "open" on its own, as in "open software" or "Open stays open", means that the source is published under an accepted licence.
-- **Openness**: what the project card says about how open a project is. There are three kinds: "Open source" (everything the project makes is open), "Open core" (open for individuals; some parts paid or closed) and "Source published, non-commercial" (source published; no commercial use). A non-commercial licence is never called open source. See [Projects](PROJECTS.md), The project card.
+- **Openness**: what the project card says about in which way a project is open. There are three kinds: "Open source" (everything the project makes is under open licences), "Open core" (open for individuals; some parts paid or closed) and "Source published, non-commercial" (source published; no commercial use). A non-commercial licence is never called open source. See [Projects](PROJECTS.md), The project card.
 - **Opt-in**: off until you choose to turn it on.
 - **Paid edition or service**: anything a project or its owner charges for in connection with the product. This includes paid editions, hosting, subscriptions, licence keys, apps, add-ons and support.
 - **Personal data**: any information about a person or their device that could be tied to them. Exact meaning: [Data and privacy](DATA-AND-PRIVACY.md), Four words.

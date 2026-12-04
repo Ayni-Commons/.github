@@ -102,7 +102,7 @@ A próxima governança é escrita quando duas coisas forem verdade. Cinco manten
 
 Eles vão tratar de um conselho e de como o guardião pode ser substituído. Qualquer governança que vier depois mantém as promessas do Contrato Social, a menos que a mudança siga a seção 4. Até lá, este arquivo vale.
 
-Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto. O primeiro sai em dezembro de 2027.
+Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto. O Coletivo foi publicado em dezembro de 2026, então o primeiro balanço cobre o seu primeiro ano e sai em dezembro de 2027.
 
 Nada aqui é uma estrutura final. É um primeiro esboço.
 
