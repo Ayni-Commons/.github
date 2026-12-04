@@ -13,7 +13,7 @@ We share one belief. You should be free to understand the things you use every d
 - Your data is never sold.
 - The free version does everything a person needs for themselves.
 
-Each member project shows a short card in its README, the first page of its repository. It tells you who owns the project, what is free, what is paid, what stays closed and what data it collects. You can find every member project in [Official places](OFFICIAL.md), Member projects. A project that stops keeping its promises comes off the list of member projects.
+Each member project shows a short card in its README, the first page of its repository. The card tells you who owns the project, what is free, what is paid, what stays closed and what data it collects. You can find every member project in [Official places](OFFICIAL.md), Member projects. A project that stops keeping its promises comes off the list of member projects.
 
 **What it does not mean.** We do not test or audit products. Being a member says nothing about quality, safety or support. It is a public commitment that anyone can check, not a certificate. Anyone can claim to be a member, so the list is what counts.
 
@@ -68,7 +68,7 @@ There is room for everyone, whether or not you write code.
 - **Follow along** on the Updates page of our website, ayni-cmns.org, or follow the organisation on GitHub, a website where people share the things they build.
 - **Contribute.** You need nobody's permission to send a change, and first-timers are welcome. Start with [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing, Your first contribution.
 - **Help without programming.** Read these pages and tell us what is unclear. Translate one. Try a product and write down what confused you. Tell a friend. See [Official places](OFFICIAL.md), Help wanted now.
-- **Bring a project.** First read the table at the top of [Projects](PROJECTS.md). Then open an issue, a public message on GitHub, in the organisation's `.github` repository. We are small, so a listing brings modest attention today.
+- **Bring a project.** First read the table at the top of [Projects](PROJECTS.md). Then open an issue, a public note, in the organisation's `.github` repository. We are small, so a listing brings modest attention today.
 - **Ask anything, or raise a concern.** Write to hello@ayni-cmns.org. You do not need a GitHub account. For conduct, see the [Code of Conduct](CODE_OF_CONDUCT.md). For security, see [Security](SECURITY.md).
 - **Support us** with your time or with goods, or by covering one of our bills directly. For now we do not accept money. See [Who owns what](OWNERSHIP.md), Supporting the Collective.
 
@@ -76,7 +76,7 @@ There is room for everyone, whether or not you write code.
 
 English is our working language for now, because it reaches the most people. It is not a test.
 
-- Write in the language you can. Machine translation is fine. Nobody is judged on their English.
+- Write in the language you can. Machine translation is fine. Nobody is corrected for their English.
 - These pages are also available in [Português (Brasil)](pt-BR/README.md) and [Italiano](it/README.md).
 - More translations are welcome. Each one says at the top that it is a translation and links to the English text.
 - If two versions differ, the English text counts until the community decides otherwise.

@@ -30,7 +30,7 @@ A report about the founder made in public follows this code too: it is about beh
 ## 3. Privacy and fairness
 
 - The reporter's name is not shared unless the reporter agrees.
-- Nobody may retaliate (punish or treat badly) against a person who reports in good faith. Making a report does not excuse your own behaviour elsewhere.
+- Nobody may retaliate (punish or treat badly) against a person who reports in good faith. Making a report does not excuse the rest of your behaviour.
 - The person reported hears what they are said to have done, and may answer.
 - Reports are about behaviour, not about opinions.
 - Reports are handled with care for everyone involved.

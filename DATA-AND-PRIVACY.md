@@ -78,7 +78,7 @@ A service that collects personal data is a data-collecting service. Before it st
 3. The project owner answers comments in public.
 4. If the service is the founder's own, the founder says so in the notice. See [Governance](GOVERNANCE.md), Interests.
 
-A service that already runs when its project joins does the same, and the project is not listed until it has. Data collected earlier under other terms is named in the data note, and any sharing stops before the project is listed. A big change (new kind of data, new purpose, new helper) repeats this section.
+A service that already runs when its project joins does the same, and the project is not listed until the service has done so. Data collected earlier under other terms is named in the data note, and any sharing stops before the project is listed. A big change (new kind of data, new purpose, new helper) repeats this section.
 
 ## 7. The data note
 

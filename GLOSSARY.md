@@ -8,7 +8,7 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Alpha**: an early test version, for people who like to try new things.
 - **Ayni**: an Andean practice of reciprocity. Help received is returned when others need it.
 - **Ayni Commons, the Collective**: a home for open software and open hardware, and a community of the people who make and use them. It is the founder, the member projects, and the people who take part in its official places. Using or forking these documents does not make anyone part of it.
-- **Checklist**: the nine items every member project keeps. They are not the nine promises; they show how a project keeps them. See [Projects](PROJECTS.md), The checklist.
+- **Checklist**: the nine items in Projects that every member project keeps. They are not the nine promises; they show how a project keeps them. See [Projects](PROJECTS.md), The checklist.
 - **Citizen developer**: a person who is not a professional engineer and can still shape their own tools.
 - **Closed part**: a piece of a product whose source is not published. Only three kinds are allowed, each with a label. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
 - **Commit**: a saved change to a project's files, with a short note about what changed.
@@ -31,7 +31,7 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Member**: a person who takes part. For now, membership is simply taking part.
 - **Member project**: a project that has been admitted and keeps the rules. It may say it is a member project of Ayni Commons. A founding project is one.
 - **Merge**: to add a proposed change to a project. A maintainer does it.
-- **Notice**: a public, written message from the founder to a project that does not keep a rule. It names the checklist item or promise concerned. See [Projects](PROJECTS.md), When there is a problem.
+- **Notice to a project**: a public, written message from the founder to a project that does not keep a rule. It names the checklist item or promise concerned. See [Projects](PROJECTS.md), When there is a problem.
 - **Open core**: a free, open version plus paid functions on top. Here the free version must be complete for individuals.
 - **Open licence**: a licence that lets anyone study, change, make and share the work. We accept permissive, copyleft and non-commercial licences, and a project says which kind it uses. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
 - **Opt-in**: off until you choose to turn it on.
@@ -43,7 +43,7 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **README**: the first page of a repository. It says what the project is and where to start.
 - **Repository**: the place where a project's files and their history are kept, for example on GitHub.
 - **Sharing**: letting anyone outside the project owner have or use personal data, for money, for a favour or for nothing. Exact meaning: [Data and privacy](DATA-AND-PRIVACY.md), Four words.
-- **Sign-off**: a line added to a commit that says you wrote the change, or have the right to share it. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing.
+- **Sign-off**: a line added to a commit that says you wrote the change, or have the right to share it under the project's licence. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing.
 - **Source**: the plans a product is built from. For software, the text of the program. For hardware, the design files.
 - **Steward**: the person who looks after the organisation and decides when discussion does not settle a matter. Today this is the founder.
 - **Supporter**: a person or group that helps the Collective with work, with goods, or by paying one of its bills directly. Giving to a project owner does not make you a supporter of the Collective.

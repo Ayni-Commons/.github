@@ -77,7 +77,7 @@ Rules: [Projects](PROJECTS.md), sections 1 to 5.
 
 ## 5. A paid service
 
-Diego's project makes a sensor dashboard. Its free version does everything one person needs, with their own data. A paid edition adds company sign-on, which only organisations need. His card lists it by name.
+Diego's project makes an invented product, a sensor dashboard. Its free version does everything one person needs, with their own data. A paid edition adds company sign-on, which only organisations need. His card lists it by name.
 
 ```
 Cost: free version, plus the Company edition

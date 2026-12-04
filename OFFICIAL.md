@@ -61,9 +61,9 @@ This is the one public list of member projects. A project is a member while it i
 
 | Project | Owner | Licence kind | Free basic version | Paid edition or service | Personal data | Since |
 |---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0, your choice) | Yes: the editor and the toolkit, always free. First public alpha available | Reyin Cloud, planned: only functions that matter to organisations | The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | Founding project |
+| Reyin | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: the editor and the toolkit, always free. First public alpha available | Reyin Cloud, planned: only functions that matter to organisations | The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | Founding project |
 | Giano | Fernando Mazzilli (the founder) | Open source, copyleft (AGPL-3.0-or-later for firmware, CERN-OHL-S-2.0 for the 3D models) | Yes: all firmware and the 3D models. In development; alpha expected in December 2026 | Development kits, pre-assembled keys, services and deployment tools for organisations, tools for vendors | The free version collects nothing. Kit sales: anonymous purchase statistics only | Founding project |
-| GianOS | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0, your choice) | Yes: everything. In development; alpha expected in December 2026 | None | Collects nothing | Founding project |
+| GianOS | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: everything. In development; alpha expected in December 2026 | None | Collects nothing | Founding project |
 
 A project marked "owner changing" is waiting for its new owner to confirm the checklist.
 

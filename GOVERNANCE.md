@@ -25,7 +25,7 @@ The founder is the steward. The steward:
 - admits projects (see [Projects](PROJECTS.md), Joining);
 - decides when discussion does not settle a matter.
 
-From now on, the founder:
+The founder accepts these limits now. The founder:
 
 1. decides in public, with reasons;
 2. does not weaken a promise of the [Social Contract](SOCIAL-CONTRACT.md) alone (see section 4);

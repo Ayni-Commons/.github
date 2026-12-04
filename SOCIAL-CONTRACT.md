@@ -3,7 +3,7 @@ Version 0.7 · Ayni Commons, in incubation · 2026-12-03
 
 A community agreement, written in plain words. It will grow with the people who join.
 
-Welcome. Read this first. It takes about five minutes. Other files link back here for the promises.
+Welcome. Read this before the other documents. It takes about five minutes. Other files link back here for the promises.
 
 ## 1. What membership tells you
 
@@ -21,9 +21,9 @@ The community is open to you. Anyone can use, read, comment, contribute and prop
 
 The name comes from ayni, an Andean practice. When someone helps you, you return the help when others need it. We build on that idea.
 
-We also build on two more ideas. A global citizen is someone who takes part in a shared world beyond one country. A citizen developer is someone who is not a professional engineer and can still shape their own tools. You do not need to program to take part.
+Two more ideas guide us. A global citizen takes part in a shared world beyond one country. A citizen developer is not a professional engineer, and can still shape their own tools. You do not need to program to take part.
 
-We want you to be free to understand how the devices you use every day work, at the depth you choose. You can always look inside, and we help you get there. You can start using a product right away and learn more at your own pace. Everyone can use basic, essential services free of charge, without giving away their personal data.
+We want you to be free to understand how the devices you use every day work, at the depth you choose. You can always look inside, and we help you get there. You can start using a product right away and learn more at your own pace. Everyone can use basic, essential services free of charge, without handing over or selling their personal data.
 
 ## 3. Our nine promises
 

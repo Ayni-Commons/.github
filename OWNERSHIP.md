@@ -7,7 +7,7 @@ This file says who owns what, whether a project may earn money, and how you can 
 
 ## 1. Who owns what
 
-1. **A project and its income** belong to its project owner. The owner keeps everything the project earns, and looks after what comes with that income. This holds for every project owner, the founder included.
+1. **A project and its income** belong to its project owner. The owner keeps everything the project earns, and is responsible for what comes with that income. This holds for every project owner, the founder included.
 2. **Each contribution** belongs to its author. It is shared under the project's licence.
 3. **A project's own name** belongs to its project owner.
 4. **The Collective's domain, accounts and list of member projects** are kept by the founder for the Collective, never for private use.
