@@ -74,7 +74,7 @@ Anyone can read what was decided and why.
 - Free services, consent and your data: [Data and privacy](DATA-AND-PRIVACY.md).
 - Earning money and the rule "complete for individuals": [Who owns what](OWNERSHIP.md), May a project earn money.
 - Licences: [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
-- Who is a member: [Official places](OFFICIAL.md), Member projects.
+- Which projects are members: [Official places](OFFICIAL.md), Member projects.
 - Leaving or being asked to leave: [Projects](PROJECTS.md), Leaving.
 - How decisions are made: [Governance](GOVERNANCE.md). Words: [Glossary](GLOSSARY.md).
 

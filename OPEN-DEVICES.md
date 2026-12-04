@@ -92,4 +92,4 @@ A project that makes a device ticks these in its README. A tick needs a link, or
 - [ ] Parts list, schematics, opening notes and places to buy parts are published.
 - [ ] The end-of-support date is announced.
 
-The rest of the checklist (licence, closed parts, data note) is in [Projects](PROJECTS.md), The checklist. A tick that is not true is a problem. See [Projects](PROJECTS.md), When there is a problem. For layer 3, an honest "not yet" with a date is not a problem. It is never allowed for layer 4, nor for layer 2 once the device is sold or shipped.
+The rest of the checklist (licence, closed parts, data note) is in [Projects](PROJECTS.md), The checklist. A tick that is not true is a problem. See [Projects](PROJECTS.md), When there is a problem. For layer 3, and for layer 2 until the device is sold or shipped, an honest "not yet" with a date is not a problem. It is never allowed for layer 4, nor for layer 2 once the device is sold or shipped.
