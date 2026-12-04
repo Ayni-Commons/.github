@@ -102,7 +102,7 @@ Quando cinque manutentori conteggiati (sezione 4) sono attivi in almeno due prog
 
 Si occuperanno di un consiglio e del modo in cui si può sostituire il custode. Qualunque governance venga dopo mantiene le promesse del Contratto sociale, a meno che una modifica non segua la sezione 4. Fino ad allora, questo file resta valido.
 
-Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto. Il primo esce a dicembre 2027.
+Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto.
 
 Niente qui è una struttura definitiva. È un primo schizzo.
 

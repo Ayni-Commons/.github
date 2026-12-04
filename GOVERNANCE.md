@@ -101,7 +101,7 @@ When five maintainers who count (section 4) are active in at least two member pr
 
 They will cover a council and how the steward can be replaced. Whatever governance comes next keeps the promises of the Social Contract, unless a change follows section 4. Until then, this file stands.
 
-Once a year, in December, the founder publishes a short review. It says what changed, how many maintainers count, and what is still open. The first is published in December 2027.
+Once a year, in December, the founder publishes a short review. It says what changed, how many maintainers count, and what is still open.
 
 Nothing here is a final structure. It is a first sketch.
 

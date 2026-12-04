@@ -16,7 +16,6 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 ## 2. Projetos e licenças
 
 - Como um projeto que vende licenças comerciais deve coletar a autorização de cada contribuidor? Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças comerciais. Por enquanto, cada projeto publica o seu próprio texto.
-- Um projeto de dispositivo deve publicar a camada 4, os arquivos de design, no dia em que entra, ou até o primeiro dia em que o dispositivo é vendido ou enviado? Veja [Dispositivos abertos](OPEN-DEVICES.md), Camadas de documentação.
 - Todo dispositivo de segurança, como uma chave ou uma fechadura, deveria deixar o dono instalar nele a sua própria versão compilada? Hoje cada projeto diz na camada 1 o que permite, e por quê. Veja [Dispositivos abertos](OPEN-DEVICES.md), O que um dispositivo nunca faz.
 - Onde exatamente fica a linha entre um indivíduo e uma organização: por exemplo, uma família, ou um grupo de amigos que divide uma instalação? Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 - Um serviço hospedado pago deveria incluir uma franquia gratuita, como algum espaço de armazenamento sem custo? Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
