@@ -1,9 +1,10 @@
 # Licenças e contribuição
 Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../LICENSING-AND-CONTRIBUTING.md).
 
-Este arquivo diz quais licenças os projetos membros usam e como você pode contribuir. É um prazer ter você aqui; todas as pessoas são bem-vindas. As promessas por trás dele estão em [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+Este arquivo diz quais licenças os projetos membros usam e como você pode contribuir. Todas as pessoas são bem-vindas. As promessas por trás dele estão no [Contrato Social](SOCIAL-CONTRACT.md).
 
 ## 1. Licenças
 
@@ -12,14 +13,14 @@ Este arquivo diz quais licenças os projetos membros usam e como você pode cont
    - **Permissiva**, como MIT ou Apache-2.0. Preferimos essas para bibliotecas reutilizáveis, porque outros projetos conseguem construir sobre elas com mais facilidade.
    - **Copyleft**, como a GNU GPL, a LGPL ou a AGPL. As versões modificadas que forem compartilhadas continuam sob a mesma licença.
    - **Não comercial**, como a Creative Commons BY-NC-SA. Qualquer pessoa pode usar, estudar, modificar e compartilhar o trabalho, mas não pode vendê-lo nem usá-lo comercialmente sem a concordância do dono.
-3. **Diga qual tipo.** Uma licença permissiva ou copyleft é o que as pessoas costumam chamar de código aberto. Uma licença não comercial não é: muitas pessoas e muitas coleções de software não a contam como código aberto. Por isso, um projeto com licença não comercial diz "código-fonte publicado, licença não comercial" no seu cartão, e não chama o produto de "código aberto".
+3. **Diga qual tipo.** Uma licença permissiva ou copyleft é o que as pessoas costumam chamar de código aberto. Uma licença não comercial não é: a Definição de Código Aberto (Open Source Definition), publicada pela Open Source Initiative, não permite limites ao uso comercial. Por isso, um projeto com licença não comercial diz "código-fonte publicado, licença não comercial" no seu cartão, e não chama o produto de "código aberto".
 4. **Hardware, documentos e dados** seguem os mesmos três tipos. Exemplos: CERN-OHL para hardware, e Creative Commons BY ou BY-SA para documentos.
 5. Cada projeto diz no seu README qual licença cobre qual parte.
 6. Um projeto pode acrescentar regras, mas nunca regras que tirem o que a licença dá.
-7. O que foi liberado sob uma dessas licenças não é retirado. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
+7. O que foi publicado sob uma dessas licenças não é retirado. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
 8. Uma licença que só deixa as pessoas lerem o código-fonte, sem modificar nem compartilhar, não é aceita.
 9. A licença de cada projeto está no seu repositório. Veja o repositório de cada um para a licença do Reyin, do Giano e do GianOS.
-10. Um arquivo de licença fica no topo do repositório, para que quem visita o encontre em um clique.
+10. Um arquivo de licença fica na raiz do repositório, para que quem visita o encontre em um clique.
 11. Um arquivo novo em um repositório ou diz qual é a sua licença ou é coberto pelo arquivo de licença. Arquivos de outras pessoas mantêm o aviso de licença deles.
 
 ## 2. Como contribuir
@@ -36,15 +37,15 @@ Este arquivo diz quais licenças os projetos membros usam e como você pode cont
 6. Abra um pull request: uma mensagem que pede ao projeto que incorpore a sua mudança.
 7. Um mantenedor responde.
 
-O sign-off acrescenta uma linha ao seu commit: `Signed-off-by: Seu Nome <seu e-mail>`. Ela quer dizer: "Eu escrevi isto, ou tenho o direito de compartilhar sob a licença deste projeto." Use o nome e o e-mail das suas configurações do Git. Na dúvida, pergunte ao projeto. Esqueceu? Rode `git commit --amend -s` para o último commit. O sign-off é exigido a partir do dia em que um projeto entra, e não para o histórico anterior.
+O sign-off acrescenta uma linha ao seu commit: `Signed-off-by: Seu Nome <seu e-mail>`. Ela quer dizer: "Eu escrevi isto, ou tenho o direito de compartilhar sob a licença deste projeto." Use o nome e o e-mail das suas configurações do Git. A linha é pública e fica no histórico do projeto. Na dúvida, pergunte ao projeto. Esqueceu? Rode `git commit --amend -s` para o último commit. O sign-off é exigido a partir do dia em que um projeto entra, e não para o histórico anterior.
 
-Errar é normal, e quem revisa explica. Somos voluntários, uma resposta pode levar dias ou semanas, e não tem problema perguntar de novo.
+Errar é normal, e quem revisa explica. Somos voluntários: uma resposta pode levar dias ou semanas, e não tem problema perguntar de novo.
 
 ### As regras
 
 1. **Você mantém os seus direitos autorais.** O Coletivo não pede cessão de direitos autorais.
-2. Você contribui sob a licença do próprio projeto. Outras pessoas podem usar a sua mudança sob a mesma licença do resto do projeto, e você continua sendo o autor. A única exceção é uma concessão prevista na seção 3.
-3. **Sign-off.** Cada commit tem a linha de sign-off descrita acima. Ela confirma o Developer Certificate of Origin.
+2. Você contribui sob a licença do próprio projeto. Outras pessoas podem usar a sua mudança sob a mesma licença do resto do projeto, e você continua sendo o autor. A única exceção é uma autorização prevista na seção 3.
+3. **Sign-off.** Cada commit tem a linha de sign-off descrita acima. Ela confirma o Developer Certificate of Origin (Certificado de Origem do Desenvolvedor), um texto curto e padrão que diz que você tem o direito de enviar a sua mudança.
 4. Um projeto tem um guia de contribuição. Ele diz como configurar, como propor uma mudança, como são as revisões e quem decide. Um modelo está no fim deste arquivo.
 5. O Código de Conduta vale. Veja [Código de Conduta](CODE_OF_CONDUCT.md).
 6. Pessoas que estão começando são bem-vindas. Um projeto diz quais tarefas são boas para uma primeira mudança.
@@ -53,21 +54,21 @@ Errar é normal, e quem revisa explica. Somos voluntários, uma resposta pode le
 
 ### Documentos e dados
 
-1. Guias, READMEs e arquivos de projeto são documentos. Eles trazem a sua própria linha de licença, para que o leitor saiba o que pode copiar.
-2. Um projeto que publica dados, como um conjunto de testes ou um banco de dados de peças, diz quem pode usá-los e como.
+1. Guias, READMEs e arquivos de design são documentos. Eles trazem a sua própria linha de licença, para que o leitor saiba o que pode copiar.
+2. Um projeto que publica dados, como um conjunto de dados de teste ou um banco de dados de peças, diz quem pode usá-los e como.
 3. Imagens em um repositório dizem de onde vieram.
 4. Se uma parte de um repositório tem uma licença diferente, o README a lista.
 
 ## 3. Licenças comerciais
 
-Alguns projetos querem vender o seu código sob uma licença comercial separada, além da aberta. Para isso precisam de uma concessão do contribuidor: uma autorização curta, por escrito, de cada contribuidor, que permite ao dono do projeto vender também a contribuição sob uma licença comercial. Não é uma cessão de direitos autorais.
+Alguns projetos querem vender o seu código sob uma licença comercial separada, além da aberta. Para isso precisam de uma autorização do contribuidor: uma permissão curta, por escrito, de cada contribuidor, que permite ao dono do projeto vender também a contribuição sob uma licença comercial. Não é uma cessão de direitos autorais.
 
-1. O projeto diz isso no topo do seu guia de contribuição e inclui o link para o texto da concessão.
-2. O texto da concessão é publicado antes de o projeto aceitar contribuições de fora. Ele diz em palavras simples o que o projeto pode fazer com uma contribuição.
+1. O projeto diz isso no topo do seu guia de contribuição e inclui o link para o texto da autorização.
+2. O texto da autorização é publicado antes de o projeto aceitar contribuições de fora. Ele diz em palavras simples o que o projeto pode fazer com uma contribuição.
 3. O mesmo texto vale para todo mundo. Ele nunca é mudado para contribuições já feitas.
 4. Cada projeto fundador diz no seu próprio guia de contribuição se usa uma. Por enquanto, cada projeto publica o seu próprio texto. Veja [Perguntas em aberto](OPEN-QUESTIONS.md).
 5. A licença aberta continua disponível para todos, em cada versão lançada, inclusive para o trabalho contribuído enquanto o projeto era membro.
-6. Isso nunca permite que uma edição paga retenha o que um indivíduo precisa. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
+6. Isso nunca permite que uma edição paga retenha aquilo de que um indivíduo precisa. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 
 ## 4. Partes fechadas
 
@@ -101,10 +102,10 @@ Um projeto que não tem parte fechada diz isso no seu README: "Nenhuma parte fec
 Copie isto para o `CONTRIBUTING.md` do projeto e preencha.
 
 ```
-# Contribuindo para <projeto>
+# Como contribuir com <projeto>
 
 Licença: <nome da licença e onde está o texto completo>
-Licença comercial: nenhuma  /  sim: <uma frase simples, e um link para o texto da concessão>
+Licença comercial: nenhuma  /  sim: <uma frase simples, e um link para o texto da autorização>
 Você mantém os seus direitos autorais. Faça o sign-off de cada commit com: git commit -s
 (isso confirma o Developer Certificate of Origin).
 
@@ -113,7 +114,7 @@ Como propor uma mudança:  <primeiro uma issue? um pull request? como são as re
 Quem decide:  <mantenedores, pelo nome no GitHub>
 Boas primeiras tarefas:  <rótulo ou link>
 Ferramentas de IA: permitidas. Diga isso no pull request. Entenda o que você envia.
-Conduta: https://github.com/<organização>/.github  (Código de Conduta)
+Conduta: https://github.com/Ayni-Commons/.github  (Código de Conduta)
 Problemas de segurança: veja SECURITY.md. Não abra uma issue pública.
 Dúvidas:  <onde perguntar>
 ```

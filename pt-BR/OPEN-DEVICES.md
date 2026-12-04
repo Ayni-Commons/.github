@@ -1,16 +1,17 @@
 # Dispositivos abertos
 Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../OPEN-DEVICES.md).
 
-Este arquivo é para projetos membros que fazem um dispositivo e para o software que roda nele. Ele também diz o que esperar de um dispositivo assim. A promessa por trás dele está em [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md). Os termos são explicados em [GLOSSARY.md](GLOSSARY.md).
+Este arquivo é para projetos membros que fazem um dispositivo e para o software que roda nele. Ele também diz o que esperar de um dispositivo assim. A promessa por trás dele está no [Contrato Social](SOCIAL-CONTRACT.md). Os termos são explicados no [Glossário](GLOSSARY.md).
 
 ## 1. A ideia
 
 1. Todo mundo é livre para entender como funcionam os dispositivos que usa todos os dias, na profundidade que escolher.
 2. Entender está sempre ao seu alcance. Uma pessoa pode ler cada camada que estiver escrita, sem conta, sem pagamento e sem compromisso.
-3. Um dispositivo é claro desde o primeiro dia. Uma pessoa consegue configurar, usar, pedir ajuda e deixar o dispositivo lendo apenas a primeira camada da seção 2 e o guia do usuário que ela indica. Cada camada mais profunda é um convite para aprender mais, no ritmo do leitor.
-4. Isso é um dever do projeto, e qualquer pessoa pode conferir. Se um recurso exige que o leitor estude os arquivos de projeto ou o código-fonte, o projeto não cumpriu o dever.
+3. Um dispositivo é claro desde o primeiro dia. Uma pessoa consegue configurar, usar, pedir ajuda e deixar de usar o dispositivo lendo apenas a primeira camada da seção 2 e o guia do usuário que ela indica. Cada camada mais profunda é um convite para aprender mais, no ritmo do leitor.
+4. Isso é um dever do projeto, e qualquer pessoa pode conferir. Se um recurso exige que o leitor estude os arquivos de design ou o código-fonte, o projeto não cumpriu o dever.
 5. Onde a camada 2 ou 3 ainda não foi escrita, o projeto diz isso e dá uma data. Ele não deixa uma lacuna em silêncio. A camada 4 não admite "ainda não" (seção 2).
 
 ## 2. Camadas de documentação
@@ -24,12 +25,12 @@ Um dispositivo tem quatro camadas. Cada uma tem um link no README do projeto.
 | 1 | O que este dispositivo faz | Uma página, em palavras simples |
 | 2 | Guia do usuário | Configuração, uso diário, atualização, redefinição e recuperação |
 | 3 | Guia de montagem e reparo | Como funciona, como abrir, consertar e remontar |
-| 4 | Arquivos de projeto e código-fonte | Esquemas elétricos, layout da placa, arquivos mecânicos, lista de materiais, código-fonte, passos de compilação |
+| 4 | Arquivos de design e código-fonte | Esquemas elétricos, layout da placa, arquivos mecânicos, lista de materiais, código-fonte, passos de compilação |
 
 **A camada 1 é um arquivo chamado `WHAT-IT-DOES.md`.** Ele cabe numa página. Ele diz:
 
 1. O que o dispositivo faz.
-2. O que ele nunca faz. Por exemplo: nunca precisa de conta, nunca envia dados sem a sua escolha, não pode ser desligado à distância.
+2. O que ele nunca faz. Por exemplo: nunca precisa de conta, nunca envia dados sem que você autorize, não pode ser desligado à distância.
 3. O que ele precisa da rede e o que deixa de funcionar offline.
 4. Quais partes são fechadas, usando os rótulos de [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
 5. Como parar de usá-lo e levar os seus dados com você.
@@ -45,7 +46,7 @@ Regras para todas as camadas:
 - A camada 4 é publicada até o dia em que o dispositivo é vendido ou enviado. Para um dispositivo, "ainda não" nunca vale para ela.
 - As camadas 2 e 3 podem ser marcadas como "planejadas", com uma lista do que falta e uma data.
 - Uma imagem ou diagrama tem uma descrição em texto.
-- O README tem uma tabelinha: uma linha para cada camada, "presente", "parcial" ou "planejada".
+- O README tem uma pequena tabela: uma linha para cada camada, "presente", "parcial" ou "planejada".
 
 ## 3. O que um dispositivo nunca faz
 
@@ -66,17 +67,17 @@ Um dispositivo que não pode ser consertado nem entendido é um dispositivo que 
 
 1. O projeto publica uma lista de peças, esquemas elétricos e notas sobre como abrir o dispositivo.
 2. Ele diz onde cada peça substituível pode ser comprada.
-3. Ele não impede o reparo pela forma como o produto foi desenhado ou por software, a menos que segurança o exija. Nesse caso, explica por quê na camada 3.
+3. Ele não impede o reparo pelo design do produto ou por software, a menos que a segurança física ou digital o exija. Nesse caso, explica por quê na camada 3.
 4. Abrir ou consertar o dispositivo não encerra, por si só, nenhuma ajuda que o projeto ofereça.
 5. O projeto consegue recompilar a partir do código-fonte: publica os passos de compilação, com as versões das ferramentas, para que uma pessoa os siga numa máquina limpa. Partes que não podem ser recompiladas, como o firmware fechado do fabricante de um chip, são rotuladas.
 6. Cada versão lançada tem uma lista de peças, e de componentes de software, que uma pessoa pode ler.
-7. **Fim do suporte.** O projeto anuncia, no repositório, na camada 1 e onde o dispositivo é vendido, a data até a qual dá correções de segurança. Quando essa data passa, os arquivos de projeto, o código-fonte e os guias continuam abertos, para que outras pessoas possam seguir em frente.
+7. **Fim do suporte.** O projeto anuncia, no repositório, na camada 1 e onde o dispositivo é vendido, a data até a qual dá correções de segurança. Quando essa data passa, os arquivos de design, o código-fonte e os guias continuam abertos, para que outras pessoas possam seguir em frente.
 8. Se o projeto parar, ele diz isso em público e indica o repositório.
 9. Correções e avisos de segurança continuam gratuitos enquanto durar o suporte. Veja [Segurança](SECURITY.md).
 
 ## 5. Autoavaliação
 
-Um projeto que faz um dispositivo marca estes itens no seu README. Uma marca exige um link, ou uma frase curta e simples.
+Um projeto que faz um dispositivo marca estes itens no seu README. Cada item marcado precisa de um link, ou de uma frase curta e simples.
 
 - [ ] A camada 1, `WHAT-IT-DOES.md`, existe e cabe numa página.
 - [ ] Uma pessoa consegue configurar e usar o dispositivo só com a camada 1 e o guia do usuário.
@@ -88,7 +89,7 @@ Um projeto que faz um dispositivo marca estes itens no seu README. Uma marca exi
 - [ ] A camada 1 diz se o dono pode instalar a sua própria versão compilada e, se não, por quê.
 - [ ] As atualizações são opcionais, e o jeito de se recuperar está escrito.
 - [ ] Os passos de compilação funcionam numa máquina limpa.
-- [ ] Lista de peças, esquemas elétricos, notas de abertura e lugares para comprar peças estão publicados.
+- [ ] Lista de peças, esquemas elétricos, instruções para abrir o dispositivo e lugares para comprar peças estão publicados.
 - [ ] A data de fim do suporte está anunciada.
 
-O resto da lista de requisitos (licença, partes fechadas, nota de dados) está em [Projetos](PROJECTS.md), A lista de requisitos. Uma marca que não é verdadeira é um problema. Veja [Projetos](PROJECTS.md), Quando há um problema. Um "ainda não" honesto, com data, não é um problema para as camadas 2 e 3. Para a camada 4, nunca é permitido.
+O resto da lista de requisitos (licença, partes fechadas, nota de dados) está em [Projetos](PROJECTS.md), A lista de requisitos. Marcar um item que não é verdade é um problema. Veja [Projetos](PROJECTS.md), Quando há um problema. Para as camadas 2 e 3, um "ainda não" honesto, com data, não é um problema. Para a camada 4, nunca é permitido.

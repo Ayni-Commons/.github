@@ -1,16 +1,17 @@
 # Quem é dono de quê
 Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../OWNERSHIP.md).
 
-Este arquivo diz quem é dono de quê, se um projeto pode ganhar dinheiro e como você pode apoiar o Coletivo. As promessas por trás dele estão em [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+Este arquivo diz quem é dono de quê, se um projeto pode ganhar dinheiro e como você pode apoiar o Coletivo. As promessas por trás dele estão no [Contrato Social](SOCIAL-CONTRACT.md).
 
 ## 1. Quem é dono de quê
 
-1. **Um projeto e a sua renda** pertencem ao dono do projeto. O dono fica com tudo o que o projeto ganha e cuida das próprias obrigações que vêm com essa renda. Isso vale para todo dono de projeto, o fundador inclusive.
+1. **Um projeto e a sua renda** pertencem ao dono do projeto. O dono fica com tudo o que o projeto ganha e cuida do que vem junto com essa renda. Isso vale para todo dono de projeto, o fundador inclusive.
 2. **Cada contribuição** pertence ao seu autor. Ela é compartilhada sob a licença do projeto.
 3. **O nome próprio de um projeto** pertence ao dono do projeto.
-4. **O domínio, as contas e a lista de projetos membros do Coletivo** são mantidos pelo fundador para o Coletivo, nunca para uso particular.
+4. **O domínio, as contas e a lista de projetos membros do Coletivo** são guardados pelo fundador em nome do Coletivo, nunca para uso particular.
 5. **Os dados dos usuários** pertencem aos usuários.
 
 ## 2. Um projeto pode ganhar dinheiro?
@@ -20,16 +21,16 @@ Pode. O Coletivo não leva nenhuma parte e não pede nenhuma. O Ayni Commons ace
 ### O que a regra diz
 
 1. **A versão gratuita é completa para indivíduos.** Ela faz tudo de que uma pessoa pode precisar para usar o produto por completo, para si mesma: toda função pensada para uso pessoal, nos próprios dispositivos, com os próprios dados. O código-fonte dela é publicado. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
-2. **Só funções que interessam apenas a organizações podem ser vendidas.** Elas podem ficar de fora da versão gratuita, e o código delas pode continuar fechado, com um rótulo. Exemplos: login único com o diretório de uma empresa (SAML), multilocação (multi-tenancy: uma instalação atendendo vários clientes separados) (uma instalação atendendo vários clientes separados), atestação corporativa (enterprise attestation), gerenciamento central de muitos usuários ou dispositivos e relatórios de auditoria para uma organização. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+2. **Só as funções que interessam apenas a organizações podem ser vendidas.** Elas podem ficar de fora da versão gratuita, e o código delas pode continuar fechado, com um rótulo. Exemplos: login único com o diretório de uma empresa (SAML), multilocação (multi-tenancy: uma instalação que atende vários clientes separados), atestação corporativa (enterprise attestation: um jeito de uma empresa confirmar quais chaves de segurança a sua equipe usa), gerenciamento central de muitos usuários ou dispositivos e relatórios de auditoria para uma organização. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
 3. **A pergunta a fazer:** uma pessoa que usa o produto para si alguma vez precisaria disto? Se sim, pertence à versão gratuita. Na dúvida, o projeto pergunta em público no seu repositório e espera 14 dias.
-4. **Nunca só pagos, em qualquer edição:** correções de segurança; proteções de que um indivíduo precisa, como login em duas etapas, criptografia e backups dos próprios dados; exportação e exclusão dos próprios dados; qualquer coisa de que uma pessoa precise para usar, entender, consertar, proteger ou deixar o produto.
+4. **Nunca exclusivos da versão paga, em nenhuma edição:** correções de segurança; proteções de que um indivíduo precisa, como verificação em duas etapas, criptografia e backups dos próprios dados; exportação e exclusão dos próprios dados; qualquer coisa de que uma pessoa precise para usar, entender, consertar, proteger ou deixar de usar o produto.
 5. **A versão gratuita não encolhe.** Uma função que estava na versão gratuita não é passada para uma edição paga.
 6. **Um projeto também pode vender** hospedagem, operação, comodidade e suporte da versão gratuita.
 7. **O cartão lista cada função só paga pelo nome,** para que o leitor veja o que só a edição paga oferece.
 
 ### O teste prático
 
-Para cada versão lançada que tem uma edição ou serviço pago, o dono do projeto roda este teste e publica o resultado nas notas de versão. Qualquer outra pessoa pode repeti-lo em qualquer projeto membro e publicar o resultado. Um resultado reprovado vale até ser corrigido.
+Para cada versão lançada que tem uma edição ou serviço pago, o dono do projeto roda este teste e publica o resultado nas notas de versão. Qualquer outra pessoa pode repeti-lo em qualquer projeto membro e publicar o resultado. Uma reprovação no teste prático continua valendo até que o problema seja corrigido.
 
 1. Numa máquina limpa, só com o repositório aberto e os passos publicados, uma pessoa consegue compilar e rodar a versão gratuita sem conta, sem chave e sem chamar nada pago?
 2. A edição ou serviço pago tem alguma função de que um indivíduo precise?
@@ -44,8 +45,8 @@ O dono do projeto diz isso nas notas de versão, em palavras simples, e corrige.
 
 ## 3. Apoiar o Coletivo
 
-O Coletivo não recebe dinheiro diretamente, e nenhum dinheiro para ele jamais vai para uma conta pessoal, a do fundador inclusive.
+O Coletivo não recebe dinheiro, e nenhum dinheiro destinado a ele jamais vai para uma conta pessoal, nem para a do fundador.
 
-Agradecemos por pensar em nós. Hoje você pode apoiar o Coletivo com trabalho, com bens ou pagando uma das suas contas diretamente ao fornecedor. Doações em dinheiro ficam para depois. Elas só começam quando os primeiros membros tiverem escolhido, em público, como recebê-las. Uma doação não compra voto, prioridade, dados nem voz extra.
+Agradecemos por pensar em nós. Hoje você pode apoiar o Coletivo com trabalho, com materiais e equipamentos ou pagando uma das suas contas diretamente ao fornecedor. Doações em dinheiro ficam para depois. Elas só começam quando os primeiros membros tiverem escolhido, em público, como recebê-las. Uma doação não compra voto, prioridade, dados nem voz extra.
 
 **Uma doação a um projeto vai para o dono desse projeto, não para o Coletivo.** Todo link de doação em um projeto membro diz quem recebe o dinheiro. Retribuir ao Coletivo é voluntário, e não retribuir nunca é motivo para um aviso. Detalhes, necessidades em aberto e a lista de doações: [Canais oficiais](OFFICIAL.md).

@@ -1,13 +1,14 @@
 # Governança
 Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../GOVERNANCE.md).
 
-É assim que o Coletivo é conduzido enquanto é pequeno. A ideia é que seja substituído conforme a comunidade crescer. Veja a seção 7.
+É assim que o Coletivo é conduzido enquanto é pequeno. Este modelo foi pensado para ser substituído conforme a comunidade crescer. Veja a seção 7.
 
 ## 1. Onde estamos
 
-O Ayni Commons é uma casa para software aberto e hardware aberto, e uma comunidade das pessoas que os fazem e os usam. Um projeto na sua lista de projetos membros diz que cumpre as nove promessas. O Ayni Commons está em incubação, o que quer dizer que está só começando. Por enquanto o fundador a lidera e tem a palavra final, em público.
+O Ayni Commons é uma casa para software e hardware abertos, e uma comunidade de quem os cria e os usa. Um projeto na sua lista de projetos membros diz que cumpre as nove promessas. O Ayni Commons está em incubação, o que quer dizer que está só começando. Por enquanto o fundador o lidera e tem a palavra final, em público.
 
 Três coisas mantêm isso justo:
 
@@ -25,12 +26,12 @@ O fundador é o guardião. O guardião:
 - admite projetos (veja [Projetos](PROJECTS.md), Entrada);
 - decide quando a discussão não resolve um assunto.
 
-O fundador aceita agora estes limites:
+A partir de agora, o fundador:
 
-1. Decidir em público, com motivos.
-2. Não enfraquecer sozinho uma promessa do [Contrato Social](SOCIAL-CONTRACT.md). Veja a seção 4.
-3. Declarar, em público e antes de decidir, qualquer interesse pessoal na decisão. Veja a seção 5.
-4. Manter as contas, o domínio e a lista de projetos membros do Coletivo para o Coletivo, e não para uso particular. O fundador os lista em [Canais oficiais](OFFICIAL.md).
+1. decide em público, com motivos;
+2. não enfraquece sozinho uma promessa do [Contrato Social](SOCIAL-CONTRACT.md) (veja a seção 4);
+3. declara, em público e antes de decidir, qualquer interesse pessoal na decisão (veja a seção 5);
+4. guarda as contas, o domínio e a lista de projetos membros do Coletivo em nome do Coletivo, e não para uso particular, e os lista em [Canais oficiais](OFFICIAL.md).
 
 ## 3. Como as decisões são tomadas
 
@@ -41,7 +42,7 @@ O fundador aceita agora estes limites:
 
 Aqui vai um exemplo simples. Alguém propõe um projeto novo. As pessoas comentam por 14 dias. Depois o fundador decide e escreve por quê. Qualquer pessoa pode ler.
 
-O prazo para comentar depende do assunto. Os prazos estão nas seções 4 e 5 e nos arquivos que tratam de cada tema.
+O prazo para comentar depende do assunto. Os prazos estão nas seções 4, 6 e 7 e nos arquivos que tratam de cada tema.
 
 ## 4. Mudar estes documentos
 
@@ -55,13 +56,13 @@ Antes disso, o fundador se compromete a não enfraquecer promessa nenhuma. Forta
 
 - uma mudança nesta seção;
 - uma mudança numa palavra do glossário que uma promessa usa;
-- uma mudança numa regra de outro arquivo que carrega uma promessa.
+- uma mudança numa regra de outro arquivo que dá forma a uma promessa.
 
 Se alguém disser, no período de comentários e com um motivo, que uma mudança enfraquece uma promessa, ela é tratada como enfraquecimento.
 
 **Regras para toda mudança.**
 
-- Nenhuma mudança retroage: ela nunca se aplica ao que aconteceu antes dela.
+- Nenhuma mudança vale para o passado: ela nunca se aplica ao que aconteceu antes dela.
 - Um novo dever para os projetos membros alcança os projetos existentes 90 dias depois de decidido.
 - Os comentários são pesados pelos seus motivos, não contados. Muitas contas dizendo a mesma coisa pesam o mesmo que uma só.
 
@@ -77,7 +78,7 @@ No máximo duas pessoas contam por projeto. Mantenedores dos projetos do própri
 
 O fundador também lidera os três primeiros projetos. Dizemos isso com todas as letras, para que todos possam ver como garantimos que seja justo.
 
-Antes de decidir qualquer coisa que toque um deles, ou um projeto que concorra com um deles, o fundador avisa em público. Isso inclui admitir ou avaliar um projeto, qualquer decisão sobre uma nota de dados ou uma doação, e qualquer aviso a um projeto cujo produto concorra com o do próprio fundador.
+Antes de decidir qualquer coisa que afete um deles, ou um projeto que concorra com um deles, o fundador avisa em público. Isso inclui admitir ou avaliar um projeto, qualquer decisão sobre uma nota de dados ou uma doação, e qualquer aviso a um projeto cujo produto concorra com o do próprio fundador.
 
 Os projetos do fundador são projetos fundadores. Eles seguem todas as regras de um projeto membro, como qualquer outro. Veja [Projetos](PROJECTS.md).
 
@@ -85,9 +86,9 @@ Concorrer com um projeto do fundador nunca é motivo para recusar, advertir ou r
 
 ## 6. Continuidade
 
-O fundador indica uma pessoa de confiança. Essa pessoa pode manter as contas em segurança. Pode avisar a comunidade se o fundador ficar sem condições de ser contatado. Ela não admite projetos, não muda estes documentos e não decide mais nada. O nome é publicado quando essa pessoa existir. Veja [Perguntas em aberto](OPEN-QUESTIONS.md).
+O fundador indica uma pessoa de confiança. Essa pessoa pode manter as contas em segurança. Pode avisar a comunidade se não for mais possível falar com o fundador. Ela não admite projetos, não muda estes documentos e não decide mais nada. O nome será publicado quando essa pessoa for escolhida. Veja [Perguntas em aberto](OPEN-QUESTIONS.md).
 
-**Se tudo acabar.** O domínio e as contas vão para uma organização sem fins lucrativos ou de software livre. O mesmo vale para tudo o que o Coletivo guarda, como doações, bens e a lista de doações. Essa organização é uma que nem o fundador nem qualquer empresa controla. Ela é nomeada em público 30 dias antes da transferência.
+**Se tudo acabar.** O domínio e as contas vão para uma organização sem fins lucrativos ou de software livre. O mesmo vale para tudo o que o Coletivo guarda, como doações, bens e a lista de doações. Será uma organização que nem o fundador nem uma única empresa controle. Ela é nomeada em público 30 dias antes da transferência.
 
 O outro caminho é encerrar tudo em público. De qualquer forma, nada disso jamais vira propriedade particular de alguém.
 
@@ -97,8 +98,8 @@ Quando cinco mantenedores que contam (seção 4) estiverem ativos em pelo menos 
 
 Eles vão tratar de um conselho e de como o guardião pode ser substituído. Qualquer governança que vier depois mantém as promessas do Contrato Social, a menos que a mudança siga a seção 4. Até lá, este arquivo vale.
 
-Uma vez por ano, em dezembro, o fundador publica uma breve revisão. Ela diz o que mudou, quantos mantenedores contam e o que ainda está em aberto.
+Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ela diz o que mudou, quantos mantenedores contam e o que ainda está em aberto.
 
 Nada aqui é uma estrutura final. É um primeiro esboço.
 
-Sua ajuda para moldá-lo agora é muito bem-vinda. Veja em [Perguntas em aberto](OPEN-QUESTIONS.md) como a governança compartilhada deveria ser.
+Sua ajuda para moldá-lo agora é muito bem-vinda. Em [Perguntas em aberto](OPEN-QUESTIONS.md) está a conversa sobre como deve ser a governança compartilhada.
