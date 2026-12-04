@@ -93,4 +93,4 @@ Un progetto che produce un dispositivo spunta queste voci nel suo README. Una sp
 - [ ] Elenco dei componenti, schemi elettrici, note per aprire il dispositivo e luoghi dove comprare i componenti sono pubblicati.
 - [ ] La data di fine del supporto è annunciata.
 
-Il resto della lista di controllo (licenza, parti chiuse, nota sui dati) è in [Progetti](PROJECTS.md), La lista di controllo. Una spunta che non è vera è un problema. Vedi [Progetti](PROJECTS.md), Quando c'è un problema. Per il livello 3, invece, un «non ancora» onesto e con una data non è un problema. Non è mai ammesso per il livello 4, né per il livello 2 dopo che il dispositivo è stato venduto o spedito.
+Il resto della lista di controllo (licenza, parti chiuse, nota sui dati) è in [Progetti](PROJECTS.md), La lista di controllo. Una spunta che non è vera è un problema. Vedi [Progetti](PROJECTS.md), Quando c'è un problema. Per il livello 3, e per il livello 2 finché il dispositivo non viene venduto o spedito, un «non ancora» onesto e con una data non è un problema. Non è mai ammesso per il livello 4, né per il livello 2 dopo che il dispositivo è stato venduto o spedito.
