@@ -10,7 +10,7 @@ Boas-vindas. Leia este texto antes dos outros documentos. Leva cerca de cinco mi
 
 O Ayni Commons é uma casa para software e hardware abertos, e uma comunidade de quem os cria e os usa. Recebemos pessoas de todos os países e culturas.
 
-Um projeto na lista de projetos membros se comprometeu publicamente com as nove promessas abaixo. No seu cartão, ele mostra como cumpre cada uma. Se deixar de cumpri-las, é retirado da lista. O cartão é uma página curta no repositório do projeto, e o README do projeto o traz resumido. Ele mostra quem é o dono do projeto, de que maneira ele é aberto, quanto custa, o que só existe na versão paga, o que continua fechado e quais dados são coletados.
+Um projeto na lista de projetos membros se comprometeu publicamente com as nove promessas abaixo. No seu cartão, ele mostra como cumpre cada uma. Se deixar de cumpri-las, é retirado da lista. O cartão é uma página curta no repositório do projeto, e o README do projeto o traz resumido. Ele mostra quem é o dono do projeto, de que maneira ele é aberto, quanto custa e o que só existe na versão paga. Também diz o que continua fechado e quais dados são coletados.
 
 Para conferir, procure o projeto em [Canais oficiais](OFFICIAL.md), Projetos membros. Qualquer pessoa pode dizer que um projeto é membro, então o que vale é a lista.
 

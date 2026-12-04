@@ -50,7 +50,7 @@ A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true 
 Every member project has a card: a short statement that a person who is not technical can read. The full card is in a file named `AYNI-COMMONS.md` at the top of the repository. Under it come the nine checklist items, each with a link, as the evidence behind the card. The README has a section named "Ayni Commons" with the card in brief, in one paragraph that links to the full card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself, but a date may move at most twice; a third move is a problem in the sense of section 4. A gap with no date and no plan is a problem in the sense of section 4.
 
 ```
-**Ayni Commons card: <project name>.** <What it is, in one sentence.> Member since <date>.
+**Ayni Commons card: <project name>.** <What it is, in one sentence.> Member since <month and year>.
 
 - **Owner:** <who owns this project>
 - **State:** <In development / Test version / Released>. <One sentence.>

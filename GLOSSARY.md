@@ -21,7 +21,7 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Fork**: your own copy of a project, so that you can carry on without the original.
 - **Founder**: the person who leads the Collective for now. The founder is also the steward. See [Governance](GOVERNANCE.md).
 - **Founding project**: a member project owned or controlled by the founder. It keeps every rule of a member project, and the founder's interest is listed next to it.
-- **Free basic version**: the version of a product that every member project offers to individuals free of charge, with its source published.
+- **Free basic version**: the version of a product that every member project offers to individuals free of charge, with its source published. On the project card it is the line "Free version".
 - **GitHub**: a website where people share the things they build.
 - **Global citizen**: a person who takes part in a shared world beyond one country.
 - **Helper**: an outside provider that handles personal data only for the project, on its instructions, and never for its own ends. Exact meaning: [Data and privacy](DATA-AND-PRIVACY.md), Four words.

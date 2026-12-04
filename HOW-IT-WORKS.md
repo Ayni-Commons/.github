@@ -12,16 +12,16 @@ The rules are in the [Social Contract](SOCIAL-CONTRACT.md) and the files it link
 Ana buys a small open-hardware weather station called Nimbo. Nimbo is invented for this story. The box does not say "approved" or "tested". On the maker's page she reads that Nimbo is a member project of Ayni Commons. Anyone can say that. So she looks for Nimbo in the list in [Official places](OFFICIAL.md), Member projects. It is there. She is not an engineer. Its README gives the card in brief, and she opens the full card.
 
 ```
-Ayni Commons card: Nimbo weather station. A small weather station for your home. Member since March 2025.
+Ayni Commons card: Nimbo weather station (an invented example). A small weather station for your home. Member since January 2027.
 
 Owner: Nimbo Makers, a group of three volunteers.
 State: Released. You can build one today.
 Openness: Open source. All the project makes is published. One part, by the chip's maker, is closed.
-Licence: Copyleft · CERN-OHL-S-2.0 and Permissive · MIT. The first covers the design files (open hardware), the second the program (open source). Guides: CC-BY-SA-4.0, free to share and change.
+Licence: Copyleft · CERN-OHL-S-2.0 and Permissive · MIT. The first covers the design files (open hardware): changed versions must stay open. The second covers the program (open source): anyone may reuse it. Guides: CC-BY-SA-4.0, free to share and change.
 Free version: the design files to build one, the program that runs it and the guides.
 Paid parts: Yes. An optional online map run by the project, with a monthly fee.
 Only in the paid version: Nothing. The map's program is published too; you pay for the project to run it.
-Closed parts: Yes. One part: the program inside the radio chip, written by the chip's maker. No open one exists.
+Closed parts: Yes. One part: the radio program that the project loads onto the chip, written by the chip's maker. Its source is not published and no open one exists.
 Collects your data: Yes. Only if you turn on the map, and it asks first. The station alone collects nothing.
 Device or software: A device. It works without an account. Nobody can switch it off from a distance.
 How to contribute: Anyone can send a change. First-timers are welcome.
@@ -76,7 +76,7 @@ Carla builds a small sensor kit. She wants a home and some visibility. She opens
 
 People comment for 14 days. The founder decides and gives reasons. The project joins.
 
-Carla keeps the checklist. It has an accepted licence, a clear README, a data note and a way to report security problems. She labels any closed part honestly. She puts the project card in her README. In return, the project gets a home, visibility and a line in the list of member projects.
+Carla keeps the checklist. It has an accepted licence, a clear README, a data note and a way to report security problems. She labels any closed part honestly. She adds the project card: the full card in a file at the top of her repository, and a short version in her README. In return, the project gets a home, visibility and a line in the list of member projects.
 
 Two years later, Carla adds a feature that breaks a promise. Someone tells her in public. They talk first. If it were not fixed, she would get a written notice and 30 days to fix it.
 

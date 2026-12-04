@@ -13,16 +13,16 @@ Le regole sono nel [Contratto sociale](SOCIAL-CONTRACT.md) e nei file a cui rima
 Ana compra una piccola stazione meteo con hardware aperto, che si chiama Nimbo. Nimbo è inventata per questa storia. Sulla scatola non c'è scritto «approvato» né «testato». Sulla pagina del produttore legge che Nimbo è un progetto membro di Ayni Commons. Chiunque può dirlo. Allora cerca Nimbo nell'elenco in [Canali ufficiali](OFFICIAL.md), Progetti membri. C'è. Non è un'ingegnera. Il README del progetto riporta la scheda in breve, e lei apre la scheda completa.
 
 ```
-Scheda Ayni Commons: stazione meteo Nimbo. Una piccola stazione meteo per casa tua. Membro da marzo 2025.
+Scheda Ayni Commons: stazione meteo Nimbo (un esempio inventato). Una piccola stazione meteo per casa tua. Membro da gennaio 2027.
 
 Titolare: Nimbo Makers, un gruppo di tre volontari.
 Stato: Disponibile. Puoi già costruirne una.
 Apertura: Open source. Il progetto pubblica tutto. Una parte, del produttore del chip, è chiusa.
-Licenza: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. La prima copre i file di progettazione (hardware aperto), la seconda il programma (open source). Guide: CC-BY-SA-4.0, libere da condividere e modificare.
+Licenza: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. La prima copre i file di progettazione (hardware aperto): le versioni modificate devono restare aperte. La seconda copre il programma (open source): chiunque può riutilizzarlo. Guide: CC-BY-SA-4.0, libere da condividere e modificare.
 Versione gratuita: i file di progettazione per costruirne una, il programma che la fa funzionare e le guide.
 Parti a pagamento: Sì. Una mappa online facoltativa, gestita dal progetto, con canone mensile.
 Solo nella versione a pagamento: Niente. Anche il programma della mappa è pubblicato; paghi perché il progetto la gestisca.
-Parti chiuse: Sì. Una parte: il programma del chip radio, scritto dal produttore del chip. Non ne esiste uno aperto.
+Parti chiuse: Sì. Una parte: il programma radio che il progetto carica sul chip, scritto dal produttore del chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto.
 Raccoglie i tuoi dati: Sì. Solo se attivi la mappa, e te lo chiede prima. La stazione da sola non raccoglie nulla.
 Dispositivo o programma: Un dispositivo. Funziona senza account. Nessuno può spegnerla a distanza.
 Come contribuire: Chiunque può proporre una modifica. Chi è alle prime armi è benvenuto.
@@ -77,7 +77,7 @@ Carla costruisce un piccolo kit di sensori. Vuole una casa e un po' di visibilit
 
 Per 14 giorni le persone commentano. Il fondatore decide e spiega i motivi. Il progetto entra.
 
-Carla rispetta la lista di controllo. C'è una licenza accettata, un README chiaro, una nota sui dati e un modo per segnalare i problemi di sicurezza. Etichetta onestamente ogni parte chiusa. Mette la scheda del progetto nel suo README. In cambio il progetto ottiene una casa, visibilità e una riga nell'elenco dei progetti membri.
+Carla rispetta la lista di controllo. C'è una licenza accettata, un README chiaro, una nota sui dati e un modo per segnalare i problemi di sicurezza. Etichetta onestamente ogni parte chiusa. Aggiunge la scheda del progetto: la scheda completa in un file in cima al repository e una versione breve nel suo README. In cambio il progetto ottiene una casa, visibilità e una riga nell'elenco dei progetti membri.
 
 Due anni dopo, Carla aggiunge una funzione che viene meno a una promessa. Qualcuno glielo dice in pubblico. Prima ne parlano. Se non rimediasse, riceverebbe un avviso scritto e 30 giorni per rimediare.
 
@@ -87,7 +87,7 @@ Regole: [Progetti](PROJECTS.md), sezioni da 1 a 5.
 
 ## 5. Un servizio a pagamento
 
-Il progetto di Diego realizza un prodotto di fantasia, una dashboard per sensori. La sua versione gratuita fa tutto ciò che serve a una persona, con i propri dati. Un'edizione a pagamento aggiunge il single sign-on aziendale, che serve solo alle organizzazioni. La sua scheda lo elenca per nome.
+Il progetto di Diego realizza un prodotto inventato, una dashboard per sensori. La sua versione gratuita fa tutto ciò che serve a una persona, con i propri dati. Un'edizione a pagamento aggiunge il single sign-on aziendale, che serve solo alle organizzazioni. La sua scheda lo elenca per nome.
 
 ```
 Apertura: Open core.

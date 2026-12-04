@@ -52,6 +52,6 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Sign-off**: uma linha acrescentada a um commit que diz que você escreveu a mudança ou tem o direito de compartilhá-la sob a licença do projeto. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir.
 - **Telemetria**: qualquer dado que um produto envia sobre o seu uso ou o seu dispositivo, sem que você tenha pedido isso naquele momento. Fica desligada a menos que você a ligue. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
 - **Usuário**: uma pessoa que usa um produto ou serviço. Um usuário não precisa se cadastrar nem pagar.
-- **Versão básica gratuita**: a versão de um produto que todo projeto membro oferece de graça a indivíduos, com o código-fonte publicado.
+- **Versão básica gratuita**: a versão de um produto que todo projeto membro oferece de graça a indivíduos, com o código-fonte publicado. No cartão do projeto, é a linha "Versão gratuita".
 
 Se um documento precisar de uma palavra especial nova, ela é acrescentada aqui primeiro.

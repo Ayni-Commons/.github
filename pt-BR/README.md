@@ -15,7 +15,7 @@ Temos uma crença em comum. Você deveria ter a liberdade para entender como fun
 - Seus dados nunca são vendidos.
 - A versão gratuita faz tudo de que uma pessoa precisa para si.
 
-Cada projeto membro mostra um cartão curto. O seu README, a primeira página do seu repositório, traz o cartão resumido e um link para o cartão completo. O cartão diz quem é o dono do projeto, de que maneira ele é aberto, o que é gratuito, o que é pago, o que continua fechado e quais dados são coletados. Você encontra todos os projetos membros em [Canais oficiais](OFFICIAL.md), Projetos membros. Um projeto que deixa de cumprir suas promessas sai da lista de projetos membros.
+Cada projeto membro mostra um cartão curto. O seu README, a primeira página do seu repositório, traz o cartão resumido e um link para o cartão completo. O cartão diz quem é o dono do projeto, de que maneira ele é aberto, o que é gratuito e o que é pago. Ele também diz o que continua fechado e quais dados são coletados. Você encontra todos os projetos membros em [Canais oficiais](OFFICIAL.md), Projetos membros. Um projeto que deixa de cumprir suas promessas sai da lista de projetos membros.
 
 **O que isso não significa.** Nós não testamos nem auditamos produtos. Ser membro não diz nada sobre qualidade, segurança ou suporte. É um compromisso público que qualquer pessoa pode conferir, não um certificado. Qualquer pessoa pode dizer que um projeto é membro, então o que vale é a lista.
 

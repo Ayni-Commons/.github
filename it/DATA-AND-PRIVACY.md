@@ -68,7 +68,7 @@ Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rif
 4. Esportazione e cancellazione sono gratuite.
 5. Quando un progetto lascia il Collettivo o chiude un servizio, gli utenti ricevono 90 giorni di preavviso e un modo per esportare e cancellare. Vedi [Progetti](PROJECTS.md), Uscire.
 6. Le promesse già fatte sui dati che un progetto detiene restano con quei dati.
-7. Un acquirente conta come parte esterna. Se il progetto, o l'azienda che detiene i dati, cambia proprietario, i dati non passano al nuovo titolare se non sono rispettate le regole sul consenso della sezione 3. Il cambio viene annunciato in pubblico prima che avvenga, e sempre prima che qualsiasi dato personale passi di mano. Gli utenti vengono avvisati prima e possono prima esportare e cancellare.
+7. Un acquirente conta come parte esterna. Se il progetto, o l'azienda che detiene i dati, cambia proprietario, i dati non passano al nuovo titolare se non sono rispettate le regole sul consenso della sezione 3. Il passaggio di proprietà viene annunciato in pubblico prima che avvenga, e sempre prima che qualsiasi dato personale passi di mano. Gli utenti vengono avvisati prima e possono prima esportare e cancellare.
 
 ## 6. Prima che parta un servizio che raccoglie dati
 

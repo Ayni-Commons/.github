@@ -15,7 +15,7 @@ Condividiamo una convinzione. Ognuno dovrebbe essere libero di capire come funzi
 - I tuoi dati non vengono mai venduti.
 - La versione gratuita fa tutto ciò che serve a una persona per sé.
 
-Ogni progetto membro mostra una breve scheda. Il suo README, la prima pagina del suo repository, riporta la scheda in breve e rimanda alla scheda completa. La scheda ti dice chi è il titolare del progetto, in che modo è aperto, cosa è gratuito, cosa è a pagamento, cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
+Ogni progetto membro mostra una breve scheda. Il suo README, la prima pagina del suo repository, riporta la scheda in breve e rimanda alla scheda completa. La scheda ti dice chi è il titolare del progetto, in che modo è aperto, cosa è gratuito e cosa è a pagamento. Dice anche cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
 
 **Cosa non significa.** Non testiamo né verifichiamo i prodotti. Essere membro non dice nulla su qualità, sicurezza o assistenza. È un impegno pubblico che chiunque può controllare, non un certificato. Chiunque può dire che un progetto è membro, quindi conta l'elenco.
 

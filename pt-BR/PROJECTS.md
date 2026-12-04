@@ -51,7 +51,7 @@ Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já 
 Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não técnica consegue ler. O cartão completo fica em um arquivo chamado `AYNI-COMMONS.md` no topo do repositório. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. O README tem uma seção chamada "Ayni Commons" com o cartão resumido, em um parágrafo que leva ao cartão completo. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação, mas uma data pode mudar no máximo duas vezes; uma terceira mudança é um problema no sentido da seção 4. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
 
 ```
-**Cartão Ayni Commons: <nome do projeto>.** <O que é, em uma frase.> Membro desde <data>.
+**Cartão Ayni Commons: <nome do projeto>.** <O que é, em uma frase.> Membro desde <mês e ano>.
 
 - **Dono:** <quem é dono deste projeto>
 - **Estado:** <Em desenvolvimento / Versão de teste / Lançado>. <Uma frase.>

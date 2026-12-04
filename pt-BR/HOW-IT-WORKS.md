@@ -13,16 +13,16 @@ As regras estão no [Contrato Social](SOCIAL-CONTRACT.md) e nos arquivos para os
 Ana compra uma pequena estação meteorológica de hardware aberto chamada Nimbo. O Nimbo foi inventado para esta história. A caixa não diz "aprovado" nem "testado". Na página de quem a fez, ela lê que o Nimbo é um projeto membro do Ayni Commons. Qualquer pessoa pode dizer isso. Então ela procura o Nimbo na lista de [Canais oficiais](OFFICIAL.md), Projetos membros. Ele está lá. Ela não é engenheira. O README do projeto traz o cartão resumido, e ela abre o cartão completo.
 
 ```
-Cartão Ayni Commons: estação meteorológica Nimbo. Uma pequena estação meteorológica para a sua casa. Membro desde março de 2025.
+Cartão Ayni Commons: estação meteorológica Nimbo (um exemplo inventado). Uma pequena estação meteorológica para a sua casa. Membro desde janeiro de 2027.
 
 Dono: Nimbo Makers, um grupo de três voluntários.
 Estado: Lançado. Você já pode montar uma.
 Abertura: Código aberto. Tudo o que o projeto faz é publicado. Uma parte, do fabricante do chip, é fechada.
-Licença: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. A primeira cobre os arquivos de design (hardware aberto), a segunda o programa (código aberto). Guias: CC-BY-SA-4.0, livres para compartilhar e modificar.
+Licença: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. A primeira cobre os arquivos de design (hardware aberto): as versões modificadas precisam continuar abertas. A segunda cobre o programa (código aberto): qualquer pessoa pode reutilizá-lo. Guias: CC-BY-SA-4.0, livres para compartilhar e modificar.
 Versão gratuita: os arquivos de design para montar uma, o programa que roda nela e os guias.
 Partes pagas: Sim. Um mapa online opcional, operado pelo projeto, com mensalidade.
 Só na versão paga: Nada. O programa do mapa também é publicado; você paga para o projeto operá-lo.
-Partes fechadas: Sim. Uma parte: o programa do chip de rádio, escrito pelo fabricante do chip. Não existe um aberto.
+Partes fechadas: Sim. Uma parte: o programa de rádio que o projeto carrega no chip, escrito pelo fabricante do chip. O código-fonte dele não é publicado e não existe um aberto.
 Coleta seus dados: Sim. Só se você ligar o mapa, e ele pergunta antes. A estação sozinha não coleta nada.
 Dispositivo ou programa: Um dispositivo. Funciona sem conta. Ninguém consegue desligá-la à distância.
 Como contribuir: Qualquer pessoa pode enviar uma mudança. Quem está começando é bem-vindo.
@@ -77,7 +77,7 @@ Carla monta um pequeno kit de sensores. Ela quer um lugar para o projeto e algum
 
 As pessoas comentam por 14 dias. O fundador decide e dá os motivos. O projeto entra.
 
-Carla cumpre a lista de requisitos. O projeto tem uma licença aceita, um README claro, uma nota de dados e um jeito de relatar problemas de segurança. Ela rotula com honestidade qualquer parte fechada. Coloca o cartão do projeto no README. Em troca, o projeto ganha um lugar, visibilidade e uma linha na lista de projetos membros.
+Carla cumpre a lista de requisitos. O projeto tem uma licença aceita, um README claro, uma nota de dados e um jeito de relatar problemas de segurança. Ela rotula com honestidade qualquer parte fechada. Ela acrescenta o cartão do projeto: o cartão completo em um arquivo no topo do repositório e uma versão resumida no README. Em troca, o projeto ganha um lugar, visibilidade e uma linha na lista de projetos membros.
 
 Dois anos depois, Carla acrescenta um recurso que quebra uma promessa. Alguém a avisa publicamente. Eles conversam primeiro. Se o problema não fosse corrigido, ela receberia um aviso por escrito e 30 dias para corrigir.
 

@@ -52,6 +52,6 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Telemetria**: qualsiasi dato che un prodotto invia sul suo uso o sul suo dispositivo, senza che tu lo chieda in quel momento. È disattivata, a meno che tu non la attivi. Significato esatto: [Dati e privacy](DATA-AND-PRIVACY.md), Quattro parole.
 - **Titolare del progetto**: la persona o il gruppo che controlla il repository di un progetto e decide per esso. Se è un'azienda o un gruppo, il README la nomina e dice chi la controlla. Il progetto appartiene a loro, e loro tengono ciò che guadagna.
 - **Utente**: una persona che usa un prodotto o un servizio. Un utente non deve iscriversi né pagare.
-- **Versione base gratuita**: la versione di un prodotto che ogni progetto membro offre gratuitamente alle persone, con il sorgente pubblicato.
+- **Versione base gratuita**: la versione di un prodotto che ogni progetto membro offre gratuitamente alle persone, con il sorgente pubblicato. Sulla scheda del progetto è la riga «Versione gratuita».
 
 Se un documento ha bisogno di una nuova parola speciale, viene aggiunta prima qui.

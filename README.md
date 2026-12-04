@@ -13,7 +13,7 @@ We share one belief. You should be free to understand how the technology you use
 - Your data is never sold.
 - The free version does everything a person needs for themselves.
 
-Each member project shows a short card. Its README, the first page of its repository, gives the card in brief and links to the full card. The card tells you who owns the project, in which way it is open, what is free, what is paid, what stays closed and what data it collects. You can find every member project in [Official places](OFFICIAL.md), Member projects. A project that stops keeping its promises comes off the list of member projects.
+Each member project shows a short card. Its README, the first page of its repository, gives the card in brief and links to the full card. The card tells you who owns the project, in which way it is open, what is free and what is paid. It also says what stays closed and what data it collects. You can find every member project in [Official places](OFFICIAL.md), Member projects. A project that stops keeping its promises comes off the list of member projects.
 
 **What it does not mean.** We do not test or audit products. Being a member says nothing about quality, safety or support. It is a public commitment that anyone can check, not a certificate. Anyone can claim that a project is a member, so the list is what counts.
 

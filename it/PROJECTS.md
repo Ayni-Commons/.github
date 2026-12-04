@@ -51,7 +51,7 @@ Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 so
 Ogni progetto membro ha una scheda: una breve dichiarazione che anche una persona non tecnica può leggere. La scheda completa si trova in un file chiamato `AYNI-COMMONS.md`, in cima al repository. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Il README ha una sezione chiamata «Ayni Commons» con la scheda in breve, in un paragrafo che rimanda alla scheda completa. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte; un terzo spostamento è un problema nel senso della sezione 4. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
 
 ```
-**Scheda Ayni Commons: <nome del progetto>.** <Che cos'è, in una frase.> Membro da <data>.
+**Scheda Ayni Commons: <nome del progetto>.** <Che cos'è, in una frase.> Membro da <mese e anno>.
 
 - **Titolare:** <chi possiede questo progetto>
 - **Stato:** <In sviluppo / Versione di prova / Disponibile>. <Una frase.>
