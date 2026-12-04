@@ -80,11 +80,11 @@ Un progetto membro può avere una parte chiusa solo in tre casi:
 
 Il codice che il produttore di un chip fissa dentro il chip nel fabbricarlo non conta come parte chiusa se tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore.
 
-La versione gratuita non ha mai bisogno di una parte chiusa fatta dal progetto, dal suo titolare o da un'azienda collegata a loro. Il loro codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
+La versione gratuita non ha mai bisogno di una parte chiusa. Il codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
 
 1. È **etichettata** nel README: cos'è, chi l'ha fatta, perché è chiusa.
 2. È nominata nei passaggi di compilazione, con il posto dove va. Non è nascosta.
-3. È elencata, con ciò che smette di funzionare senza di essa, se il prodotto ne ha bisogno.
+3. È elencata, con ciò che smette di funzionare senza di essa, se ne ha bisogno una parte a pagamento o una funzione facoltativa.
 
 Usa etichette semplici, per esempio «parte chiusa: terze parti» o «parte chiusa: edizione a pagamento» o «parte chiusa: gestione del servizio a pagamento». Un'etichetta dice la verità in una riga.
 

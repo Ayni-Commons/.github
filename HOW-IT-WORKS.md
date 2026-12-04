@@ -21,8 +21,8 @@ Licence: Copyleft · CERN-OHL-S-2.0 and Permissive · MIT. The first covers the 
 Free version: the design files to build one, the program that runs it and the guides.
 Paid parts: Only the device itself and optional extras. Ready-made stations; an online map, with a monthly fee.
 Only in the paid version: Nothing. The map's program is published too; you pay for the project to run it.
-Closed parts: Only another maker's piece. The radio program, by the chip's maker. The project loads it onto the chip. Its source is not published and no open one exists. Without it the station still measures, but cannot send its readings.
-Collects your data: Only if you turn it on. The station's readings and its place, for the map. It asks first. The station alone collects nothing.
+Closed parts: Only another maker's piece. The radio program, by the chip's maker. The project loads it onto the chip. Its source is not published and no open one exists. Without it the station still measures and keeps its readings, but cannot send them to the online map.
+Collects your data: Only if you turn it on, with an account or when you buy. Readings and location, for the map; orders and payments. The map asks first. The station alone collects nothing.
 Device or software: A device. It works without an account. Nobody can switch it off from a distance.
 How to contribute: Anyone can send a change. First-timers are welcome.
 Report a problem: the project's page for problems. Security problems: privately, as its security page says.

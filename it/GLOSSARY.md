@@ -13,7 +13,7 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Ayni Commons, il Collettivo**: una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Ne fanno parte il fondatore, i progetti membri e le persone che partecipano ai suoi canali ufficiali. Usare o fare un fork di questi documenti non fa di nessuno una parte del Collettivo.
 - **Cittadino del mondo**: una persona che partecipa a un mondo condiviso, oltre i confini di un paese.
 - **Cittadino sviluppatore**: una persona che non fa l'ingegnere di professione e può comunque dare forma ai propri strumenti.
-- **Codice delle parti a pagamento**: una risposta in Parti chiuse nella scheda del progetto: codice chiuso proprio del progetto, in un'edizione a pagamento per le organizzazioni o in un servizio online a pagamento. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
+- **Codice delle parti a pagamento**: una parte nominata nella scheda del progetto, in Parti chiuse. Il significato è in [Progetti](PROJECTS.md), La scheda del progetto.
 - **Commit**: una modifica salvata nei file di un progetto, con una breve nota su cosa è cambiato.
 - **Compito principale**: ogni funzione che il livello 1 (`WHAT-IT-DOES.md`), il README o le pagine di vendita dicono che un dispositivo svolge, tranne le funzioni che per loro natura richiedono il server di qualcun altro, come scrivere a un'altra persona.
 - **Completa per le persone**: la regola secondo cui la versione gratuita fa tutto ciò che serve a una persona. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
@@ -22,7 +22,7 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Custode**: la persona che si prende cura dell'organizzazione e decide quando la discussione non risolve una questione. Oggi è il fondatore.
 - **Dati personali**: qualsiasi informazione su una persona o sul suo dispositivo che possa essere collegata a lei. Significato esatto: [Dati e privacy](DATA-AND-PRIVACY.md), Quattro parole.
 - **Edizione o servizio a pagamento**: tutto ciò per cui un progetto o il suo titolare fa pagare in relazione al prodotto. Comprende edizioni a pagamento, hosting, abbonamenti, chiavi di licenza, app, componenti aggiuntivi e assistenza.
-- **Extra facoltativi**: una risposta in Parti a pagamento nella scheda del progetto: qualcosa a pagamento che una persona può volere e di cui non ha mai bisogno. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
+- **Extra facoltativi**: una parte nominata nella scheda del progetto, in Parti a pagamento. Il significato è in [Progetti](PROJECTS.md), La scheda del progetto.
 - **Firmware**: il programma integrato in un dispositivo.
 - **Fondatore**: la persona che per ora guida il Collettivo. Il fondatore è anche il custode. Vedi [Governance](GOVERNANCE.md).
 - **Fork**: una tua copia di un progetto, per poter andare avanti senza l'originale.
@@ -41,8 +41,8 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone. Sulla scheda del progetto è uno dei tre tipi di apertura: alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse, nel rispetto delle regole sulle parti chiuse. Vedi Apertura.
 - **Opt-in**: un'opzione che resta disattivata finché non scegli di attivarla.
 - **Parte chiusa**: un componente di un prodotto il cui sorgente non è pubblicato. Sono ammessi solo tre tipi, ciascuno con un'etichetta. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse. Il codice fissato dentro un chip dal produttore non conta, alle condizioni indicate lì.
-- **Parti per le organizzazioni**: una risposta in Parti a pagamento nella scheda del progetto: un'edizione, una funzione, uno strumento o un servizio a pagamento che serve solo alle organizzazioni. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
-- **Pezzo di un altro produttore**: una risposta in Parti chiuse nella scheda del progetto: una parte chiusa fatta da qualcun altro, senza sostituto aperto. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
+- **Parti per le organizzazioni**: una parte nominata nella scheda del progetto, in Parti a pagamento. Il significato è in [Progetti](PROJECTS.md), La scheda del progetto.
+- **Pezzo di un altro produttore**: una parte nominata nella scheda del progetto, in Parti chiuse. Il significato è in [Progetti](PROJECTS.md), La scheda del progetto.
 - **Progetto fondatore**: un progetto membro posseduto o controllato dal fondatore. Rispetta ogni regola di un progetto membro, e l'interesse del fondatore è elencato accanto.
 - **Progetto membro**: un progetto che è stato ammesso e rispetta le regole. Può dire di essere un progetto membro di Ayni Commons. Un progetto fondatore lo è.
 - **Pull request**: un messaggio che dice «per favore aggiungi la mia modifica al tuo progetto». Un manutentore la legge prima che venga aggiunta.

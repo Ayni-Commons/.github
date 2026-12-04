@@ -22,8 +22,8 @@ Licença: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. A primeira cobre os ar
 Versão gratuita: os arquivos de design para montar uma, o programa que roda nela e os guias.
 Partes pagas: Só o próprio dispositivo e extras opcionais. Estações prontas; um mapa online, com mensalidade.
 Só na versão paga: Nada. O programa do mapa também é publicado; você paga para o projeto operá-lo.
-Partes fechadas: Só uma peça de outro fabricante. O programa de rádio, do fabricante do chip. O projeto o carrega no chip. O código-fonte dele não é publicado e não existe um aberto. Sem ele a estação continua medindo, mas não consegue enviar as leituras.
-Coleta seus dados: Só se você ativar. As leituras da estação e o lugar dela, para o mapa. Ele pergunta antes. A estação sozinha não coleta nada.
+Partes fechadas: Só uma peça de outro fabricante. O programa de rádio, do fabricante do chip. O projeto o carrega no chip. O código-fonte dele não é publicado e não existe um aberto. Sem ele a estação continua medindo e guardando as leituras, mas não consegue enviá-las ao mapa online.
+Coleta seus dados: Só se você ativar, com uma conta ou quando você compra. Leituras e localização, para o mapa; pedidos e pagamentos. O mapa pergunta antes. A estação sozinha não coleta nada.
 Dispositivo ou programa: Um dispositivo. Funciona sem conta. Ninguém consegue desligá-la à distância.
 Como contribuir: Qualquer pessoa pode enviar uma mudança. Quem está começando é bem-vindo.
 Relatar um problema: a página de problemas do projeto. Problemas de segurança: em privado, como diz a página de segurança.

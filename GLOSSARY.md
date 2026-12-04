@@ -7,13 +7,13 @@ These are the words we use in a special way, and the technical words a newcomer 
 
 - **Accepted licence**: a licence that lets anyone study, change, make and share the work. Three kinds are accepted: permissive, copyleft and non-commercial. A project says which kind it uses, and labels a non-commercial licence as such. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
 - **Alpha**: an early test version, for people who like to try new things.
-- **Another maker's piece**: an answer under Closed parts on the project card: a closed part made by someone else, with no open replacement. See [Projects](PROJECTS.md), The project card.
+- **Another maker's piece**: a part named on the project card, under Closed parts. Its meaning is in [Projects](PROJECTS.md), The project card.
 - **Ayni**: an Andean practice of reciprocity. Help received is returned when others need it.
 - **Ayni Commons, the Collective**: a home for open software and open hardware, and a community of the people who make and use them. It is the founder, the member projects, and the people who take part in its official places. Using or forking these documents does not make anyone part of it.
 - **Checklist**: the nine items in Projects that every member project keeps. They are not the nine promises; they show how a project keeps them. See [Projects](PROJECTS.md), The checklist.
 - **Citizen developer**: a person who is not a professional engineer and can still shape their own tools.
 - **Closed part**: a piece of a product whose source is not published. Only three kinds are allowed, each with a label. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts. Code fixed inside a chip by its maker is not counted, on the conditions given there.
-- **Code in paid parts**: an answer under Closed parts on the project card: closed code of the project's own, in a paid edition for organisations or a hosted paid service. See [Projects](PROJECTS.md), The project card.
+- **Code in paid parts**: a part named on the project card, under Closed parts. Its meaning is in [Projects](PROJECTS.md), The project card.
 - **Commit**: a saved change to a project's files, with a short note about what changed.
 - **Complete for individuals**: the rule that the free version does everything an individual needs. See [Who owns what](OWNERSHIP.md), May a project earn money.
 - **Contributor**: a person who sends work to a project, such as code, designs, documents or translations.
@@ -39,9 +39,9 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Open licence**: a permissive or copyleft licence, what people usually call open source. A non-commercial licence is accepted, but it is not an open licence. See Accepted licence. Outside this entry, "open" on its own, as in "open software" or "Open stays open", means that the source is published under an accepted licence.
 - **Openness**: what the project card says about in which way a project is open. There are three kinds: "Open source" (everything the project makes is under open licences), "Open core" (open for individuals; some parts paid or closed) and "Source published, non-commercial" (source published; no commercial use). A non-commercial licence is never called open source. See [Projects](PROJECTS.md), The project card.
 - **Opt-in**: off until you choose to turn it on.
-- **Optional extras**: an answer under Paid parts on the project card: something paid that a person may want and never needs. See [Projects](PROJECTS.md), The project card.
+- **Optional extras**: a part named on the project card, under Paid parts. Its meaning is in [Projects](PROJECTS.md), The project card.
 - **Paid edition or service**: anything a project or its owner charges for in connection with the product. This includes paid editions, hosting, subscriptions, licence keys, apps, add-ons and support.
-- **Parts for organisations**: an answer under Paid parts on the project card: a paid edition, function, tool or service that only organisations need. See [Projects](PROJECTS.md), The project card.
+- **Parts for organisations**: a part named on the project card, under Paid parts. Its meaning is in [Projects](PROJECTS.md), The project card.
 - **Personal data**: any information about a person or their device that could be tied to them. Exact meaning: [Data and privacy](DATA-AND-PRIVACY.md), Four words.
 - **Project card**: a member project's short card, in full in its repository and in brief in its README. It says what the project is, who owns it, its state, in which way it is open, its licence, what is paid, what stays closed, what data it collects, whether it is a device or software, how to contribute and where to report a problem. See [Projects](PROJECTS.md), The project card.
 - **Project owner**: the person or group that controls a project's repository and decides for it. If it is a company or a group, the README names it and who controls it. The project belongs to them, and they keep what it earns.

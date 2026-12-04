@@ -80,11 +80,11 @@ Um projeto membro só pode ter uma parte fechada em três casos:
 
 O código que o fabricante de um chip fixa dentro do chip ao fabricá-lo não conta como parte fechada se tudo isto for verdade: é código do próprio fabricante; o projeto não o escreve, não o encomenda, não o carrega, não o atualiza nem o distribui no seu próprio programa; e o projeto não pode substituí-lo. Tudo o que o projeto coloca em um chip ou inclui no seu próprio programa é uma parte fechada do caso 1, por exemplo um programa de rádio, um programa de inicialização ou uma biblioteca do fabricante. A linha Partes fechadas do cartão cita cada chip que guarda código fixado dentro dele, e o seu fabricante.
 
-A versão gratuita nunca precisa de uma parte fechada feita pelo projeto, pelo seu dono ou por uma empresa ligada a eles. Código deles de que a versão gratuita precisa nunca é fechado. Cada parte fechada:
+A versão gratuita nunca precisa de uma parte fechada. Código de que a versão gratuita precisa nunca é fechado. Cada parte fechada:
 
 1. É **rotulada** no README: o que é, quem a fez, por que é fechada.
 2. É nomeada nos passos de compilação, com o lugar onde ela entra. Não fica escondida.
-3. É listada, com o que deixa de funcionar sem ela, se o produto precisa dela.
+3. É listada, com o que deixa de funcionar sem ela, se uma parte paga ou uma função opcional precisa dela.
 
 Use rótulos simples, por exemplo "parte fechada: de terceiros" ou "parte fechada: edição paga" ou "parte fechada: operação do serviço pago". Um rótulo diz a verdade em uma linha.
 

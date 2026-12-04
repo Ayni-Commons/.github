@@ -16,14 +16,14 @@ Ana compra una piccola stazione meteo con hardware aperto, che si chiama Nimbo. 
 Scheda Ayni Commons: stazione meteo Nimbo (un esempio inventato). Una piccola stazione meteo per casa tua. Membro da gennaio 2027.
 
 Titolare: Nimbo Makers, un gruppo di tre volontari.
-Stato: Disponibile. Puoi già costruirne una, o comprarne una già pronta.
+Stato: Disponibile. Puoi costruirne una oggi, o comprarne una già pronta.
 Apertura: Open source. Il progetto pubblica tutto. Una parte, del produttore del chip, è chiusa.
 Licenza: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. La prima copre i file di progettazione (hardware aperto): le versioni modificate devono restare aperte. La seconda copre il programma (open source): chiunque può riutilizzarlo. Guide: CC-BY-SA-4.0, libere da condividere e modificare.
 Versione gratuita: i file di progettazione per costruirne una, il programma che la fa funzionare e le guide.
-Parti a pagamento: Solo il dispositivo stesso e extra facoltativi. Stazioni già pronte; una mappa online, con canone mensile.
+Parti a pagamento: Solo il dispositivo stesso ed extra facoltativi. Stazioni già pronte; una mappa online, con canone mensile.
 Solo nella versione a pagamento: Niente. Anche il programma della mappa è pubblicato; paghi perché il progetto la gestisca.
-Parti chiuse: Solo un pezzo di un altro produttore. Il programma radio, del produttore del chip. Il progetto lo carica sul chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto. Senza di esso la stazione misura ancora, ma non può inviare le letture.
-Raccoglie i tuoi dati: Solo se lo attivi. Le letture della stazione e il suo luogo, per la mappa. Te lo chiede prima. La stazione da sola non raccoglie nulla.
+Parti chiuse: Solo un pezzo di un altro produttore. Il programma radio, del produttore del chip. Il progetto lo carica sul chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto. Senza di esso la stazione misura ancora e conserva le letture, ma non può inviarle alla mappa online.
+Raccoglie i tuoi dati: Solo se lo attivi, con un account o quando compri. Letture e posizione, per la mappa; ordini e pagamenti. La mappa te lo chiede prima. La stazione da sola non raccoglie nulla.
 Dispositivo o programma: Un dispositivo. Funziona senza account. Nessuno può spegnerla a distanza.
 Come contribuire: Chiunque può proporre una modifica. Chi è alle prime armi è benvenuto.
 Segnala un problema: la pagina dei problemi del progetto. Problemi di sicurezza: in privato, come dice la pagina sulla sicurezza.
