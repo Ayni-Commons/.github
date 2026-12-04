@@ -51,7 +51,7 @@ Un servizio che non è essenziale può raccogliere dati personali solo con il co
 5. **Facile da ritirare.** Ritirarlo è facile quanto darlo. Non richiede più passaggi.
 6. **Chiesto una volta.** Un rifiuto va rispettato. La stessa domanda non viene riproposta a ogni avvio.
 
-Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rifiuta può comunque usare, riparare, mettere in sicurezza e lasciare il prodotto.
+Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rifiuta può comunque usare, riparare, mettere in sicurezza e smettere di usare il prodotto.
 
 ## 4. Telemetria
 

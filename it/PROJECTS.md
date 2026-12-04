@@ -32,7 +32,7 @@ Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi
 
 ## 2. La lista di controllo
 
-Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 devono essere soddisfatte fin dal giorno dell'ingresso.** «Non ancora, entro questa data» è ammesso solo per la profondità della documentazione e delle guide. Cioè per le voci 2 e 6, e per i livelli dei dispositivi in [Dispositivi aperti](OPEN-DEVICES.md).
+Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 sono già rispettate il giorno in cui il progetto entra.** «Non ancora, entro questa data» è ammesso solo per la profondità della documentazione e delle guide. Cioè per le voci 2 e 6, e per i livelli dei dispositivi in [Dispositivi aperti](OPEN-DEVICES.md).
 
 1. **Una versione base gratuita per le persone, con il sorgente pubblicato** con una licenza permissiva, copyleft o non commerciale. Una licenza che permette solo di leggere il sorgente non vale. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
 2. **Un README** che dice cosa fa il prodotto e cosa non fa mai.
