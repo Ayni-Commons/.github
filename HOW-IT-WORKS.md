@@ -1,5 +1,6 @@
 # How it works
 Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
 A community agreement, written in plain words. It will grow with the people who join.
 
 Welcome. This guide tells six short stories. It adds no rule. Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. A project on its list of member projects has committed to nine promises. If a story and a rule disagree, the rule is right. Please tell us, and we will fix the story.
@@ -36,7 +37,7 @@ Bruno is learning to code. He is not sure his English is good enough. He finds a
 
 He fixes a small mistake in a guide. He sends it as a pull request, which is a message saying "please add my change". He writes it in the language he can, with some help from a machine translator. Nobody corrects his English.
 
-He adds a sign-off line to his commit, which is his saved change. The line says he wrote it, or may share it under the project's licence. He keeps his copyright.
+He adds a sign-off line to his commit, which is his saved change. The line says that he wrote it, or that he may share it under the project's licence. He keeps his copyright.
 
 Bruno used an AI tool for one sentence. He says so in the pull request. He understands what he submitted.
 
@@ -58,7 +59,7 @@ Later she tests a device with only its first guide. She writes down every step w
 
 Elena never writes a line of code. She is still a contributor.
 
-Rules: [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. Ideas for what to do: [Official places](OFFICIAL.md), Help wanted this week.
+Rules: [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. Ideas for what to do: [Official places](OFFICIAL.md), Help wanted now.
 
 ## 4. A project joins and later leaves
 
@@ -76,11 +77,11 @@ Rules: [Projects](PROJECTS.md), sections 1 to 5.
 
 ## 5. A paid service
 
-Diego's project makes an invented product, a sensor dashboard. Its free version does everything one person needs, with their own data. A paid edition adds company sign-on, which only organisations need. His card lists it by name.
+Diego's project makes a sensor dashboard. Its free version does everything one person needs, with their own data. A paid edition adds company sign-on, which only organisations need. His card lists it by name.
 
 ```
 Cost: free version, plus the Company edition
-Paid-only functions: company sign-on (SAML)
+Paid-only functions: company sign-on (SAML: one login for all of a company's tools)
 Closed: company sign-on code, labelled "closed part: paid edition"
 ```
 

@@ -1,12 +1,13 @@
 # Who owns what
 Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
 A community agreement, written in plain words. It will grow with the people who join.
 
-This file says who owns what, whether a project may earn money, and how you can support the Collective. The promises behind it are in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+This file says who owns what, whether a project may earn money, and how you can support the Collective. The promises behind it are in the [Social Contract](SOCIAL-CONTRACT.md).
 
 ## 1. Who owns what
 
-1. **A project and its income** belong to its project owner. The owner keeps everything it earns and handles their own obligations that come with that income. This holds for every project owner, the founder included.
+1. **A project and its income** belong to its project owner. The owner keeps everything the project earns, and looks after what comes with that income. This holds for every project owner, the founder included.
 2. **Each contribution** belongs to its author. It is shared under the project's licence.
 3. **A project's own name** belongs to its project owner.
 4. **The Collective's domain, accounts and list of member projects** are kept by the founder for the Collective, never for private use.
@@ -19,7 +20,7 @@ Yes. The Collective takes no share and asks for none. Ayni Commons accepts the o
 ### What the rule says
 
 1. **The free version is complete for individuals.** It does everything an individual may need to use the product fully for themselves: every function meant for personal use, on their own devices, with their own data. Its source is published. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
-2. **Only functions that matter just to organisations may be sold.** They may be left out of the free version, and their code may stay closed, with a label. Examples: single sign-on with a company directory (SAML), multi-tenancy (one installation serving many separate customers), enterprise attestation, central management of many users or devices, and audit reports for an organisation. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+2. **Only functions that matter just to organisations may be sold.** They may be left out of the free version, and their code may stay closed, with a label. Examples: single sign-on with a company directory (SAML), multi-tenancy (one installation serving many separate customers), enterprise attestation (a way for a company to confirm which security keys its staff use), central management of many users or devices, and audit reports for an organisation. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
 3. **The question to ask:** would a person using the product for themselves ever need this? If yes, it belongs in the free version. In doubt, the project asks in public in its repository and waits 14 days.
 4. **Never paid-only, whatever the edition:** security fixes; protections an individual needs, such as two-step sign-in, encryption and backups of their own data; export and deletion of their own data; anything a person needs to use, understand, repair, secure or leave the product.
 5. **The free version does not shrink.** A function that was in the free version is not moved to a paid edition.

@@ -3,7 +3,7 @@ Version 0.7 · Ayni Commons, in incubation · 2026-12-03
 
 A community agreement, written in plain words. It will grow with the people who join.
 
-This file is for member projects that make a device, and for the software that runs on it. It also tells you what to expect from such a device. The promise behind it is in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md). Terms are explained in [GLOSSARY.md](GLOSSARY.md).
+This file is for member projects that make a device, and for the software that runs on it. It also tells you what to expect from such a device. The promise behind it is in the [Social Contract](SOCIAL-CONTRACT.md). Terms are explained in the [Glossary](GLOSSARY.md).
 
 ## 1. The idea
 
@@ -91,4 +91,4 @@ A project that makes a device ticks these in its README. A tick needs a link, or
 - [ ] Parts list, schematics, opening notes and places to buy parts are published.
 - [ ] The end-of-support date is announced.
 
-The rest of the checklist (licence, closed parts, data note) is in [Projects](PROJECTS.md), The checklist. A tick that is not true is a problem. See [Projects](PROJECTS.md), When there is a problem. An honest "not yet" with a date is not, for layers 2 and 3. It is never allowed for layer 4.
+The rest of the checklist (licence, closed parts, data note) is in [Projects](PROJECTS.md), The checklist. A tick that is not true is a problem. See [Projects](PROJECTS.md), When there is a problem. For layers 2 and 3, an honest "not yet" with a date is not a problem. It is never allowed for layer 4.

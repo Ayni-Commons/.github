@@ -22,7 +22,7 @@ The founder holds each place above for the Collective, not for private use. See 
 
 ## 2. Open needs
 
-Bills a supporter may pay. You pay the provider straight, on the Collective's own account there, never a person. Then tell hello@ayni-cmns.org, so the gift can be listed in section 3. For goods, ask first at hello@ayni-cmns.org.
+Bills a supporter may pay. You pay the provider directly, on the Collective's own account there, never a person. Then tell hello@ayni-cmns.org, so the gift can be listed in section 3. For goods, ask first at hello@ayni-cmns.org.
 
 | What | Provider | About how much | When |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Work, goods and bills paid directly:
 
 Gifts will be listed here, with thanks, as they arrive.
 
-## 4. Help wanted this week
+## 4. Help wanted now
 
 You do not need a GitHub account. Write to hello@ayni-cmns.org.
 
@@ -61,9 +61,9 @@ This is the one public list of member projects. A project is a member while it i
 
 | Project | Owner | Licence kind | Free basic version | Paid edition or service | Personal data | Since |
 |---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: the editor and the toolkit, always free. First public alpha available | Reyin Cloud, planned: only functions that matter to organisations | The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | Founding project |
+| Reyin | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0, your choice) | Yes: the editor and the toolkit, always free. First public alpha available | Reyin Cloud, planned: only functions that matter to organisations | The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | Founding project |
 | Giano | Fernando Mazzilli (the founder) | Open source, copyleft (AGPL-3.0-or-later for firmware, CERN-OHL-S-2.0 for the 3D models) | Yes: all firmware and the 3D models. In development; alpha expected in December 2026 | Development kits, pre-assembled keys, services and deployment tools for organisations, tools for vendors | The free version collects nothing. Kit sales: anonymous purchase statistics only | Founding project |
-| GianOS | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: everything. In development; alpha expected in December 2026 | None | Collects nothing | Founding project |
+| GianOS | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0, your choice) | Yes: everything. In development; alpha expected in December 2026 | None | Collects nothing | Founding project |
 
 A project marked "owner changing" is waiting for its new owner to confirm the checklist.
 

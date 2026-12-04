@@ -1,5 +1,6 @@
 # Governance
 Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+
 A community agreement, written in plain words. It will grow with the people who join.
 
 This is how the Collective is run while it is small. It is meant to be replaced as the community grows. See section 7.
@@ -24,12 +25,12 @@ The founder is the steward. The steward:
 - admits projects (see [Projects](PROJECTS.md), Joining);
 - decides when discussion does not settle a matter.
 
-The founder accepts these limits now:
+From now on, the founder:
 
-1. Decide in public, with reasons.
-2. Do not weaken a promise of the [Social Contract](SOCIAL-CONTRACT.md) alone. See section 4.
-3. Declare any personal interest in a decision, in public, before deciding. See section 5.
-4. Hold the Collective's accounts, domain and list of member projects for the Collective, not for private use. The founder lists them in [Official places](OFFICIAL.md).
+1. decides in public, with reasons;
+2. does not weaken a promise of the [Social Contract](SOCIAL-CONTRACT.md) alone (see section 4);
+3. declares any personal interest in a decision, in public, before deciding (see section 5);
+4. holds the Collective's accounts, domain and list of member projects for the Collective, not for private use, and lists them in [Official places](OFFICIAL.md).
 
 ## 3. How decisions are made
 
@@ -40,7 +41,7 @@ The founder accepts these limits now:
 
 Here is a simple example. Someone proposes a new project. People comment for 14 days. The founder then decides and writes why. Anyone can read it.
 
-The time to comment depends on the matter. The times are in sections 4 and 5, and in the files that cover each topic.
+The time to comment depends on the matter. The times are in sections 4, 6 and 7, and in the files that cover each topic.
 
 ## 4. Changing these documents
 
@@ -84,7 +85,7 @@ Competing with a project of the founder is never a reason to refuse, warn or rem
 
 ## 6. Continuity
 
-The founder names one trusted person. That person can keep the accounts safe. That person can tell the community if the founder becomes unreachable. They do not admit projects, change these documents or decide anything else. The name is published when that person exists. See [Open questions](OPEN-QUESTIONS.md).
+The founder names one trusted person. That person can keep the accounts safe. That person can tell the community if the founder becomes unreachable. They do not admit projects, change these documents or decide anything else. The name is published when that person is chosen. See [Open questions](OPEN-QUESTIONS.md).
 
 **If it all ends.** The domain and accounts go to a non-profit or free-software body. So does anything the Collective holds, such as gifts, goods and the list of gifts. The body is one that neither the founder nor any one company controls. It is named in public 30 days before the transfer.
 
