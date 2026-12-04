@@ -68,7 +68,7 @@ Carla costruisce un piccolo kit di sensori. Vuole una casa e un po' di visibilit
 
 Per 14 giorni le persone commentano. Il fondatore decide e spiega i motivi. Il progetto entra.
 
-Carla rispetta la lista di controllo. C'è una licenza aperta, un README chiaro, una nota sui dati e un modo per segnalare i problemi di sicurezza. Etichetta onestamente ogni parte chiusa. Mette la scheda del progetto nel suo README. In cambio il progetto ottiene una casa, visibilità e una riga nell'elenco dei progetti membri.
+Carla rispetta la lista di controllo. C'è una licenza accettata, un README chiaro, una nota sui dati e un modo per segnalare i problemi di sicurezza. Etichetta onestamente ogni parte chiusa. Mette la scheda del progetto nel suo README. In cambio il progetto ottiene una casa, visibilità e una riga nell'elenco dei progetti membri.
 
 Due anni dopo, Carla aggiunge una funzione che viene meno a una promessa. Qualcuno glielo dice in pubblico. Prima ne parlano. Se non rimediasse, riceverebbe un avviso scritto e 30 giorni per rimediare.
 
@@ -98,7 +98,7 @@ Regole: [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; 
 
 Eli ha un'app per prendere appunti. Ha un piano gratuito e un piano Pro che si sblocca con una chiave. Invia analisi d'uso a un servizio esterno fin dal primo avvio. Chiede un'e-mail prima del download. Due moduli scritti da Eli sono chiusi.
 
-Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro che servono a una persona vanno nel repository aperto. Le funzioni per i team possono restare a pagamento. Eli vende anche sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
+Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro che servono a una persona vanno nel repository aperto. Le funzioni che servono esclusivamente alle organizzazioni possono restare a pagamento. Eli vende anche sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
 
 Eli pubblica una nota sui dati e propone il progetto. Per 14 giorni le persone commentano. Il progetto entra.
 

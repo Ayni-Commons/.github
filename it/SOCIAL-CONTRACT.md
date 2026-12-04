@@ -12,9 +12,9 @@ Ayni Commons è una casa per il software e l'hardware aperti, e una comunità di
 
 Un progetto presente nell'elenco dei progetti membri si è impegnato pubblicamente a rispettare le nove promesse qui sotto. Sulla sua scheda mostra come mantiene ciascuna. Se smette di mantenerle, viene tolto dall'elenco. La scheda è una breve sezione nel README del progetto. Mostra chi è il titolare del progetto, quanto costa, cosa è solo a pagamento, cosa resta chiuso e quali dati raccoglie.
 
-Per controllare, cerca il progetto in [Canali ufficiali](OFFICIAL.md), Progetti membri. Chiunque può dire di essere membro, quindi conta l'elenco.
+Per controllare, cerca il progetto in [Canali ufficiali](OFFICIAL.md), Progetti membri. Chiunque può dire che un progetto è membro, quindi conta l'elenco.
 
-Essere membro è un impegno pubblico, non un certificato. Non testiamo né verifichiamo i prodotti, quindi non dice nulla su qualità, sicurezza o assistenza. Ciò che ti offre sono prove pubbliche, che chiunque può leggere e mettere in discussione, e un impegno che si può controllare e che può finire.
+Essere membro è un impegno pubblico, non un certificato. Non testiamo né verifichiamo i prodotti, quindi l'essere membro non dice nulla su qualità, sicurezza o assistenza. Quello che ottieni sono prove pubbliche, che chiunque può leggere e mettere in discussione, e un impegno che si può controllare e che può finire.
 
 La comunità è aperta a te. Chiunque può usare, leggere, commentare, contribuire e proporre un progetto. Le regole sono poche e ferme: queste promesse, la lista di controllo dei progetti, il Codice di condotta e le decisioni prese in pubblico.
 
@@ -52,7 +52,7 @@ Un servizio può raccogliere dati personali solo con un consenso chiaro. Il prog
 
 ### 6. Le edizioni e i servizi a pagamento sono benvenuti, con un minimo garantito
 
-La versione gratuita fa tutto ciò che serve a una persona. Solo le funzioni che servono esclusivamente alle organizzazioni possono essere riservate alla versione a pagamento. Le correzioni di sicurezza, e la protezione e l'esportazione dei propri dati, non sono mai riservate alla versione a pagamento. Un progetto può anche vendere hosting, gestione e assistenza.
+La versione gratuita fa tutto ciò che serve a una persona. Solo le funzioni che servono esclusivamente alle organizzazioni possono essere riservate alla versione a pagamento. Le correzioni di sicurezza, le protezioni che servono a una persona e l'esportazione e la cancellazione dei propri dati non sono mai riservate alla versione a pagamento. Un progetto può anche vendere hosting, gestione e assistenza.
 
 ### 7. Ciò che è aperto resta aperto
 
@@ -91,7 +91,7 @@ Abbiamo appena cominciato. Vogliamo essere onesti sul punto in cui siamo.
 
 - Non possiamo costringere un progetto a mantenere una promessa dopo che se n'è andato. Possiamo solo registrare in pubblico che se n'è andato, e perché.
 - Non possiamo impedire a una persona determinata di copiare un lavoro aperto. Questo è il senso di «aperto».
-- Chiunque può fingere di essere noi, o dire di essere membro. Fidati solo dei canali e dell'elenco in [Canali ufficiali](OFFICIAL.md).
+- Chiunque può fingere di essere noi, o dire che un progetto è membro. Fidati solo dei canali e dell'elenco in [Canali ufficiali](OFFICIAL.md).
 - Per ora queste promesse poggiano sulla parola del fondatore. Ciò che la mantiene onesta è la registrazione pubblica e la tua libertà di andartene e fare un fork (farti una copia tua e andare avanti).
 
 Le promesse qui sopra sono ferme. Il fondatore si è impegnato a non indebolirle. Cosa conta come indebolire e come si fa una modifica è spiegato in [Governance](GOVERNANCE.md), Modificare questi documenti.

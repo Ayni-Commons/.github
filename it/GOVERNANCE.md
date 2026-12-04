@@ -94,7 +94,7 @@ L'altra strada è chiuderli in pubblico. In entrambi i casi, niente di tutto que
 
 ## 7. Quando la comunità cresce
 
-Quando cinque manutentori conteggiati (sezione 4) sono attivi in almeno tre progetti membri, e almeno due di quei progetti non sono guidati dal fondatore, il fondatore e quei manutentori scrivono insieme la prossima governance. La sua bozza resta aperta ai commenti per 30 giorni. Entra in vigore quando il fondatore e la maggioranza di tutti i manutentori conteggiati sono d'accordo.
+La prossima governance viene scritta quando sono vere due cose. Cinque manutentori conteggiati (sezione 4) sono attivi in almeno tre progetti membri. Almeno due di quei progetti non sono progetti fondatori. Allora il fondatore e quei manutentori la scrivono insieme. La sua bozza resta aperta ai commenti per 30 giorni. Entra in vigore quando il fondatore e la maggioranza di tutti i manutentori conteggiati sono d'accordo.
 
 Si occuperanno di un consiglio e del modo in cui si può sostituire il custode. Qualunque governance venga dopo mantiene le promesse del Contratto sociale, a meno che una modifica non segua la sezione 4. Fino ad allora, questo file resta valido.
 

@@ -12,7 +12,7 @@ Questo file è per i progetti membri che producono un dispositivo, e per il soft
 2. Hai sempre la possibilità di capire. Una persona può leggere ogni livello che è stato scritto, senza account, senza pagare e senza dover accettare nulla.
 3. Un dispositivo è chiaro dal primo giorno. Una persona può configurare, usare, farsi aiutare con il dispositivo e smettere di usarlo leggendo solo il primo livello della sezione 2 e la guida per l'utente a cui rimanda. Ogni livello più profondo è un invito a saperne di più, con i tempi di chi legge.
 4. Questo è un dovere del progetto, e chiunque può controllarlo. Se una funzione richiede a chi legge di studiare i file di progettazione o il sorgente, il progetto non l'ha rispettato.
-5. Dove il livello 3 non è ancora scritto, il progetto lo dice e indica una data. Non lascia un vuoto silenzioso. Il livello 2 c'è entro il giorno in cui il dispositivo viene venduto o spedito, e il livello 4 non ha nessun «non ancora» (sezione 2).
+5. Dove il livello 2 o 3 non è ancora scritto, il progetto lo dice e indica una data. Non lascia un vuoto silenzioso. Il livello 2 c'è entro il primo giorno in cui il dispositivo viene venduto o spedito, e il livello 4 non ha nessun «non ancora» (sezione 2).
 
 ## 2. I livelli della documentazione
 
@@ -44,7 +44,7 @@ Regole per tutti i livelli:
 - I livelli sono gratuiti da leggere. Nessuno sta dietro un login, un pagamento o un modulo.
 - Ogni livello dice quale versione del dispositivo e del firmware descrive. Un documento che non corrisponde più è segnalato.
 - Il livello 4 è pubblicato entro il giorno in cui il dispositivo viene venduto o spedito. Per un dispositivo, «non ancora» non vale mai per questo livello.
-- Il livello 2 è pubblicato entro il giorno in cui il dispositivo viene venduto o spedito.
+- Il livello 2 è pubblicato entro il primo giorno in cui il dispositivo viene venduto o spedito. Prima di quel giorno può essere segnato come «previsto», con una data.
 - Il livello 3 può essere segnato come «previsto», con un elenco di ciò che manca e una data.
 - Un'immagine o un diagramma ha una descrizione testuale.
 - Il README ha una piccola tabella: una riga per ogni livello, «presente», «parziale» o «previsto».
@@ -86,7 +86,7 @@ Un progetto che produce un dispositivo spunta queste voci nel suo README. Una sp
 - [ ] La tabella del README mostra lo stato di ogni livello, e le date per quelli previsti.
 - [ ] Il compito principale si svolge senza rete e senza account.
 - [ ] Tutto ciò che ha bisogno di una rete è indicato nel livello 1.
-- [ ] Non esiste nessuno spegnimento o blocco a distanza.
+- [ ] Non esiste nessuno spegnimento, blocco o rallentamento a distanza.
 - [ ] Il livello 1 dice se il proprietario può installare una propria versione compilata, e se no, perché.
 - [ ] Gli aggiornamenti sono facoltativi, e il modo per ripristinare il dispositivo è descritto.
 - [ ] I passaggi di compilazione funzionano su una macchina pulita.

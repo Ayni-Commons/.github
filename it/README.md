@@ -17,7 +17,7 @@ Condividiamo una convinzione. Ognuno deve poter capire come funziona la tecnolog
 
 Ogni progetto membro mostra una breve scheda nel suo README, la prima pagina del suo repository. La scheda ti dice chi è il titolare del progetto, cosa è gratuito, cosa è a pagamento, cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
 
-**Cosa non significa.** Non testiamo né verifichiamo i prodotti. Essere membro non dice nulla su qualità, sicurezza o assistenza. È un impegno pubblico che chiunque può controllare, non un certificato. Chiunque può dire di essere membro, quindi conta l'elenco.
+**Cosa non significa.** Non testiamo né verifichiamo i prodotti. Essere membro non dice nulla su qualità, sicurezza o assistenza. È un impegno pubblico che chiunque può controllare, non un certificato. Chiunque può dire che un progetto è membro, quindi conta l'elenco.
 
 **Aperto a tutti, con poche regole ferme.** Chiunque può usare, leggere, commentare, contribuire e proporre un progetto. Le regole sono le nove promesse, la lista di controllo dei progetti, il Codice di condotta e le decisioni prese in pubblico.
 

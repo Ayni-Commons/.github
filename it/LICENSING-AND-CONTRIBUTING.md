@@ -61,13 +61,13 @@ Gli errori sono normali, e i revisori spiegano. Una risposta può richiedere gio
 
 ## 3. Licenze commerciali
 
-Alcuni progetti vogliono vendere il loro codice con una licenza commerciale separata, oltre alla licenza della sezione 1. Per questo hanno bisogno di una concessione del contributore: un breve permesso scritto di ogni contributore che permette al titolare del progetto di vendere il contributo anche con una licenza commerciale. Non è una cessione del copyright.
+Alcuni progetti vogliono vendere il loro codice con una licenza commerciale separata, oltre alla licenza del progetto (sezione 1). Per questo hanno bisogno di una concessione del contributore: un breve permesso scritto di ogni contributore che permette al titolare del progetto di vendere il contributo anche con una licenza commerciale. Non è una cessione del copyright.
 
 1. Il progetto lo dice in cima alla sua guida ai contributi e rimanda al testo della concessione.
 2. Il testo della concessione è pubblicato prima che il progetto accetti contributi esterni. Dice in parole semplici cosa il progetto può fare con un contributo.
 3. Lo stesso testo vale per tutti. Non viene mai cambiato per i contributi già fatti.
 4. Ogni progetto fondatore dice nella propria guida ai contributi se ne usa una. Per ora ogni progetto pubblica il proprio testo. Vedi [Domande aperte](OPEN-QUESTIONS.md).
-5. La licenza della sezione 1 resta disponibile a tutti, per ogni rilascio, compreso il lavoro contribuito quando il progetto era membro.
+5. La licenza del progetto (sezione 1) resta disponibile a tutti, per ogni rilascio, compreso il lavoro contribuito quando il progetto era membro.
 6. Questo non permette mai a un'edizione a pagamento di trattenere ciò che serve a una persona. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 
 ## 4. Parti chiuse

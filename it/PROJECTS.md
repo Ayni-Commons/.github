@@ -17,7 +17,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 | Cambiare il titolare del progetto, o venderlo, se lo annunci prima in pubblico | Lasciare che i dati personali degli utenti passino a un nuovo titolare senza il loro consenso |
 | Dire di essere un progetto membro finché sei nell'elenco dei progetti membri | Dire «approvato», «certificato» o «testato da», o dire di essere un progetto membro quando non sei nell'elenco |
 
-**Cosa ottieni:** una casa o un link, una riga nell'elenco dei progetti membri, un post nella pagina Novità del sito quando entri, modelli per la scheda e per gli altri documenti, una revisione della tua scheda prima che entri nell'elenco e una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
+**Cosa ottieni:** una casa nell'organizzazione, o un link dall'elenco, e una riga nell'elenco dei progetti membri. Quando entri, la pagina Novità del sito lo annuncia. Ricevi modelli per la scheda e per gli altri documenti, e il fondatore legge la tua scheda insieme a te prima che entri nell'elenco. Entri anche in una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
 
 Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire. Questo file è per chi propone o gestisce un progetto. Le regole dietro la tabella sono in [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; [Dati e privacy](DATA-AND-PRIVACY.md); e [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze e Parti chiuse. Le parole sono nel [Glossario](GLOSSARY.md). Le promesse sono nel [Contratto sociale](SOCIAL-CONTRACT.md).
 
@@ -48,7 +48,7 @@ Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 so
 
 ### La scheda del progetto
 
-Il README di un progetto membro ha una sezione chiamata «Ayni Commons». Inizia con una breve scheda che anche una persona non tecnica può leggere. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
+Il README di un progetto membro ha una sezione chiamata «Ayni Commons». Inizia con una breve scheda che anche una persona non tecnica può leggere. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte; un terzo spostamento è un problema nel senso della sezione 4. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
 
 ```
 Scheda Ayni Commons: <nome del progetto>
@@ -62,7 +62,7 @@ Dispositivo: <"no", oppure un link a cosa fa questo dispositivo e cosa non fa ma
 Segnala un problema: <dove; e dove per i problemi di sicurezza>
 ```
 
-Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4. Un progetto membro può mostrare il logo di Ayni Commons accanto alla sua scheda, con un link alla sua riga in [Canali ufficiali](OFFICIAL.md), Progetti membri.
+Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4. Un progetto membro può mostrare il logo di Ayni Commons accanto alla sua scheda, con un link alla sua riga in [Canali ufficiali](OFFICIAL.md), Progetti membri. Il logo dice solo che il progetto è in quell'elenco, e viene tolto quando il progetto lascia l'elenco.
 
 Essere membro è un impegno pubblico che si può controllare e che può finire. Non è un certificato. Il Collettivo non testa né verifica nulla.
 
@@ -73,7 +73,7 @@ Un progetto che produce un dispositivo compila anche l'autoverifica in [Disposit
 - Una casa nell'organizzazione su GitHub, oppure una voce nell'elenco che rimanda al suo repository (sezione 1).
 - Una riga nell'elenco pubblico dei progetti membri. Vedi [Canali ufficiali](OFFICIAL.md), Progetti membri. Ripete i fatti principali della scheda del progetto.
 - Un post nella pagina Novità del sito quando il progetto entra.
-- Modelli per la scheda, la nota sui dati, la politica di sicurezza e la guida ai contributi, e una revisione della scheda prima che entri nell'elenco.
+- Modelli per la scheda, la nota sui dati, la politica di sicurezza e la guida ai contributi. Il fondatore legge la scheda insieme al progetto prima che entri nell'elenco.
 - Documenti condivisi, e una comunità che ha appena cominciato e che puoi aiutare a plasmare.
 
 Il progetto tiene il suo codice, il suo nome, le sue entrate e le sue decisioni. Il Collettivo non prende nessuna quota. Vedi [Chi possiede cosa](OWNERSHIP.md), Chi possiede cosa.
@@ -101,9 +101,9 @@ I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni
 3. Gli utenti di qualsiasi servizio ricevono 90 giorni di preavviso e un modo per esportare e cancellare i propri dati. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
 4. Le promesse già fatte sui dati che il progetto detiene restano con quei dati. Se la nota sui dati diceva «mai venduti», così resta dopo che il progetto se n'è andato.
 
-**Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Può proporsi di nuovo dopo sei mesi, e la nuova proposta rimanda all'avviso. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
+**Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Può proporsi di nuovo sei mesi dopo il giorno in cui ha lasciato l'elenco, e la nuova proposta contiene un link all'avviso. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
 
-Ciò che è stato rilasciato con una licenza accettata non viene ritirato. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
+Ciò che è stato rilasciato con una licenza accettata resta con quella licenza. Non viene ritirato. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
 
 Se un progetto se ne va, l'elenco lo dice, con la data. La registrazione della decisione resta pubblica.
 

@@ -32,7 +32,7 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Licenza aperta**: una licenza permissiva o copyleft, ciò che di solito si chiama open source. Una licenza non commerciale è accettata, ma non è una licenza aperta. Vedi Licenza accettata.
 - **Lista di controllo**: le nove voci di Progetti che ogni progetto membro rispetta. Non sono le nove promesse: mostrano come un progetto le mantiene. Vedi [Progetti](PROJECTS.md), La lista di controllo.
 - **Manutentore**: una persona che decide se una modifica viene accettata in un progetto membro, e che può pubblicarne i rilasci. Ogni progetto nomina i suoi manutentori. Per il conteggio nella governance, vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
-- **Membro**: forma breve per progetto membro. Le persone non hanno bisogno di essere membri: chiunque può partecipare.
+- **Membro**: abbreviazione di «progetto membro». Le persone partecipano senza diventare membri.
 - **Merge**: l'integrazione in un progetto di una modifica proposta. La fa un manutentore.
 - **Nota sui dati**: una breve pagina pubblica che dice quali dati personali raccoglie un progetto, perché, per quanto tempo e chi aiuta a trattarli. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), La nota sui dati.
 - **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone.

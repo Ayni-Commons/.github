@@ -32,7 +32,7 @@ Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repos
 - Come si può sostituire il custode? Come si può fare ricorso contro una decisione del custode?
 - Cosa succede ai progetti fondatori e all'elenco dei progetti membri se il fondatore lascia il Collettivo?
 - Che peso hanno questi documenti? Li chiamiamo un accordo di comunità, e non è stato deciso altro.
-- I manutentori dei progetti del fondatore dovrebbero essere conteggiati per la governance condivisa? Oggi lo sono, perché sono i primi progetti. La prossima governance richiede anche almeno due progetti membri che il fondatore non guida. Alcune persone conterebbero solo i progetti che il fondatore non possiede.
+- I manutentori dei progetti del fondatore dovrebbero essere conteggiati per la governance condivisa? Oggi lo sono, perché sono i primi progetti. La prossima governance richiede anche almeno due progetti membri che non siano progetti fondatori. Alcune persone conterebbero solo i progetti che il fondatore non possiede.
 
 ## 5. Lingua e diffusione
 
