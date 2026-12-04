@@ -14,9 +14,10 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 | Raccogliere dati chiedendo prima il consenso | Attivare l'analisi d'uso per impostazione predefinita, o passare dati a un'azienda di pubblicità o di analisi d'uso |
 | Usare una licenza permissiva, copyleft o non commerciale, dicendo quale | Usare una licenza che permette solo di leggere il sorgente |
 | Vendere un'edizione o un servizio a pagamento accanto a quello gratuito | Entrare senza una versione base gratuita per le persone |
+| Cambiare il titolare del progetto, o venderlo, se lo annunci prima in pubblico | Lasciare che i dati personali degli utenti passino a un nuovo titolare senza il loro consenso |
 | Dire di essere un progetto membro finché sei nell'elenco dei progetti membri | Dire «approvato», «certificato» o «testato da», o dire di essere un progetto membro quando non sei nell'elenco |
 
-**Cosa ottieni:** una casa, un link, documenti condivisi e una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
+**Cosa ottieni:** una casa o un link, una riga nell'elenco dei progetti membri, un post nella pagina Novità del sito quando entri, modelli per la scheda e per gli altri documenti, una revisione della tua scheda prima che entri nell'elenco e una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
 
 Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire. Questo file è per chi propone o gestisce un progetto. Le regole dietro la tabella sono in [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; [Dati e privacy](DATA-AND-PRIVACY.md); e [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze e Parti chiuse. Le parole sono nel [Glossario](GLOSSARY.md). Le promesse sono nel [Contratto sociale](SOCIAL-CONTRACT.md).
 
@@ -25,14 +26,15 @@ Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi
 1. Chiunque può proporre un progetto, o suggerire che ne entri uno. La proposta indica il titolare del progetto: la persona o il gruppo di manutentori che lo guida. Un progetto non entra senza l'accordo del suo titolare. I primi progetti sono Reyin, Giano e GianOS; vedi ogni repository per la sua licenza e i suoi piani.
 2. Apri una issue nel repository `.github` dell'organizzazione, usando il modello della sezione 6.
 3. La proposta resta aperta ai commenti pubblici per 14 giorni. Se il progetto gestisce un servizio che raccoglie dati personali, metti la sua nota sui dati nella proposta. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Prima che parta un servizio che raccoglie dati.
-4. Poi il fondatore decide, in pubblico, con le motivazioni. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni. Un rifiuto indica la voce della lista di controllo o la promessa in questione. Un progetto che rispetta la lista di controllo viene ammesso. Un progetto che vuole solo visibilità non viene ammesso.
+4. Poi il fondatore decide, in pubblico, con le motivazioni, entro 14 giorni dalla chiusura dei commenti. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni. Prima di inserire il progetto nell'elenco, il fondatore legge ogni voce della lista di controllo e il suo link; non è un test né una verifica del prodotto. Un rifiuto indica la voce della lista di controllo o la promessa in questione. Un progetto che rispetta la lista di controllo viene ammesso. La sola visibilità non è un motivo per ammettere un progetto; rispettare la lista di controllo sì.
 5. I progetti del fondatore sono progetti fondatori. Sono progetti membri come tutti gli altri: stessa lista di controllo, stessa prova pratica, stessi avvisi. L'elenco dichiara l'interesse del fondatore. Vedi [Governance](GOVERNANCE.md), Interessi.
 6. Fare concorrenza a un progetto del fondatore, o alla sua edizione o al suo servizio a pagamento, non è mai un motivo per rifiutare, avvisare o rimuovere un progetto. Dove un progetto fa concorrenza, il fondatore lo dice nella decisione.
 7. Un progetto può entrare senza spostare il suo repository. Resta nell'account del suo titolare e il Collettivo lo elenca tramite un link. Un progetto che non vuole dipendere dal fondatore entra così. Se un progetto si sposta nell'organizzazione, il suo titolare ne mantiene l'accesso da amministratore.
+8. Le regole possono diventare più severe nel tempo. Un nuovo dovere si applica al tuo progetto 90 giorni dopo la decisione, e puoi uscire in qualsiasi momento (sezione 5).
 
 ## 2. La lista di controllo
 
-Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 sono già rispettate il giorno in cui il progetto entra.** «Non ancora, entro questa data» è ammesso solo per la profondità della documentazione e delle guide. Cioè per le voci 2 e 6, e per i livelli dei dispositivi in [Dispositivi aperti](OPEN-DEVICES.md).
+Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 sono già rispettate il giorno in cui il progetto entra.** «Non ancora, entro questa data» è ammesso solo per la profondità della documentazione e delle guide. Cioè per le voci 2 e 6, per il livello 3 in [Dispositivi aperti](OPEN-DEVICES.md) e per il livello 2 finché il dispositivo non viene venduto o spedito.
 
 1. **Una versione base gratuita per le persone, con il sorgente pubblicato** con una licenza permissiva, copyleft o non commerciale. Una licenza che permette solo di leggere il sorgente non vale. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
 2. **Un README** che dice cosa fa il prodotto e cosa non fa mai.
@@ -46,7 +48,7 @@ Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 so
 
 ### La scheda del progetto
 
-Il README di un progetto membro ha una sezione chiamata «Ayni Commons». Inizia con una breve scheda che anche una persona non tecnica può leggere. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
+Il README di un progetto membro ha una sezione chiamata «Ayni Commons». Inizia con una breve scheda che anche una persona non tecnica può leggere. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
 
 ```
 Scheda Ayni Commons: <nome del progetto>
@@ -60,7 +62,7 @@ Dispositivo: <"no", oppure un link a cosa fa questo dispositivo e cosa non fa ma
 Segnala un problema: <dove; e dove per i problemi di sicurezza>
 ```
 
-Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4.
+Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4. Un progetto membro può mostrare il logo di Ayni Commons accanto alla sua scheda, con un link alla sua riga in [Canali ufficiali](OFFICIAL.md), Progetti membri.
 
 Essere membro è un impegno pubblico che si può controllare e che può finire. Non è un certificato. Il Collettivo non testa né verifica nulla.
 
@@ -70,6 +72,8 @@ Un progetto che produce un dispositivo compila anche l'autoverifica in [Disposit
 
 - Una casa nell'organizzazione su GitHub, oppure una voce nell'elenco che rimanda al suo repository (sezione 1).
 - Una riga nell'elenco pubblico dei progetti membri. Vedi [Canali ufficiali](OFFICIAL.md), Progetti membri. Ripete i fatti principali della scheda del progetto.
+- Un post nella pagina Novità del sito quando il progetto entra.
+- Modelli per la scheda, la nota sui dati, la politica di sicurezza e la guida ai contributi, e una revisione della scheda prima che entri nell'elenco.
 - Documenti condivisi, e una comunità che ha appena cominciato e che puoi aiutare a plasmare.
 
 Il progetto tiene il suo codice, il suo nome, le sue entrate e le sue decisioni. Il Collettivo non prende nessuna quota. Vedi [Chi possiede cosa](OWNERSHIP.md), Chi possiede cosa.
@@ -97,9 +101,9 @@ I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni
 3. Gli utenti di qualsiasi servizio ricevono 90 giorni di preavviso e un modo per esportare e cancellare i propri dati. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
 4. Le promesse già fatte sui dati che il progetto detiene restano con quei dati. Se la nota sui dati diceva «mai venduti», così resta dopo che il progetto se n'è andato.
 
-**Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
+**Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Può proporsi di nuovo dopo sei mesi, e la nuova proposta rimanda all'avviso. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
 
-Ciò che è stato rilasciato con una licenza aperta resta aperto. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
+Ciò che è stato rilasciato con una licenza accettata non viene ritirato. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
 
 Se un progetto se ne va, l'elenco lo dice, con la data. La registrazione della decisione resta pubblica.
 

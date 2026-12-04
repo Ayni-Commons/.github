@@ -16,8 +16,8 @@ Questo file è per ogni progetto membro e per ogni servizio del Collettivo. Ti d
    - esportazione dei propri dati.
 3. Un servizio essenziale non è mai a pagamento, mai dietro un login, e mai legato al consenso per qualcos'altro.
 4. Un progetto può conservare i dati tecnici di connessione, come dice la sezione 2, e nient'altro.
-5. Un test: se una persona non potesse usare, riparare, mettere in sicurezza o smettere di usare il prodotto senza quel servizio, allora è essenziale.
-6. Un servizio online gestito dal progetto può chiedere un account. Il prodotto in sé, eseguito dal repository aperto, non ne ha mai bisogno.
+5. Un test: se una persona non potesse usare, capire, riparare, mettere in sicurezza o smettere di usare il prodotto senza quel servizio, allora è essenziale.
+6. Un servizio online gestito dal progetto, se non è essenziale, può chiedere un account. Il prodotto in sé, eseguito dal repository aperto, non ne ha mai bisogno.
 
 ## 2. Cosa non succede mai
 
@@ -35,7 +35,7 @@ I dati ricavati dai dati degli utenti, come un profilo, un punteggio, un elenco 
 
 - **Dati personali**: qualsiasi informazione su una persona o sul suo dispositivo che possa essere collegata a lei. Comprende nomi di account, recapiti, identificatori del dispositivo, indirizzi di rete e registri d'uso.
 - **Condivisione**: lasciare che chiunque al di fuori del titolare del progetto abbia o usi dati personali, per denaro, per un favore o gratis. Una società controllante, una società sorella o un'azienda acquirente sono esterne.
-- **Incaricato**: un fornitore che lavora sui dati solo seguendo le istruzioni del progetto, per il progetto. Non può usare i dati per nessuno scopo suo. Un fornitore di hosting può esserlo. Dare dati a un incaricato non è condivisione. La nota sui dati nomina ogni incaricato (sezione 7). Un'azienda collegata al titolare del progetto non è mai un incaricato. Uno strumento che usa i dati per scopi propri non è un incaricato, comunque lo si chiami. Uno strumento di analisi d'uso, di pubblicità o di rapporti sugli arresti anomali può essere uno strumento di questo tipo. Questo vale anche per il sito web di un progetto.
+- **Incaricato**: un fornitore che lavora sui dati solo seguendo le istruzioni del progetto, per il progetto. Non può usare i dati per nessuno scopo suo. Un fornitore di hosting o un servizio di invio e-mail, che lavora con un contratto e secondo le istruzioni del progetto, può esserlo. Dare dati a un incaricato non è condivisione. La nota sui dati nomina ogni incaricato (sezione 7). Un'azienda collegata al titolare del progetto non è mai un incaricato. Uno strumento che usa i dati per scopi propri non è un incaricato, comunque lo si chiami. Uno strumento di analisi d'uso, di pubblicità o di rapporti sugli arresti anomali può essere uno strumento di questo tipo. Anche un fornitore di pagamenti è indicato nella nota sui dati, e per lui vale lo stesso criterio. Questo vale anche per il sito web di un progetto.
 - **Telemetria**: qualsiasi dato che un prodotto invia sul suo uso o sul suo dispositivo senza che la persona lo chieda in quel momento.
 
 **Dati di connessione.** L'indirizzo da cui arriva una richiesta, e dati tecnici simili, si conservano per 30 giorni o meno, a meno che la nota sui dati non indichi un tempo più lungo e il motivo.
@@ -51,7 +51,7 @@ Un servizio che non è essenziale può raccogliere dati personali solo con il co
 5. **Facile da ritirare.** Ritirarlo è facile quanto darlo. Non richiede più passaggi.
 6. **Chiesto una volta.** Un rifiuto va rispettato. La stessa domanda non viene riproposta a ogni avvio.
 
-Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rifiuta può comunque usare, riparare, mettere in sicurezza e smettere di usare il prodotto.
+Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rifiuta può comunque usare, capire, riparare, mettere in sicurezza e smettere di usare il prodotto.
 
 ## 4. Telemetria
 

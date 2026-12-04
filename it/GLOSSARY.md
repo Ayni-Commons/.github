@@ -13,7 +13,7 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Cittadino del mondo**: una persona che partecipa a un mondo condiviso, oltre i confini di un paese.
 - **Cittadino sviluppatore**: una persona che non fa l'ingegnere di professione e può comunque dare forma ai propri strumenti.
 - **Commit**: una modifica salvata nei file di un progetto, con una breve nota su cosa è cambiato.
-- **Compito principale**: ogni funzione che il README o le pagine di vendita dicono che un dispositivo svolge, tranne le funzioni che per loro natura richiedono il server di qualcun altro, come scrivere a un'altra persona.
+- **Compito principale**: ogni funzione che il livello 1 (`WHAT-IT-DOES.md`), il README o le pagine di vendita dicono che un dispositivo svolge, tranne le funzioni che per loro natura richiedono il server di qualcun altro, come scrivere a un'altra persona.
 - **Completa per le persone**: la regola secondo cui la versione gratuita fa tutto ciò che serve a una persona. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 - **Condivisione**: lasciare che chiunque al di fuori del titolare del progetto abbia o usi dati personali, per denaro, per un favore o gratis. Significato esatto: [Dati e privacy](DATA-AND-PRIVACY.md), Quattro parole.
 - **Contributore**: una persona che invia lavoro a un progetto, come codice, disegni tecnici, documenti o traduzioni.
@@ -28,10 +28,11 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Incubazione**: la fase in cui si è appena cominciato, prima che il lavoro sia finito.
 - **Indebolire una promessa**: vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
 - **Issue**: una nota pubblica in un repository. Può essere una domanda, un problema o una proposta.
-- **Licenza aperta**: una licenza che permette a chiunque di studiare, modificare, realizzare e condividere il lavoro. Accettiamo licenze permissive, copyleft e non commerciali, e un progetto dice quale tipo usa. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
+- **Licenza accettata**: una licenza che permette a chiunque di studiare, modificare, realizzare e condividere il lavoro. Si accettano tre tipi: permissiva, copyleft e non commerciale. Un progetto dice quale tipo usa, e indica come tale una licenza non commerciale. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
+- **Licenza aperta**: una licenza permissiva o copyleft, ciò che di solito si chiama open source. Una licenza non commerciale è accettata, ma non è una licenza aperta. Vedi Licenza accettata.
 - **Lista di controllo**: le nove voci di Progetti che ogni progetto membro rispetta. Non sono le nove promesse: mostrano come un progetto le mantiene. Vedi [Progetti](PROJECTS.md), La lista di controllo.
 - **Manutentore**: una persona che decide se una modifica viene accettata in un progetto membro, e che può pubblicarne i rilasci. Ogni progetto nomina i suoi manutentori. Per il conteggio nella governance, vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
-- **Membro**: una persona che partecipa. Per ora, essere membro vuol dire semplicemente partecipare.
+- **Membro**: forma breve per progetto membro. Le persone non hanno bisogno di essere membri: chiunque può partecipare.
 - **Merge**: l'integrazione in un progetto di una modifica proposta. La fa un manutentore.
 - **Nota sui dati**: una breve pagina pubblica che dice quali dati personali raccoglie un progetto, perché, per quanto tempo e chi aiuta a trattarli. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), La nota sui dati.
 - **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone.
