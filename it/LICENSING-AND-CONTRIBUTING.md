@@ -37,7 +37,7 @@ Questo file dice quali licenze usano i progetti membri e come puoi contribuire. 
 6. Apri una pull request: un messaggio che chiede al progetto di aggiungere la tua modifica.
 7. Un manutentore ti risponde.
 
-Il sign-off aggiunge una riga al tuo commit: `Signed-off-by: Il Tuo Nome <la tua e-mail>`. Significa: «L'ho scritto io, oppure ho il diritto di condividerlo con la licenza di questo progetto». Usa il nome e l'e-mail che hai nelle impostazioni di Git. Vanno bene anche un nome con cui sei conosciuto e un indirizzo no-reply, come quello che ti dà GitHub. La riga è pubblica e resta nella cronologia del progetto. Chiedi al progetto se hai dubbi. Te lo sei dimenticato? Esegui `git commit --amend -s` per l'ultimo commit. Viene richiesto dal giorno in cui un progetto entra, non per la sua storia precedente.
+Il sign-off aggiunge una riga al tuo commit: `Signed-off-by: Il Tuo Nome <la tua e-mail>`. Significa: «L'ho scritto io, oppure ho il diritto di condividerlo con la licenza di questo progetto». Usa il nome e l'e-mail che hai nelle impostazioni di Git. Vanno bene anche un nome con cui sei conosciuto e un indirizzo no-reply, come quello che ti dà GitHub. Un progetto che ha bisogno di più, per esempio per una concessione del contributore, lo dice nella sua guida ai contributi. La riga è pubblica e resta nella cronologia del progetto. Chiedi al progetto se hai dubbi. Te lo sei dimenticato? Esegui `git commit --amend -s` per l'ultimo commit. Viene richiesto dal giorno in cui un progetto entra, non per la sua storia precedente.
 
 Gli errori sono normali, e i revisori spiegano. Una risposta può richiedere giorni o settimane, e chiedere di nuovo va benissimo.
 

@@ -37,7 +37,7 @@ Este arquivo diz quais licenças os projetos membros usam e como você pode cont
 6. Abra um pull request: uma mensagem que pede ao projeto que incorpore a sua mudança.
 7. Um mantenedor responde.
 
-O sign-off acrescenta uma linha ao seu commit: `Signed-off-by: Seu Nome <seu e-mail>`. Ela quer dizer: "Eu escrevi isto, ou tenho o direito de compartilhar sob a licença deste projeto." Use o nome e o e-mail das suas configurações do Git. Um nome pelo qual você é conhecido e um endereço no-reply, como o que o GitHub oferece, servem. A linha é pública e fica no histórico do projeto. Na dúvida, pergunte ao projeto. Esqueceu? Rode `git commit --amend -s` para o último commit. O sign-off é exigido a partir do dia em que um projeto entra, e não para o histórico anterior.
+O sign-off acrescenta uma linha ao seu commit: `Signed-off-by: Seu Nome <seu e-mail>`. Ela quer dizer: "Eu escrevi isto, ou tenho o direito de compartilhar sob a licença deste projeto." Use o nome e o e-mail das suas configurações do Git. Um nome pelo qual você é conhecido e um endereço no-reply, como o que o GitHub oferece, servem. Um projeto que precise de mais, por exemplo para uma autorização do contribuidor, diz isso no seu guia de contribuição. A linha é pública e fica no histórico do projeto. Na dúvida, pergunte ao projeto. Esqueceu? Rode `git commit --amend -s` para o último commit. O sign-off é exigido a partir do dia em que um projeto entra, e não para o histórico anterior.
 
 Errar é normal, e quem revisa explica. Uma resposta pode levar dias ou semanas, e não tem problema perguntar de novo.
 

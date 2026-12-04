@@ -24,7 +24,7 @@ O fundador, Fernando Mazzilli, é o guardião.
 
 Escolhemos o nome ayni, que vem da prática andina de retribuir a ajuda quando outras pessoas precisam. Ele descreve a comunidade que queremos ser. Usamos a palavra com gratidão, dizemos de onde ela vem sempre que contamos essa história e aceitamos de bom grado a orientação de comunidades andinas sobre como honrar melhor essa prática.
 
-O guardião:
+Como guardião, o fundador:
 
 - mantém a organização funcionando;
 - admite projetos (veja [Projetos](PROJECTS.md), Entrada);
