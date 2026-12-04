@@ -4,7 +4,7 @@ Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../SOCIAL-CONTRACT.md).
 
-Ti diamo il benvenuto. Leggi prima questo documento: ci vogliono circa cinque minuti. Gli altri file rimandano qui per le promesse.
+Ti diamo il benvenuto. Leggi questo documento prima degli altri: ci vogliono circa cinque minuti. Gli altri file rimandano qui per le promesse.
 
 ## 1. Cosa ti dice l'essere membro
 
@@ -22,15 +22,15 @@ La comunità è aperta a te. Chiunque può usare, leggere, commentare, contribui
 
 Il nome viene da ayni, una pratica andina. Quando qualcuno ti aiuta, tu restituisci l'aiuto quando gli altri ne hanno bisogno. Su questa idea fondiamo il nostro lavoro.
 
-Ci ispiriamo anche ad altre due idee. Un cittadino del mondo è una persona che partecipa a un mondo condiviso, oltre i confini di un paese. Un cittadino sviluppatore è una persona che non fa l'ingegnere di professione e può comunque dare forma ai propri strumenti. Per partecipare non serve saper programmare.
+Ci ispiriamo anche ad altre due idee. Un cittadino del mondo partecipa a un mondo condiviso, oltre i confini di un paese. Un cittadino sviluppatore non fa l'ingegnere di professione e può comunque dare forma ai propri strumenti. Per partecipare non serve saper programmare.
 
-Vogliamo che tu abbia la libertà di capire come funzionano i dispositivi che usi ogni giorno, alla profondità che scegli tu. Puoi sempre guardarci dentro, e ti aiutiamo ad arrivarci. Puoi iniziare a usare subito un prodotto e imparare di più con i tuoi tempi. Tutti possono usare gratuitamente i servizi di base, quelli essenziali, senza dover cedere i propri dati personali.
+Vogliamo che tu abbia la libertà di capire come funzionano i dispositivi che usi ogni giorno, alla profondità che scegli tu. Puoi sempre guardarci dentro, e ti aiutiamo ad arrivarci. Puoi iniziare a usare subito un prodotto e imparare di più con i tuoi tempi. Tutti possono usare gratuitamente i servizi di base, quelli essenziali, senza consegnare né vendere i propri dati personali.
 
 ## 3. Le nostre nove promesse
 
 ### 1. Aperto
 
-Ogni progetto membro offre almeno una versione base che una persona può usare gratuitamente. Pubblica il codice sorgente (le istruzioni da cui si costruisce il prodotto) con una licenza che permette a chiunque di studiarlo, modificarlo e condividerlo. Per l'hardware pubblica anche i file di progettazione. Aggiunge guide, dai primi passi fino al dettaglio profondo. Dove un livello di dettaglio non è ancora scritto, il progetto lo dice.
+Ogni progetto membro offre almeno una versione base che una persona può usare gratuitamente. Pubblica il sorgente (le istruzioni da cui si costruisce il prodotto) con una licenza che permette a chiunque di studiarlo, modificarlo e condividerlo. Per l'hardware pubblica anche i file di progettazione. Aggiunge guide, dai primi passi fino al dettaglio profondo. Dove un livello di dettaglio non è ancora scritto, il progetto lo dice.
 
 ### 2. Chiaro dal primo giorno
 
@@ -42,7 +42,7 @@ Il compito principale di un dispositivo si svolge senza account. Un progetto non
 
 ### 4. I servizi essenziali sono gratuiti e rispettano la privacy
 
-I servizi essenziali sono gratuiti. Non chiedono un account né dati personali. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o lasciare un prodotto. Comprende sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
+I servizi essenziali sono gratuiti. Non chiedono un account né dati personali. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o smettere di usare un prodotto. Comprende sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
 
 ### 5. Nessuna vendita né condivisione dei dati personali
 
@@ -50,7 +50,7 @@ Nessun servizio vende o condivide dati personali. Vale per i servizi gratuiti e 
 
 ### 6. Le edizioni e i servizi a pagamento sono benvenuti, con un minimo garantito
 
-La versione gratuita fa tutto ciò che serve a una persona. Possono essere a pagamento solo le funzioni che servono esclusivamente alle organizzazioni. Un progetto può anche vendere hosting, gestione e assistenza.
+La versione gratuita fa tutto ciò che serve a una persona. Solo le funzioni che servono esclusivamente alle organizzazioni possono essere riservate alla versione a pagamento. Un progetto può anche vendere hosting, gestione e assistenza.
 
 Un servizio può raccogliere dati personali solo con un consenso chiaro. Il progetto lo chiede prima e indica lo scopo. Se rifiuti, nessun servizio essenziale viene bloccato.
 

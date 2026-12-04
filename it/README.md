@@ -33,7 +33,7 @@ Ayni Commons è stato fondato da Fernando Mazzilli, che per ora se ne occupa. Pa
 
 Questi tre seguono le stesse regole di qualsiasi progetto che si unisce.
 
-Finché la comunità è giovane, l'ultima parola spetta al fondatore. Tre garanzie rendono equo questo assetto. Ogni decisione è presa in pubblico, con le motivazioni. Ogni progetto può andarsene e portare con sé il suo codice e il suo nome. E chiunque può fare un fork, cioè farsi una copia e andare avanti per conto proprio.
+Finché la comunità è giovane, l'ultima parola spetta al fondatore. Tre cose rendono equo questo assetto. Ogni decisione è presa in pubblico, con le motivazioni. Ogni progetto può andarsene e portare con sé il suo codice e il suo nome. E chiunque può fare un fork, cioè farsi una copia e andare avanti per conto proprio.
 
 Queste pagine sono una prima versione. Le prime persone che si uniranno aiuteranno a riscriverle, e potresti essere tu.
 
@@ -70,7 +70,7 @@ C'è posto per tutti, che tu scriva codice o no.
 - **Seguici** sulla pagina Novità del nostro sito, ayni-cmns.org, oppure segui l'organizzazione su GitHub, un sito dove le persone condividono le cose che costruiscono.
 - **Contribuisci.** Non ti serve il permesso di nessuno per inviare una modifica, e chi comincia ora è il benvenuto. Parti da [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire, Il tuo primo contributo.
 - **Aiuta senza programmare.** Leggi queste pagine e dicci cosa non è chiaro. Traducine una. Prova un prodotto e annota cosa ti ha confuso. Parlane a chi conosci. Guarda [Canali ufficiali](OFFICIAL.md), Cerchiamo aiuto ora.
-- **Porta un progetto.** Prima leggi la tabella all'inizio di [Progetti](PROJECTS.md). Poi apri una issue, cioè un messaggio pubblico su GitHub, nel repository `.github` dell'organizzazione. Siamo piccoli, quindi oggi comparire nell'elenco porta un'attenzione modesta.
+- **Porta un progetto.** Prima leggi la tabella all'inizio di [Progetti](PROJECTS.md). Poi apri una issue, cioè una nota pubblica, nel repository `.github` dell'organizzazione. Siamo piccoli, quindi oggi comparire nell'elenco porta un'attenzione modesta.
 - **Chiedi qualsiasi cosa, o segnala un problema.** Scrivi a hello@ayni-cmns.org. Non ti serve un account GitHub. Per la condotta, vedi il [Codice di condotta](CODE_OF_CONDUCT.md). Per la sicurezza, vedi [Sicurezza](SECURITY.md).
 - **Sostienici** con il tuo tempo o con dei beni, oppure pagando direttamente una delle nostre spese. Per ora non accettiamo denaro. Vedi [Chi possiede cosa](OWNERSHIP.md), Sostenere il Collettivo.
 
@@ -78,7 +78,7 @@ C'è posto per tutti, che tu scriva codice o no.
 
 Per ora la nostra lingua di lavoro è l'inglese, perché raggiunge più persone. Non è un esame.
 
-- Scrivi nella lingua che sai. La traduzione automatica va benissimo. Nessuno viene giudicato per il suo inglese.
+- Scrivi nella lingua che sai. La traduzione automatica va benissimo. Nessuno viene corretto per il suo inglese.
 - Queste pagine sono disponibili anche in [English](../README.md) e [Português (Brasil)](../pt-BR/README.md).
 - Altre traduzioni sono benvenute. Ognuna dice in cima che è una traduzione e rimanda al testo inglese.
 - Se due versioni differiscono, vale il testo inglese, finché la comunità non deciderà altrimenti.

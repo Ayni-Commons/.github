@@ -10,12 +10,12 @@ Le regole sono nel [Contratto sociale](SOCIAL-CONTRACT.md) e nei file a cui rima
 
 ## 1. Una persona che usa un prodotto e legge la sua scheda
 
-Ana compra una piccola stazione meteo a hardware aperto che si chiama Nimbo. Sulla scatola non c'è scritto «approvato» né «testato». Sulla pagina del produttore legge che Nimbo è un progetto membro di Ayni Commons. Chiunque può dirlo. Allora cerca Nimbo nell'elenco in [Canali ufficiali](OFFICIAL.md), Progetti membri. C'è. Non è un'ingegnera. Apre la breve scheda nel suo README.
+Ana compra una piccola stazione meteo con hardware aperto, che si chiama Nimbo. Sulla scatola non c'è scritto «approvato» né «testato». Sulla pagina del produttore legge che Nimbo è un progetto membro di Ayni Commons. Chiunque può dirlo. Allora cerca Nimbo nell'elenco in [Canali ufficiali](OFFICIAL.md), Progetti membri. C'è. Non è un'ingegnera. Apre la breve scheda nel suo README.
 
 ```
 Scheda Ayni Commons: stazione meteo Nimbo
 Titolare: Nimbo Makers, un gruppo di tre volontari
-Versione base gratuita: sì. Licenza: CERN-OHL (hardware), MIT (codice), CC BY-SA (guide), open source
+Versione base gratuita: sì. Licenza: CERN-OHL (design), MIT (codice), CC BY-SA (guide), open source
 Costo: versione gratuita, più una mappa online, canone mensile
 Funzioni solo a pagamento: nessuna
 Parti chiuse: il firmware del chip radio, realizzato dal suo produttore; non ne esiste uno aperto
@@ -78,7 +78,7 @@ Regole: [Progetti](PROJECTS.md), sezioni da 1 a 5.
 
 ## 5. Un servizio a pagamento
 
-Il progetto di Diego realizza una dashboard per sensori. La sua versione gratuita fa tutto ciò che serve a una persona, con i propri dati. Un'edizione a pagamento aggiunge il single sign-on aziendale, che serve solo alle organizzazioni. La sua scheda lo elenca per nome.
+Il progetto di Diego realizza un prodotto di fantasia, una dashboard per sensori. La sua versione gratuita fa tutto ciò che serve a una persona, con i propri dati. Un'edizione a pagamento aggiunge il single sign-on aziendale, che serve solo alle organizzazioni. La sua scheda lo elenca per nome.
 
 ```
 Costo: versione gratuita, più l'edizione Company
@@ -96,7 +96,7 @@ Regole: [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; 
 
 ## 6. Un'app che non è ancora adatta
 
-Eli ha un'app per prendere appunti. Ha un livello gratuito e un livello Pro che si sblocca con una chiave. Invia analisi d'uso a un servizio esterno fin dal primo avvio. Chiede un'e-mail prima del download. Due moduli scritti da Eli sono chiusi.
+Eli ha un'app per prendere appunti. Ha un piano gratuito e un piano Pro che si sblocca con una chiave. Invia analisi d'uso a un servizio esterno fin dal primo avvio. Chiede un'e-mail prima del download. Due moduli scritti da Eli sono chiusi.
 
 Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro vanno nel repository aperto. Eli vende invece sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
 

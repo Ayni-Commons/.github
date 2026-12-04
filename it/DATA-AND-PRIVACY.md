@@ -9,14 +9,14 @@ Questo file è per ogni progetto membro e per ogni servizio del Collettivo. Ti d
 ## 1. Servizi essenziali
 
 1. Tutti possono usare i servizi essenziali gratuitamente. Non chiedono un account né dati personali.
-2. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o lasciare un prodotto:
+2. Essenziale significa ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o smettere di usare un prodotto:
    - sorgente e documentazione;
    - download;
    - aggiornamenti e avvisi di sicurezza;
    - esportazione dei propri dati.
 3. Un servizio essenziale non è mai a pagamento, mai dietro un login, e mai legato al consenso per qualcos'altro.
 4. Un progetto può conservare i dati tecnici di connessione, come dice la sezione 2, e nient'altro.
-5. Un test: se una persona non potesse usare, riparare, mettere in sicurezza o lasciare il prodotto senza quel servizio, allora è essenziale.
+5. Un test: se una persona non potesse usare, riparare, mettere in sicurezza o smettere di usare il prodotto senza quel servizio, allora è essenziale.
 6. Un servizio online gestito dal progetto può chiedere un account. Il prodotto in sé, eseguito dal repository aperto, non ne ha mai bisogno.
 
 ## 2. Cosa non succede mai
@@ -26,7 +26,7 @@ In qualsiasi servizio, gratuito o a pagamento, un progetto membro non fa mai qua
 1. Vendere dati personali.
 2. Condividere dati personali.
 3. Basare pubblicità o profilazione sui dati degli utenti.
-4. Addestrare modelli sui dati degli utenti senza un consenso esplicito e separato.
+4. Addestrare modelli sui dati degli utenti senza un consenso separato.
 5. Fare del consenso una condizione per un servizio essenziale.
 
 I dati ricavati dai dati degli utenti, come un profilo, un punteggio, un elenco o un modello addestrato, seguono le stesse regole.
@@ -68,11 +68,11 @@ Rifiutare il consenso non blocca mai un servizio essenziale. Una persona che rif
 4. Esportazione e cancellazione sono gratuite.
 5. Quando un progetto lascia il Collettivo o chiude un servizio, gli utenti ricevono 90 giorni di preavviso e un modo per esportare e cancellare. Vedi [Progetti](PROJECTS.md), Uscire.
 6. Le promesse già fatte sui dati che un progetto detiene restano con quei dati.
-7. Un acquirente conta come soggetto esterno. Se il progetto, o l'azienda che detiene i dati, cambia proprietario, i dati non passano al nuovo titolare se non sono rispettate le regole sul consenso della sezione 3. Gli utenti vengono avvisati prima e possono prima esportare e cancellare.
+7. Un acquirente conta come parte esterna. Se il progetto, o l'azienda che detiene i dati, cambia proprietario, i dati non passano al nuovo titolare se non sono rispettate le regole sul consenso della sezione 3. Gli utenti vengono avvisati prima e possono prima esportare e cancellare.
 
 ## 6. Prima che parta un servizio che raccoglie dati
 
-In questo file, «servizio che raccoglie dati» indica un servizio che raccoglie dati personali. Prima che parta:
+Un «servizio che raccoglie dati» è un servizio che raccoglie dati personali. Prima che parta:
 
 1. La sua nota sui dati (sezione 7) è pubblicata.
 2. Resta aperta ai commenti pubblici per 14 giorni.
@@ -97,7 +97,7 @@ Nella nota ci sono anche, in una riga ciascuno:
 - per quanto tempo si conservano i dati tecnici di connessione;
 - dove chiedere l'esportazione o la cancellazione.
 
-Il Collettivo pubblica una propria nota sui dati, per i suoi indirizzi di contatto, condotta e sicurezza e per il suo elenco delle donazioni.
+Il Collettivo pubblica una propria nota sui dati, per i suoi indirizzi di contatto, comportamento e sicurezza e per il suo elenco delle donazioni.
 
 ### Modello
 

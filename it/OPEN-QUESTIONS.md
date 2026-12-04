@@ -22,7 +22,7 @@ Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repos
 
 ## 3. Persone e ruoli
 
-- Come può una segnalazione di condotta sul fondatore avere una via indipendente? Chi diventa il secondo contatto? Vedi [Codice di condotta](CODE_OF_CONDUCT.md), Segnalare.
+- Come può una segnalazione sul comportamento del fondatore avere una via indipendente? Chi diventa il secondo contatto? Vedi [Codice di condotta](CODE_OF_CONDUCT.md), Segnalare.
 - Chi diventa la persona di riferimento per la continuità? Vedi [Governance](GOVERNANCE.md), Continuità.
 - Chi altro dovrebbe poter aiutare con le segnalazioni di sicurezza? Vedi [Sicurezza](SECURITY.md).
 

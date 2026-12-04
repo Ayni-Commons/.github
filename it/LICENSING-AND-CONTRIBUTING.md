@@ -10,7 +10,7 @@ Questo file dice quali licenze usano i progetti membri e come puoi contribuire. 
 
 1. **La versione base gratuita.** Ogni progetto membro mette a disposizione almeno una versione base del suo prodotto che una persona può usare gratuitamente. Il suo sorgente è pubblicato con una delle licenze qui sotto. Un progetto senza una versione così non entra.
 2. **Licenze accettate.** La licenza permette a chiunque di leggere, studiare, modificare e condividere il lavoro. Si accettano tre tipi:
-   - **Permissiva**, come MIT o Apache-2.0. Le preferiamo per le librerie riutilizzabili, perché altri progetti ci possono costruire sopra con la massima facilità.
+   - **Permissiva**, come MIT o Apache-2.0. Le preferiamo per le librerie riutilizzabili, perché altri progetti le possono riutilizzare più facilmente.
    - **Copyleft**, come GNU GPL, LGPL o AGPL. Le versioni modificate che vengono condivise restano con la stessa licenza.
    - **Non commerciale**, come Creative Commons BY-NC-SA. Chiunque può usare, studiare, modificare e condividere il lavoro, ma non venderlo né usarlo commercialmente senza l'accordo del titolare.
 3. **Di' quale tipo.** Una licenza permissiva o copyleft è ciò che di solito si chiama open source. Una licenza non commerciale no: la Open Source Definition, pubblicata dalla Open Source Initiative, non ammette limiti all'uso commerciale. Quindi un progetto con una licenza non commerciale scrive sulla sua scheda «sorgente pubblicato, licenza non commerciale», e non chiama il prodotto «open source».

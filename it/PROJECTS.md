@@ -38,7 +38,7 @@ Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 de
 2. **Un README** che dice cosa fa il prodotto e cosa non fa mai.
 3. **Una nota sui dati, e nessuna voce dell'elenco «Cosa non succede mai».** Nessuna vendita né condivisione di dati personali. L'analisi d'uso e la telemetria sono disattivate per impostazione predefinita. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Cosa non succede mai e La nota sui dati.
 4. **I servizi essenziali non richiedono un account**, né un'e-mail né un modulo. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Servizi essenziali.
-5. **Completa per le persone.** La versione gratuita fa tutto ciò che serve a una persona; possono essere a pagamento solo le funzioni che servono esclusivamente alle organizzazioni, e la versione gratuita non viene mai ridotta. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
+5. **Completa per le persone.** La versione gratuita fa tutto ciò che serve a una persona; solo le funzioni che servono esclusivamente alle organizzazioni possono essere riservate alla versione a pagamento, e la versione gratuita non viene mai ridotta. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 6. **Una guida ai contributi.** Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire.
 7. **Il Codice di condotta.** Vedi [Codice di condotta](CODE_OF_CONDUCT.md).
 8. **Un modo per segnalare i problemi di sicurezza.** Vedi [Sicurezza](SECURITY.md).
@@ -86,7 +86,7 @@ Chiunque può far notare che un progetto non rispetta la lista di controllo. Chi
 
 **Cambio di titolare.** Un cambio di titolare del progetto, compresa la vendita dell'azienda che lo possiede, viene annunciato in pubblico prima che avvenga. Il nuovo titolare conferma la lista di controllo in pubblico entro 30 giorni. Fino ad allora l'elenco segna il progetto come «cambio di titolare in corso». Per i dati, l'acquirente conta come soggetto esterno. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
 
-I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni sono pubbliche, e il progetto può andarsene con il suo codice e il suo nome. Vedi [Governance](GOVERNANCE.md), Il fondatore come custode. Come si possa fare ricorso contro una decisione è ancora aperto. Se il problema è in un progetto del fondatore, l'avviso lo dice e il fondatore chiede commenti pubblici prima di agire. Una prova pratica non superata resta agli atti finché il problema non è risolto. [Domande aperte](OPEN-QUESTIONS.md) elenca ciò che è ancora aperto.
+I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni sono pubbliche, e il progetto può andarsene con il suo codice e il suo nome. Vedi [Governance](GOVERNANCE.md), Il fondatore come custode. Come si possa fare ricorso contro una decisione è ancora aperto. Se il problema è in un progetto del fondatore, l'avviso lo dice e il fondatore chiede commenti pubblici prima di agire. Una prova pratica non superata resta valida finché il problema non è risolto. [Domande aperte](OPEN-QUESTIONS.md) elenca ciò che è ancora aperto.
 
 ## 5. Uscire
 

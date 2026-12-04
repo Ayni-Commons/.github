@@ -10,7 +10,7 @@ Così viene gestito il Collettivo finché è piccolo. È pensato per essere sost
 
 Ayni Commons è una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Un progetto nel suo elenco dei progetti membri dichiara di rispettare le nove promesse. È in incubazione, cioè ha appena cominciato. Per ora lo guida il fondatore, che ha l'ultima parola, in pubblico.
 
-Tre garanzie lo rendono equo:
+Tre cose rendono equo questo assetto:
 
 - Tutto si decide in pubblico.
 - Ogni progetto può andarsene con il suo codice e il suo nome.
@@ -26,7 +26,7 @@ Il fondatore è il custode. Il custode:
 - ammette i progetti (vedi [Progetti](PROJECTS.md), Entrare);
 - decide quando la discussione non risolve una questione.
 
-Da ora in poi il fondatore:
+Il fondatore accetta fin da ora questi limiti. Il fondatore:
 
 1. decide in pubblico, con le motivazioni;
 2. non indebolisce da solo una promessa del [Contratto sociale](SOCIAL-CONTRACT.md) (vedi la sezione 4);
@@ -63,7 +63,7 @@ Se qualcuno, durante il periodo di commento, dice con una motivazione che una mo
 **Regole per ogni modifica.**
 
 - Nessuna modifica vale all'indietro. Non si applica mai a ciò che è successo prima.
-- Un nuovo obbligo per i progetti membri si applica a quelli già presenti 90 giorni dopo la decisione.
+- Un nuovo dovere per i progetti membri si applica a quelli già presenti 90 giorni dopo la decisione.
 - I commenti si pesano per le loro motivazioni, non si contano. Molti account che dicono la stessa cosa pesano come uno solo.
 
 **Chi rientra nel conteggio dei manutentori.** Un manutentore viene conteggiato per queste soglie quando valgono tutte queste condizioni:

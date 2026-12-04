@@ -19,7 +19,7 @@ Grazie di aiutarci a tenere al sicuro le persone. Questo file dice come segnalar
 
 1. Rispondiamo appena possiamo.
 2. Ti diciamo cosa decidiamo, e perché.
-3. Il progetto risolve il problema, poi lo comunica agli utenti con un avviso pubblico.
+3. Risolviamo il problema, poi lo comunichiamo agli utenti con un avviso pubblico.
 4. Ti citiamo nell'avviso, se vuoi. Dicci con quale nome vuoi comparire, o che non vuoi nessuna citazione.
 5. Le correzioni e gli avvisi di sicurezza sono gratuiti e aperti a tutti. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Servizi essenziali.
 6. Una segnalazione fatta in buona fede non è mai un motivo per trattarti male. Non mette al riparo dalle conseguenze di altri comportamenti. Vedi [Codice di condotta](CODE_OF_CONDUCT.md).

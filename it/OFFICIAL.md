@@ -62,9 +62,9 @@ Questo è l'unico elenco pubblico dei progetti membri. Un progetto è membro fin
 
 | Progetto | Titolare | Tipo di licenza | Versione base gratuita | Edizione o servizio a pagamento | Dati personali | Dal |
 |---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (il fondatore) | Open source, permissiva (MIT o Apache-2.0, a tua scelta) | Sì: l'editor e il kit di strumenti, sempre gratuiti. Prima alpha pubblica disponibile | Reyin Cloud, previsto: solo funzioni che interessano alle organizzazioni | La versione gratuita non raccoglie nulla. Reyin Cloud: acquirenti e misurazioni d'uso, ciascuno spiegato in pubblico | Progetto fondatore |
+| Reyin | Fernando Mazzilli (il fondatore) | Open source, permissiva (MIT o Apache-2.0) | Sì: l'editor e il kit di strumenti, sempre gratuiti. Prima alpha pubblica disponibile | Reyin Cloud, previsto: solo funzioni che interessano alle organizzazioni | La versione gratuita non raccoglie nulla. Reyin Cloud: acquirenti e misurazioni d'uso, ciascuno spiegato in pubblico | Progetto fondatore |
 | Giano | Fernando Mazzilli (il fondatore) | Open source, copyleft (AGPL-3.0-or-later per il firmware, CERN-OHL-S-2.0 per i modelli 3D) | Sì: tutto il firmware e i modelli 3D. In sviluppo; alpha prevista per dicembre 2026 | Kit di sviluppo, chiavi già assemblate, servizi e strumenti di distribuzione per le organizzazioni, strumenti per i rivenditori | La versione gratuita non raccoglie nulla. Vendita dei kit: solo statistiche anonime sugli acquisti | Progetto fondatore |
-| GianOS | Fernando Mazzilli (il fondatore) | Open source, permissiva (MIT o Apache-2.0, a tua scelta) | Sì: tutto. In sviluppo; alpha prevista per dicembre 2026 | Nessuno | Non raccoglie nulla | Progetto fondatore |
+| GianOS | Fernando Mazzilli (il fondatore) | Open source, permissiva (MIT o Apache-2.0) | Sì: tutto. In sviluppo; alpha prevista per dicembre 2026 | Nessuno | Non raccoglie nulla | Progetto fondatore |
 
 Un progetto segnato come «cambio di titolare in corso» aspetta che il suo nuovo titolare confermi la lista di controllo.
 

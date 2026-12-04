@@ -7,7 +7,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi arriva potrebbe non conoscere. Ognuna ha qui un solo significato. Sono in ordine alfabetico.
 
 - **Alpha**: una prima versione di prova, per chi ama provare cose nuove.
-- **Avviso**: un messaggio pubblico e scritto del fondatore a un progetto che non rispetta una regola. Indica la voce della lista di controllo o la promessa in questione. Vedi [Progetti](PROJECTS.md), Quando c'è un problema.
+- **Avviso a un progetto**: un messaggio pubblico e scritto del fondatore a un progetto che non rispetta una regola. Indica la voce della lista di controllo o la promessa in questione. Vedi [Progetti](PROJECTS.md), Quando c'è un problema.
 - **Ayni**: una pratica andina di reciprocità. L'aiuto ricevuto viene restituito quando gli altri ne hanno bisogno.
 - **Ayni Commons, il Collettivo**: una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Ne fanno parte il fondatore, i progetti membri e le persone che partecipano ai suoi canali ufficiali. Usare o fare un fork di questi documenti non fa di nessuno una parte del Collettivo.
 - **Cittadino del mondo**: una persona che partecipa a un mondo condiviso, oltre i confini di un paese.
@@ -29,7 +29,7 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Indebolire una promessa**: vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
 - **Issue**: una nota pubblica in un repository. Può essere una domanda, un problema o una proposta.
 - **Licenza aperta**: una licenza che permette a chiunque di studiare, modificare, realizzare e condividere il lavoro. Accettiamo licenze permissive, copyleft e non commerciali, e un progetto dice quale tipo usa. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
-- **Lista di controllo**: le nove voci che ogni progetto membro rispetta. Non sono le nove promesse: mostrano come un progetto le mantiene. Vedi [Progetti](PROJECTS.md), La lista di controllo.
+- **Lista di controllo**: le nove voci di Progetti che ogni progetto membro rispetta. Non sono le nove promesse: mostrano come un progetto le mantiene. Vedi [Progetti](PROJECTS.md), La lista di controllo.
 - **Manutentore**: una persona che decide se una modifica viene accettata in un progetto membro, e che può pubblicarne i rilasci. Ogni progetto nomina i suoi manutentori. Per il conteggio nella governance, vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
 - **Membro**: una persona che partecipa. Per ora, essere membro vuol dire semplicemente partecipare.
 - **Merge**: l'integrazione in un progetto di una modifica proposta. La fa un manutentore.
@@ -43,8 +43,8 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **README**: la prima pagina di un repository. Dice cos'è il progetto e da dove cominciare.
 - **Repository**: il posto dove si conservano i file di un progetto e la loro storia, per esempio su GitHub.
 - **Scheda del progetto**: la breve scheda nel README di un progetto membro. Dice chi possiede il progetto, la sua licenza, quanto costa, cosa resta chiuso, quali dati raccoglie, se produce un dispositivo e dove segnalare un problema. Vedi [Progetti](PROJECTS.md), La lista di controllo.
-- **Servizi essenziali**: ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o lasciare un prodotto. Comprendono sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
-- **Sign-off**: una riga aggiunta a un commit che dice che hai scritto tu la modifica, o che hai il diritto di condividerla. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire.
+- **Servizi essenziali**: ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o smettere di usare un prodotto. Comprendono sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
+- **Sign-off**: una riga aggiunta a un commit che dice che hai scritto tu la modifica, o che hai il diritto di condividerla con la licenza del progetto. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire.
 - **Sorgente**: le istruzioni da cui si costruisce un prodotto. Per il software, il testo del programma. Per l'hardware, i file di progettazione.
 - **Sostenitore**: una persona o un gruppo che aiuta il Collettivo con il lavoro, con dei beni, o pagando direttamente una sua spesa. Dare a un titolare di progetto non fa di te un sostenitore del Collettivo.
 - **Telemetria**: qualsiasi dato che un prodotto invia sul suo uso o sul suo dispositivo, senza che tu lo chieda in quel momento. È disattivata, a meno che tu non la attivi. Significato esatto: [Dati e privacy](DATA-AND-PRIVACY.md), Quattro parole.

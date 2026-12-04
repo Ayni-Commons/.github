@@ -8,7 +8,7 @@ Questo file dice chi possiede cosa, se un progetto può guadagnare e come puoi s
 
 ## 1. Chi possiede cosa
 
-1. **Un progetto e le sue entrate** appartengono al suo titolare. Il titolare tiene tutto ciò che il progetto guadagna e si occupa di ciò che quelle entrate comportano. Vale per ogni titolare di progetto, fondatore compreso.
+1. **Un progetto e le sue entrate** appartengono al suo titolare. Il titolare tiene tutto ciò che il progetto guadagna ed è responsabile di ciò che quelle entrate comportano. Vale per ogni titolare di progetto, fondatore compreso.
 2. **Ogni contributo** appartiene al suo autore. Viene condiviso con la licenza del progetto.
 3. **Il nome di un progetto** appartiene al suo titolare.
 4. **Il dominio, gli account e l'elenco dei progetti membri del Collettivo** sono tenuti dal fondatore per il Collettivo, mai per uso privato.
@@ -30,7 +30,7 @@ Sì. Il Collettivo non prende nessuna quota e non ne chiede. Ayni Commons accett
 
 ### La prova pratica
 
-Per ogni versione rilasciata che ha un'edizione o un servizio a pagamento, il titolare del progetto esegue questa prova e ne pubblica il risultato nelle note di rilascio. Chiunque altro può ripeterla su qualsiasi progetto membro e pubblicarne il risultato. Un risultato negativo resta agli atti finché il problema non è risolto.
+Per ogni versione rilasciata che ha un'edizione o un servizio a pagamento, il titolare del progetto esegue questa prova e ne pubblica il risultato nelle note di rilascio. Chiunque altro può ripeterla su qualsiasi progetto membro e pubblicarne il risultato. Un risultato negativo resta valido finché il problema non è risolto.
 
 1. Su una macchina pulita, con solo il repository aperto e i passaggi pubblicati, una persona può compilare ed eseguire la versione gratuita senza account, senza chiavi e senza collegarsi a servizi a pagamento?
 2. L'edizione o il servizio a pagamento contiene una funzione che serve a una persona?
@@ -45,7 +45,7 @@ Il titolare del progetto lo dice nelle note di rilascio, in parole semplici, e r
 
 ## 3. Sostenere il Collettivo
 
-Il Collettivo non riceve denaro, e nessuna somma destinata al Collettivo finisce mai su un conto personale, nemmeno su quello del fondatore.
+Il Collettivo stesso non riceve denaro, e nessuna somma destinata al Collettivo finisce mai su un conto personale, nemmeno su quello del fondatore.
 
 Grazie di averci pensato. Oggi puoi sostenere il Collettivo con il lavoro, con dei beni, o pagando una sua spesa direttamente al fornitore. Per ora le donazioni in denaro restano in attesa. Cominceranno solo quando i primi membri avranno scelto, in pubblico, come riceverle. Una donazione non compra nessun voto, nessuna priorità, nessun dato e nessun peso in più nelle decisioni.
 

@@ -26,12 +26,12 @@ Una segnalazione fatta in malafede, o come spam, può essere chiusa con una riga
 
 Per ora le segnalazioni inviate a conduct@ayni-cmns.org le legge il fondatore. Se una segnalazione riguarda il fondatore, la persona può farla in pubblico, o a un manutentore di cui si fida. Un secondo contatto indipendente è uno dei primi ruoli che la comunità vuole coprire. Vedi [Domande aperte](OPEN-QUESTIONS.md).
 
-Anche una segnalazione sul fondatore fatta in pubblico segue questo codice: riguarda i comportamenti e non pubblica informazioni private. Il fondatore risponde nello stesso posto, e non prende provvedimenti contro la persona per averla fatta.
+Anche una segnalazione sul fondatore fatta in pubblico segue questo codice: riguarda i comportamenti e non pubblica informazioni private. Il fondatore risponde nello stesso posto, e non prende contro la persona nessuno dei provvedimenti di questo codice per averla fatta.
 
 ## 3. Riservatezza ed equità
 
 - Il nome di chi segnala non viene condiviso, a meno che non sia d'accordo.
-- Nessuno può prendere ritorsioni (punire o trattare male) contro una persona che segnala in buona fede. Fare una segnalazione non ti mette al riparo dalle conseguenze del tuo comportamento in altre occasioni.
+- Nessuno può prendere ritorsioni (punire o trattare male) contro una persona che segnala in buona fede. Fare una segnalazione non ti mette al riparo dalle conseguenze del resto del tuo comportamento.
 - La persona segnalata viene informata di ciò che le si attribuisce e può rispondere.
 - Le segnalazioni riguardano i comportamenti, non le opinioni.
 - Le segnalazioni sono gestite con attenzione per tutte le persone coinvolte.
