@@ -84,7 +84,7 @@ A versão gratuita nunca precisa de uma parte fechada. Código de que a versão 
 
 1. É **rotulada** no README: o que é, quem a fez, por que é fechada.
 2. É nomeada nos passos de compilação, com o lugar onde ela entra. Não fica escondida.
-3. É listada, com o que deixa de funcionar sem ela, se uma parte paga ou uma função opcional precisa dela.
+3. É listada, com o que deixa de funcionar sem ela, se uma parte paga ou um extra opcional precisa dela.
 
 Use rótulos simples, por exemplo "parte fechada: de terceiros" ou "parte fechada: edição paga" ou "parte fechada: operação do serviço pago". Um rótulo diz a verdade em uma linha.
 

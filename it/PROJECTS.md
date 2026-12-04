@@ -60,7 +60,7 @@ Ogni progetto membro ha una scheda: una breve dichiarazione che anche una person
 - **Versione gratuita:** <cosa contiene>
 - **Parti a pagamento:** <Nessuna / Nessuna oggi / Solo, poi le parti>. <Che cos'è, per nome.> <In programma: le parti (un nome).>
 - **Solo nella versione a pagamento:** <ogni funzione per nome, oppure «Niente.»>
-- **Parti chiuse:** <Nessuna / Nessuna oggi / Solo, poi le parti>. <Che cos'è.> <In programma: le parti (un nome).> <Chi ha fatto ogni parte e perché è chiusa; per un pezzo di un altro produttore che serve a una parte a pagamento o a una funzione facoltativa, cosa smette di funzionare senza di esso.> <Non conta: codice che il produttore ha fissato dentro ogni chip, con il chip e il suo produttore.>
+- **Parti chiuse:** <Nessuna / Nessuna oggi / Solo, poi le parti>. <Che cos'è.> <In programma: le parti (un nome).> <Chi ha fatto ogni parte e perché è chiusa; per un pezzo di un altro produttore che serve a una parte a pagamento o a un extra facoltativo, cosa smette di funzionare senza di esso.> <Non conta: codice che il produttore ha fissato dentro ogni chip, con il chip e il suo produttore.>
 - **Raccoglie i tuoi dati:** <Nulla / Nulla oggi / Solo dati di connessione / Solo, poi le parti>. <Cosa si conserva e a che scopo, con un link alla nota sui dati.> <In programma: le parti (un nome).>
 - **Dispositivo o programma:** <Un dispositivo / Un programma>. <Per un dispositivo, un link a cosa fa e cosa non fa mai.>
 - **Come contribuire:** <Come proporre una modifica; eventuali accordi; eventuale licenza commerciale.>
@@ -110,7 +110,7 @@ I casi citati qui sotto sono quelli di [Licenze e contributi](LICENSING-AND-CONT
 - **Extra facoltativi**: qualcosa che una persona può volere e di cui non ha mai bisogno, come il fatto che il progetto gestisca, ospiti o assista la versione gratuita dietro compenso.
 - **Una licenza commerciale**: il codice è venduto anche con una licenza commerciale, e la riga della licenza la nomina.
 - **Parti per le organizzazioni**: un'edizione, una funzione, uno strumento o un servizio a pagamento che serve solo alle organizzazioni.
-- **Un pezzo di un altro produttore**: una parte chiusa del caso 1, fatta da qualcun altro, che il progetto distribuisce o carica. Se serve a una parte a pagamento o a una funzione facoltativa, la scheda completa dice cosa smette di funzionare senza di esso.
+- **Un pezzo di un altro produttore**: una parte chiusa del caso 1, fatta da qualcun altro, che il progetto distribuisce o carica. Se serve a una parte a pagamento o a un extra facoltativo, la scheda completa dice cosa smette di funzionare senza di esso.
 - **Codice delle parti a pagamento**: codice chiuso proprio del progetto, del caso 2 o 3.
 - **Dati di connessione**: l'unica cosa conservata sono i dati tecnici di connessione. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Cosa non succede mai.
 - **Se lo attivi**: una funzione facoltativa, o la telemetria, invia dati. Resta disattivata finché la persona non la attiva, e chiede prima.
@@ -119,7 +119,7 @@ I casi citati qui sotto sono quelli di [Licenze e contributi](LICENSING-AND-CONT
 
 L'inizio e il che cos'è parlano di oggi. Ne basta uno per escludere «Nessuna» o «Nulla»: una sola cosa in vendita o offerta; una sola parte senza sorgente pubblicato che il progetto distribuisce o carica, anche di altri, tranne il codice dentro un chip (più sotto); o qualsiasi dato conservato su una persona in qualsiasi parte del progetto. Ciò che è annunciato non resta mai fuori: un inizio con «oggi» ha sempre la sua riga «In programma», e una parte annunciata non è mai «Nessuna». «Nessuna» in Parti chiuse sta da sola solo quando nessun chip del prodotto contiene codice fissato al suo interno dal produttore; altrimenti «Non conta:» nomina ciascuno di quei chip e il suo produttore. «Nulla» vuol dire che la nota sui dati dice «Questo progetto non raccoglie nulla». «Solo» è vero perché le regole per essere membri non permettono altro; un progetto che non può dire «solo» con verità ha un problema nel senso della sezione 4. In un testo continuo l'inizio va in minuscolo e il che cos'è sta tra parentesi: «Parti chiuse: solo un pezzo di un altro produttore (il programma radio, del produttore del chip)».
 
-**In costruzione.** Un progetto il cui stato non è Disponibile può scrivere «In costruzione» al posto di una risposta, o di una sua parte, che non conosce ancora. Ciò che è annunciato ha comunque la sua riga In programma. Prima che lo stato diventi Disponibile, il progetto lo sostituisce con la risposta.
+**In costruzione.** Un progetto il cui stato non è Disponibile può scrivere «In costruzione» al posto di una risposta, o di una sua parte, che non conosce ancora. Un progetto che conosce una risposta la dà. Ciò che è annunciato ha comunque la sua riga In programma. Prima che lo stato diventi Disponibile, il progetto lo sostituisce con la risposta.
 
 **Licenza.** Una riga: il tipo di licenza in una parola, poi il nome della licenza con la sua versione. Esempi: «Permissiva · MIT o Apache-2.0», «Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0». Una licenza commerciale venduta accanto è indicata alla fine: «; anche una licenza commerciale».
 

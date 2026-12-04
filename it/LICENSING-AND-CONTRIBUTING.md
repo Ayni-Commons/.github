@@ -84,7 +84,7 @@ La versione gratuita non ha mai bisogno di una parte chiusa. Il codice che serve
 
 1. È **etichettata** nel README: cos'è, chi l'ha fatta, perché è chiusa.
 2. È nominata nei passaggi di compilazione, con il posto dove va. Non è nascosta.
-3. È elencata, con ciò che smette di funzionare senza di essa, se ne ha bisogno una parte a pagamento o una funzione facoltativa.
+3. È elencata, con ciò che smette di funzionare senza di essa, se ne ha bisogno una parte a pagamento o un extra facoltativo.
 
 Usa etichette semplici, per esempio «parte chiusa: terze parti» o «parte chiusa: edizione a pagamento» o «parte chiusa: gestione del servizio a pagamento». Un'etichetta dice la verità in una riga.
 

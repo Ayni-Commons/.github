@@ -59,7 +59,7 @@ Every member project has a card: a short statement that a person who is not tech
 - **Free version:** <what it holds>
 - **Paid parts:** <None / None today / Only, then the parts>. <What it is, by name.> <Planned: the parts (a name).>
 - **Only in the paid version:** <each function by name, or "Nothing.">
-- **Closed parts:** <None / None today / Only, then the parts>. <What it is.> <Planned: the parts (a name).> <Who made each part and why it is closed; for another maker's piece that a paid part or an optional function needs, what stops working without it.> <Not counted: code that the maker fixed inside each chip, with the chip and its maker.>
+- **Closed parts:** <None / None today / Only, then the parts>. <What it is.> <Planned: the parts (a name).> <Who made each part and why it is closed; for another maker's piece that a paid part or an optional extra needs, what stops working without it.> <Not counted: code that the maker fixed inside each chip, with the chip and its maker.>
 - **Collects your data:** <Nothing / Nothing today / Only connection data / Only, then the parts>. <What is kept and what for, with a link to the data note.> <Planned: the parts (a name).>
 - **Device or software:** <A device / Software>. <For a device, a link to what it does and what it never does.>
 - **How to contribute:** <How to send a change; any agreement; any commercial licence.>
@@ -109,7 +109,7 @@ The cases named below are those of [Licensing and contributing](LICENSING-AND-CO
 - **Optional extras**: something a person may want and never needs, such as the project running, hosting or supporting the free version for a fee.
 - **A commercial licence**: the code is also sold under a commercial licence, and the licence line names it.
 - **Parts for organisations**: a paid edition, function, tool or service that only organisations need.
-- **Another maker's piece**: a closed part of case 1, made by someone else, that the project ships or loads. If a paid part or an optional function needs it, the full card says what stops working without it.
+- **Another maker's piece**: a closed part of case 1, made by someone else, that the project ships or loads. If a paid part or an optional extra needs it, the full card says what stops working without it.
 - **Code in paid parts**: closed code of the project's own, of case 2 or 3.
 - **Connection data**: the one thing kept is technical connection data. See [Data and privacy](DATA-AND-PRIVACY.md), What never happens.
 - **If you turn it on**: an optional function, or telemetry, sends data. It is off until the person turns it on, and it asks first.
@@ -118,7 +118,7 @@ The cases named below are those of [Licensing and contributing](LICENSING-AND-CO
 
 The head and what it is speak of today. One is enough to rule out "None" or "Nothing": a single thing on sale or on offer; a single part without published source that the project ships or loads, someone else's included, except code inside a chip (below); or anything kept about a person in any part of the project. What is announced is never left out: a head with "today" always has its "Planned" line, and an announced part is never "None". "None" under Closed parts stands alone only when no chip of the product holds code fixed inside it by its maker; otherwise "Not counted:" names each such chip and its maker. "Nothing" means the data note says "This project collects nothing." "Only" is true because the rules of membership allow nothing else; a project that cannot truthfully say "only" has a problem in the sense of section 4. In a sentence the head is in lower case and what it is stands in brackets: "Closed parts: only another maker's piece (the radio program, by the chip's maker)."
 
-**Under construction.** A project whose state is not Released may write "Under construction" for an answer, or for part of one, that it does not know yet. What is announced still has its Planned line. Before its state becomes Released, the project replaces it with the answer.
+**Under construction.** A project whose state is not Released may write "Under construction" for an answer, or for part of one, that it does not know yet. A project that knows an answer gives it. What is announced still has its Planned line. Before its state becomes Released, the project replaces it with the answer.
 
 **Licence.** One line: the kind of licence in one word, then the licence's name with its version. Examples: "Permissive · MIT or Apache-2.0", "Copyleft · AGPL-3.0-or-later and CERN-OHL-S-2.0". A commercial licence sold beside it is named at the end: "; also a commercial licence".
 

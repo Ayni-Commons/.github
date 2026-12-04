@@ -83,7 +83,7 @@ The free version never needs a closed part. Code that the free version needs is 
 
 1. Is **labelled** in the README: what it is, who made it, why it is closed.
 2. Is named in the build steps, with the place where it goes. It is not hidden.
-3. Is listed, with what stops working without it, if a paid part or an optional function needs it.
+3. Is listed, with what stops working without it, if a paid part or an optional extra needs it.
 
 Use plain labels, for example "closed part: third-party" or "closed part: paid edition" or "closed part: paid service operation". A label says the truth in one line.
 

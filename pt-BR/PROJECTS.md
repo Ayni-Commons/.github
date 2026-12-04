@@ -60,7 +60,7 @@ Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não t
 - **Versão gratuita:** <o que ela inclui>
 - **Partes pagas:** <Nenhuma / Nenhuma hoje / Só, depois as partes>. <O que é, pelo nome.> <Em planejamento: as partes (um nome).>
 - **Só na versão paga:** <cada função pelo nome, ou "Nada.">
-- **Partes fechadas:** <Nenhuma / Nenhuma hoje / Só, depois as partes>. <O que é.> <Em planejamento: as partes (um nome).> <Quem fez cada parte e por que é fechada; para uma peça de outro fabricante de que uma parte paga ou uma função opcional precisa, o que deixa de funcionar sem ela.> <Não conta: código que o fabricante fixou dentro de cada chip, com o chip e o seu fabricante.>
+- **Partes fechadas:** <Nenhuma / Nenhuma hoje / Só, depois as partes>. <O que é.> <Em planejamento: as partes (um nome).> <Quem fez cada parte e por que é fechada; para uma peça de outro fabricante de que uma parte paga ou um extra opcional precisa, o que deixa de funcionar sem ela.> <Não conta: código que o fabricante fixou dentro de cada chip, com o chip e o seu fabricante.>
 - **Coleta seus dados:** <Nada / Nada hoje / Só dados de conexão / Só, depois as partes>. <O que é guardado e para quê, com um link para a nota de dados.> <Em planejamento: as partes (um nome).>
 - **Dispositivo ou programa:** <Um dispositivo / Um programa>. <Para um dispositivo, um link para o que ele faz e o que nunca faz.>
 - **Como contribuir:** <Como enviar uma mudança; qualquer acordo; qualquer licença comercial.>
@@ -110,7 +110,7 @@ Os casos citados abaixo são os de [Licenças e contribuição](LICENSING-AND-CO
 - **Extras opcionais**: algo que uma pessoa pode querer e de que nunca precisa, como o projeto operar, hospedar ou dar suporte à versão gratuita mediante pagamento.
 - **Uma licença comercial**: o código também é vendido sob uma licença comercial, e a linha da licença a cita.
 - **Partes para organizações**: uma edição, função, ferramenta ou serviço pago de que só organizações precisam.
-- **Uma peça de outro fabricante**: uma parte fechada do caso 1, feita por outra pessoa, que o projeto distribui ou carrega. Se uma parte paga ou uma função opcional precisa dela, o cartão completo diz o que deixa de funcionar sem ela.
+- **Uma peça de outro fabricante**: uma parte fechada do caso 1, feita por outra pessoa, que o projeto distribui ou carrega. Se uma parte paga ou um extra opcional precisa dela, o cartão completo diz o que deixa de funcionar sem ela.
 - **Código das partes pagas**: código fechado do próprio projeto, do caso 2 ou 3.
 - **Dados de conexão**: a única coisa guardada são dados técnicos de conexão. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), O que nunca acontece.
 - **Se você ativar**: uma função opcional, ou a telemetria, envia dados. Fica desligada até a pessoa ativá-la, e pergunta antes.
@@ -119,7 +119,7 @@ Os casos citados abaixo são os de [Licenças e contribuição](LICENSING-AND-CO
 
 O começo e o que é falam de hoje. Basta um para excluir "Nenhuma" ou "Nada": uma única coisa à venda ou oferecida; uma única parte sem código-fonte publicado que o projeto distribui ou carrega, inclusive de terceiros, exceto o código dentro de um chip (abaixo); ou qualquer dado guardado sobre uma pessoa em qualquer parte do projeto. O que foi anunciado nunca fica de fora: um começo com "hoje" sempre tem a sua linha "Em planejamento", e uma parte anunciada nunca é "Nenhuma". "Nenhuma" em Partes fechadas fica sozinha só quando nenhum chip do produto guarda código fixado dentro dele pelo fabricante; caso contrário, "Não conta:" cita cada um desses chips e o seu fabricante. "Nada" quer dizer que a nota de dados diz "Este projeto não coleta nada." "Só" é verdade porque as regras para ser membro não permitem mais nada; um projeto que não pode dizer "só" com verdade tem um problema no sentido da seção 4. Em texto corrido, o começo fica em minúscula e o que é fica entre parênteses: "Partes fechadas: só uma peça de outro fabricante (o programa de rádio, do fabricante do chip)."
 
-**Em construção.** Um projeto cujo estado não é Lançado pode escrever "Em construção" no lugar de uma resposta, ou de parte dela, que ainda não sabe. O que foi anunciado continua com a sua linha Em planejamento. Antes de o estado passar a Lançado, o projeto troca isso pela resposta.
+**Em construção.** Um projeto cujo estado não é Lançado pode escrever "Em construção" no lugar de uma resposta, ou de parte dela, que ainda não sabe. Um projeto que conhece uma resposta a dá. O que foi anunciado continua com a sua linha Em planejamento. Antes de o estado passar a Lançado, o projeto troca isso pela resposta.
 
 **Licença.** Uma linha: o tipo de licença em uma palavra, depois o nome da licença com a versão. Exemplos: "Permissiva · MIT ou Apache-2.0", "Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0". Uma licença comercial vendida ao lado dela aparece no fim: "; também uma licença comercial".
 

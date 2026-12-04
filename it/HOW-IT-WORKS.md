@@ -22,7 +22,7 @@ Licenza: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. La prima copre i file d
 Versione gratuita: i file di progettazione per costruirne una, il programma che la fa funzionare e le guide.
 Parti a pagamento: Solo il dispositivo stesso ed extra facoltativi. Stazioni già pronte; una mappa online, con canone mensile.
 Solo nella versione a pagamento: Niente. Anche il programma della mappa è pubblicato; paghi perché il progetto la gestisca.
-Parti chiuse: Solo un pezzo di un altro produttore. Il programma radio, del produttore del chip. Il progetto lo carica sul chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto. Senza di esso la stazione misura ancora e conserva le letture, ma non può inviarle alla mappa online.
+Parti chiuse: Solo un pezzo di un altro produttore. Il programma radio, del produttore del chip. Il progetto lo carica sul chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto. Senza di esso la stazione misura ancora, conserva le letture e le fornisce tramite il cavo. Solo la mappa online a pagamento ha bisogno del programma radio.
 Raccoglie i tuoi dati: Solo se lo attivi, con un account o quando compri. Letture e posizione, per la mappa; ordini e pagamenti. La mappa te lo chiede prima. La stazione da sola non raccoglie nulla.
 Dispositivo o programma: Un dispositivo. Funziona senza account. Nessuno può spegnerla a distanza.
 Come contribuire: Chiunque può proporre una modifica. Chi è alle prime armi è benvenuto.
