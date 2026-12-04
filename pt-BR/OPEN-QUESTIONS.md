@@ -10,7 +10,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 1. Apoiar o Coletivo
 
-- Qual intermediário vai receber as doações em dinheiro? Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo. Exemplos, sem afirmar nada sobre os termos deles: um fiscal host, que é uma organização externa sem fins lucrativos que administra doações para projetos de código aberto (Open Source Collective e Software Freedom Conservancy são conhecidas); mais adiante, uma associação nossa. As doações em dinheiro esperam até escolhermos, em público, com os primeiros membros. Até lá, aceitamos apenas trabalho, materiais, equipamentos e contas pagas diretamente.
+- Qual intermediário vai receber as doações em dinheiro? Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo. Exemplos, sem afirmar nada sobre os termos deles: um fiscal host, que é uma organização externa sem fins lucrativos que administra doações para projetos de código aberto (Open Source Collective e Software Freedom Conservancy são conhecidas); mais adiante, uma associação nossa. As doações em dinheiro esperam até escolhermos, em público, com as pessoas que participam. Até lá, aceitamos apenas trabalho, materiais, equipamentos e contas pagas diretamente.
 - Quem decide como as doações ao Coletivo são usadas? Hoje o fundador decide, em público, e o uso é registrado em [Canais oficiais](OFFICIAL.md), Doações recebidas. Isso deveria virar uma decisão compartilhada com a próxima governança.
 
 ## 2. Projetos e licenças
@@ -28,11 +28,11 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 4. Governança
 
-- Como será a governança compartilhada? Que tipo de conselho, e como os membros são escolhidos? Veja [Governança](GOVERNANCE.md), Quando os membros chegarem.
+- Como será a governança compartilhada? Que tipo de conselho, e como ele é escolhido? Veja [Governança](GOVERNANCE.md), Quando a comunidade crescer.
 - Como o guardião pode ser substituído? Como se pode recorrer de uma decisão do guardião?
 - O que acontece com os projetos fundadores e com a lista de projetos membros se o fundador deixar o Coletivo?
 - Que peso estes documentos têm? Nós os chamamos de acordo de comunidade, e nada além disso foi decidido.
-- Os mantenedores dos projetos do próprio fundador devem ser contabilizados para a governança compartilhada? Hoje eles são contabilizados, porque esses são os primeiros projetos. Alguns leitores contariam apenas projetos que o fundador não possui.
+- Os mantenedores dos projetos do próprio fundador devem ser contabilizados para a governança compartilhada? Hoje eles são contabilizados, porque esses são os primeiros projetos. A próxima governança também precisa de pelo menos dois projetos membros que o fundador não lidera. Alguns leitores contariam apenas projetos que o fundador não possui.
 
 ## 5. Idioma e alcance
 
@@ -45,7 +45,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 7. Como vamos respondê-las
 
-Vamos respondê-las em público, com motivos, conforme os primeiros membros chegarem. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas.
+Vamos respondê-las em público, com motivos, conforme mais pessoas chegarem. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas.
 
 Quando uma pergunta é respondida, ela sai deste arquivo e vai para o arquivo a que a sua regra pertence.
 

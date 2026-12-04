@@ -98,7 +98,7 @@ Regras: [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; 
 
 Eli tem um aplicativo de anotações. O aplicativo tem um plano gratuito e um plano Pro, desbloqueado por uma chave. Desde a primeira vez que é aberto, envia dados de uso a um serviço externo. Pede um e-mail antes do download. Dois módulos que Eli escreveu são fechados.
 
-Do jeito que está, o aplicativo não pode entrar. Eli pergunta primeiro em uma issue. Juntos, eles encontram as mudanças. Os recursos Pro vão para o repositório aberto. Em vez disso, Eli vende sincronização hospedada e suporte. A análise de uso passa a ficar desligada até que a pessoa escolha ligá-la, por meio de uma ferramenta que só segue as instruções de Eli. O download não pede e-mail. Eli abre os dois módulos.
+Do jeito que está, o aplicativo não pode entrar. Eli pergunta primeiro em uma issue. Juntos, eles encontram as mudanças. Os recursos Pro de que uma pessoa precisa vão para o repositório aberto. Os recursos para equipes podem continuar pagos. Eli também vende sincronização hospedada e suporte. A análise de uso passa a ficar desligada até que a pessoa escolha ligá-la, por meio de uma ferramenta que só segue as instruções de Eli. O download não pede e-mail. Eli abre os dois módulos.
 
 Eli publica uma nota de dados e propõe o projeto. As pessoas comentam por 14 dias. O projeto entra.
 

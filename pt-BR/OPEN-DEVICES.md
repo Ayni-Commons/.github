@@ -9,10 +9,10 @@ Este arquivo é para projetos membros que fazem um dispositivo e para o software
 ## 1. A ideia
 
 1. Todo mundo é livre para entender como funcionam os dispositivos que usa todos os dias, na profundidade que escolher.
-2. Entender está sempre ao seu alcance. Uma pessoa pode ler cada camada que estiver escrita, sem conta, sem pagamento e sem compromisso.
+2. Entender está sempre ao seu alcance. Uma pessoa pode ler cada camada que estiver escrita, sem conta, sem pagamento e sem nada para aceitar.
 3. Um dispositivo é claro desde o primeiro dia. Uma pessoa consegue configurar, usar, pedir ajuda e deixar de usar o dispositivo lendo apenas a primeira camada da seção 2 e o guia do usuário que ela indica. Cada camada mais profunda é um convite para aprender mais, no ritmo do leitor.
 4. Isso é um dever do projeto, e qualquer pessoa pode conferir. Se um recurso exige que o leitor estude os arquivos de design ou o código-fonte, o projeto não cumpriu o dever.
-5. Onde a camada 2 ou 3 ainda não foi escrita, o projeto diz isso e dá uma data. Ele não deixa uma lacuna em silêncio. A camada 4 não admite "ainda não" (seção 2).
+5. Onde a camada 3 ainda não foi escrita, o projeto diz isso e dá uma data. Ele não deixa uma lacuna em silêncio. A camada 2 fica pronta até o dia em que o dispositivo é vendido ou enviado, e a camada 4 não admite "ainda não" (seção 2).
 
 ## 2. Camadas de documentação
 
@@ -44,7 +44,8 @@ Regras para todas as camadas:
 - As camadas são de leitura gratuita. Nenhuma exige login, pagamento ou formulário.
 - Cada camada diz a qual versão do dispositivo e do firmware ela se refere. Um documento que deixou de corresponder é marcado.
 - A camada 4 é publicada até o dia em que o dispositivo é vendido ou enviado. Para um dispositivo, "ainda não" nunca vale para ela.
-- As camadas 2 e 3 podem ser marcadas como "planejadas", com uma lista do que falta e uma data.
+- A camada 2 é publicada até o dia em que o dispositivo é vendido ou enviado.
+- A camada 3 pode ser marcada como "planejada", com uma lista do que falta e uma data.
 - Uma imagem ou diagrama tem uma descrição em texto.
 - O README tem uma pequena tabela: uma linha para cada camada, "presente", "parcial" ou "planejada".
 
@@ -52,7 +53,7 @@ Regras para todas as camadas:
 
 O dispositivo de um projeto membro cumpre estas regras.
 
-1. **Funciona offline.** A função principal dele funciona sem rede e sem conta. A função principal é tudo o que a camada 1 diz que o dispositivo faz, exceto o que por natureza precisa do servidor de outra pessoa. Se algo precisa de uma rede, a camada 1 diz exatamente para quê. O dispositivo continua ligando, e as funções offline continuam funcionando, quando esse serviço deixa de existir.
+1. **Funciona offline.** A função principal dele funciona sem rede e sem conta. A função principal é tudo o que a camada 1, o README ou as páginas de venda dizem que o dispositivo faz, exceto o que por natureza precisa do servidor de outra pessoa. Se algo precisa de uma rede, a camada 1 diz exatamente para quê. O dispositivo continua ligando, e as funções offline continuam funcionando, quando esse serviço deixa de existir.
 2. **Nenhuma conta obrigatória.** Pode existir uma conta para um serviço pago opcional. Ela nunca é necessária para configurar ou usar a função principal.
 3. **Nenhum desligamento remoto.** O projeto não cria um jeito de desligar, bloquear ou deixar mais lento, à distância, um dispositivo que vendeu, deu, emprestou ou alugou. Também não usa um.
 4. **Não para quando um serviço acaba.** Se um servidor, um serviço ou uma assinatura acaba, o dispositivo continua funcionando.
@@ -81,7 +82,7 @@ Um projeto que faz um dispositivo marca estes itens no seu README. Cada item mar
 
 - [ ] A camada 1, `WHAT-IT-DOES.md`, existe e cabe numa página.
 - [ ] Uma pessoa consegue configurar e usar o dispositivo só com a camada 1 e o guia do usuário.
-- [ ] A camada 4 está publicada e sob uma licença aberta. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
+- [ ] A camada 4 está publicada e sob uma licença aceita. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
 - [ ] A tabela do README mostra o estado de cada camada, e as datas das planejadas.
 - [ ] A função principal funciona sem rede e sem conta.
 - [ ] Tudo o que precisa de rede está nomeado na camada 1.
@@ -92,4 +93,4 @@ Um projeto que faz um dispositivo marca estes itens no seu README. Cada item mar
 - [ ] Lista de peças, esquemas elétricos, instruções para abrir o dispositivo e lugares para comprar peças estão publicados.
 - [ ] A data de fim do suporte está anunciada.
 
-O resto da lista de requisitos (licença, partes fechadas, nota de dados) está em [Projetos](PROJECTS.md), A lista de requisitos. Marcar um item que não é verdade é um problema. Veja [Projetos](PROJECTS.md), Quando há um problema. Para as camadas 2 e 3, um "ainda não" honesto, com data, não é um problema. Para a camada 4, nunca é permitido.
+O resto da lista de requisitos (licença, partes fechadas, nota de dados) está em [Projetos](PROJECTS.md), A lista de requisitos. Marcar um item que não é verdade é um problema. Veja [Projetos](PROJECTS.md), Quando há um problema. Para a camada 3, um "ainda não" honesto, com data, não é um problema. Nunca é permitido para a camada 4, nem para a camada 2 depois que o dispositivo é vendido ou enviado.

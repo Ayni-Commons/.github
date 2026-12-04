@@ -26,16 +26,17 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Enfraquecer uma promessa**: veja [Governança](GOVERNANCE.md), Mudar estes documentos.
 - **Firmware**: o programa gravado dentro de um dispositivo.
 - **Fork**: a sua própria cópia de um projeto, para que você possa seguir em frente sem o original.
-- **Função principal**: toda função que o README ou as páginas de venda dizem que um dispositivo faz, exceto funções que por natureza precisam do servidor de outra pessoa, como enviar mensagem a outra pessoa.
+- **Função principal**: toda função que a camada 1 (`WHAT-IT-DOES.md`), o README ou as páginas de venda dizem que um dispositivo faz, exceto funções que por natureza precisam do servidor de outra pessoa, como enviar mensagem a outra pessoa.
 - **Fundador**: a pessoa que lidera o Coletivo por enquanto. O fundador também é o guardião. Veja [Governança](GOVERNANCE.md).
 - **GitHub**: um site onde as pessoas compartilham o que constroem.
 - **Guardião**: a pessoa que cuida da organização e decide quando a discussão não resolve um assunto. Hoje, é o fundador.
 - **Incubação**: a fase de quem está só começando, antes de o trabalho estar pronto.
 - **Issue**: uma nota pública em um repositório. Pode ser uma pergunta, um problema ou uma proposta.
-- **Licença aberta**: uma licença que deixa qualquer pessoa estudar, modificar, fazer e compartilhar o trabalho. Aceitamos licenças permissivas, copyleft e não comerciais, e um projeto diz qual tipo usa. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
+- **Licença aberta**: uma licença permissiva ou copyleft, o que as pessoas costumam chamar de código aberto. Uma licença não comercial é aceita, mas não é uma licença aberta. Veja Licença aceita.
+- **Licença aceita**: uma licença que deixa qualquer pessoa estudar, modificar, fazer e compartilhar o trabalho. Três tipos são aceitos: permissiva, copyleft e não comercial. Um projeto diz qual tipo usa, e identifica como tal uma licença não comercial. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
 - **Lista de requisitos**: os nove itens de Projetos que todo projeto membro cumpre. Não são as nove promessas; mostram como um projeto as cumpre. Veja [Projetos](PROJECTS.md), A lista de requisitos.
 - **Mantenedor**: uma pessoa que decide se uma mudança é aceita em um projeto membro e que pode publicar as versões lançadas dele. Cada projeto nomeia os seus mantenedores. Para a contagem na governança, veja [Governança](GOVERNANCE.md), Mudar estes documentos.
-- **Membro**: uma pessoa que participa. Por enquanto, ser membro é simplesmente participar.
+- **Membro**: forma curta de projeto membro. As pessoas não precisam ser membros: qualquer pessoa pode participar.
 - **Merge**: incorporar a um projeto uma mudança proposta. Quem faz isso é um mantenedor.
 - **Nota de dados**: uma página pública e curta que diz quais dados pessoais um projeto coleta, por quê, por quanto tempo e quem ajuda a processá-los. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), A nota de dados.
 - **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos.

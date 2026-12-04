@@ -20,7 +20,7 @@ Estamos só começando. Conforme a comunidade crescer, as decisões serão compa
 
 ## 2. O fundador como guardião
 
-O fundador é o guardião. O guardião:
+O fundador, Fernando Mazzilli, é o guardião. O guardião:
 
 - mantém a organização funcionando;
 - admite projetos (veja [Projetos](PROJECTS.md), Entrada);
@@ -92,9 +92,9 @@ O fundador indica uma pessoa de confiança. Essa pessoa pode manter as contas em
 
 O outro caminho é encerrar tudo em público. De qualquer forma, nada disso jamais vira propriedade particular de alguém.
 
-## 7. Quando os membros chegarem
+## 7. Quando a comunidade crescer
 
-Quando cinco mantenedores contabilizados (seção 4) estiverem ativos em pelo menos dois projetos membros, o fundador e esses mantenedores escrevem juntos a próxima governança. O rascunho fica aberto a comentários por 30 dias. Ele entra em vigor quando o fundador e a maioria de todos os mantenedores contabilizados concordarem.
+Quando cinco mantenedores contabilizados (seção 4) estiverem ativos em pelo menos três projetos membros, e pelo menos dois desses projetos não forem liderados pelo fundador, o fundador e esses mantenedores escrevem juntos a próxima governança. O rascunho fica aberto a comentários por 30 dias. Ele entra em vigor quando o fundador e a maioria de todos os mantenedores contabilizados concordarem.
 
 Eles vão tratar de um conselho e de como o guardião pode ser substituído. Qualquer governança que vier depois mantém as promessas do Contrato Social, a menos que a mudança siga a seção 4. Até lá, este arquivo vale.
 

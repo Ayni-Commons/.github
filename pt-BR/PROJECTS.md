@@ -14,9 +14,10 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 | Coletar dados, pedindo o consentimento antes | Ligar a análise de uso por padrão, ou repassar dados a uma empresa de publicidade ou de análise |
 | Usar uma licença permissiva, copyleft ou não comercial, e dizer qual | Usar uma licença que só deixa as pessoas lerem o código-fonte |
 | Vender uma edição ou serviço pago ao lado do gratuito | Entrar sem uma versão básica gratuita para indivíduos |
+| Mudar o dono do projeto, ou vendê-lo, desde que anuncie isso antes em público | Deixar que os dados pessoais dos usuários passem para um novo dono sem o consentimento deles |
 | Dizer que é um projeto membro enquanto estiver na lista de projetos membros | Dizer "aprovado", "certificado" ou "testado por", ou dizer que é um projeto membro sem estar na lista de projetos membros |
 
-**O que você recebe:** um lugar, um link, documentos compartilhados e uma comunidade jovem que você pode ajudar a moldar. Não tem certeza de que o seu projeto se encaixa? Abra antes uma issue com o título "Pergunta: meu projeto se encaixa?". Perguntar não custa nada, e teremos prazer em ajudar.
+**O que você recebe:** um lugar ou um link, uma linha na lista de projetos membros, uma publicação na página de Novidades do site quando você entra, modelos para o cartão e os outros documentos, uma revisão do seu cartão antes de ele entrar na lista e uma comunidade jovem que você pode ajudar a moldar. Não tem certeza de que o seu projeto se encaixa? Abra antes uma issue com o título "Pergunta: meu projeto se encaixa?". Perguntar não custa nada, e teremos prazer em ajudar.
 
 Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir. Este arquivo é para quem propõe ou conduz um projeto. As regras por trás da tabela estão em [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; em [Dados e privacidade](DATA-AND-PRIVACY.md); e em [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças e Partes fechadas. As palavras estão no [Glossário](GLOSSARY.md). As promessas estão no [Contrato Social](SOCIAL-CONTRACT.md).
 
@@ -25,14 +26,15 @@ Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [L
 1. Qualquer pessoa pode propor um projeto, ou sugerir que um entre. A proposta nomeia o dono do projeto: a pessoa ou o grupo de mantenedores que lidera o projeto. Um projeto não entra sem a concordância do seu dono. Os primeiros projetos são Reyin, Giano e GianOS; veja o repositório de cada um para a licença e os planos.
 2. Abra uma issue no repositório `.github` da organização, usando o modelo da seção 6.
 3. A proposta fica aberta a comentários públicos por 14 dias. Se o projeto opera um serviço que coleta dados pessoais, ponha a nota de dados dele na proposta. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Antes de um serviço que coleta dados começar.
-4. Depois, o fundador decide, em público, com motivos. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido. Um projeto que quer só visibilidade não é.
+4. Depois, o fundador decide, em público, com motivos, em até 14 dias depois do fim dos comentários. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Antes de pôr o projeto na lista, o fundador lê cada item da lista de requisitos e o seu link; isso não é um teste nem uma auditoria do produto. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido. A visibilidade, sozinha, não é motivo para admitir um projeto; cumprir a lista de requisitos é.
 5. Os projetos do próprio fundador são projetos fundadores. São projetos membros como quaisquer outros: mesma lista de requisitos, mesmo teste prático, mesmos avisos. A lista declara o interesse do fundador. Veja [Governança](GOVERNANCE.md), Interesses.
 6. Concorrer com um projeto do fundador, ou com a edição ou o serviço pago dele, nunca é motivo para recusar, advertir ou remover um projeto. Quando um projeto de fato concorre, o fundador diz isso na decisão.
 7. Um projeto pode entrar sem transferir o seu repositório. Ele fica na conta do seu dono, e o Coletivo põe na lista um link para ele. Um projeto que não quer depender do fundador entra assim. Se um projeto for transferido para a organização, o dono do projeto mantém acesso de administrador a ele.
+8. As regras podem ficar mais rígidas com o tempo. Um novo dever passa a valer para o seu projeto 90 dias depois de decidido, e você pode sair a qualquer momento (seção 5).
 
 ## 2. A lista de requisitos
 
-Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já no dia em que o projeto entra.** "Ainda não, até tal data" só é permitido para a profundidade da documentação e dos guias. Isso quer dizer os itens 2 e 6, e as camadas de dispositivo em [Dispositivos abertos](OPEN-DEVICES.md).
+Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já no dia em que o projeto entra.** "Ainda não, até tal data" só é permitido para a profundidade da documentação e dos guias. Isso quer dizer os itens 2 e 6, a camada 3 em [Dispositivos abertos](OPEN-DEVICES.md) e a camada 2 até o dispositivo ser vendido ou enviado.
 
 1. **Uma versão básica gratuita para indivíduos, com o código-fonte publicado** sob uma licença permissiva, copyleft ou não comercial. Uma licença que só deixa as pessoas lerem o código-fonte não conta. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
 2. **Um README** que diz o que o produto faz e o que nunca faz.
@@ -46,7 +48,7 @@ Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já 
 
 ### O cartão do projeto
 
-O README de um projeto membro tem uma seção chamada "Ayni Commons". Ela começa com um cartão curto que uma pessoa não técnica consegue ler. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
+O README de um projeto membro tem uma seção chamada "Ayni Commons". Ela começa com um cartão curto que uma pessoa não técnica consegue ler. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação, mas uma data pode mudar no máximo duas vezes. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
 
 ```
 Cartão Ayni Commons: <nome do projeto>
@@ -60,7 +62,7 @@ Dispositivo: <"não", ou um link para o que este dispositivo faz e o que nunca f
 Relatar um problema: <onde; e onde, para problemas de segurança>
 ```
 
-Um cartão diz apenas o que é verdade hoje. Um cartão errado é um problema no sentido da seção 4.
+Um cartão diz apenas o que é verdade hoje. Um cartão errado é um problema no sentido da seção 4. Um projeto membro pode mostrar o logo do Ayni Commons ao lado do seu cartão, com um link para a sua linha em [Canais oficiais](OFFICIAL.md), Projetos membros.
 
 Ser membro é um compromisso público que pode ser conferido e encerrado. Não é um certificado. O Coletivo não testa nem audita nada.
 
@@ -70,6 +72,8 @@ Um projeto que faz um dispositivo também preenche a autoavaliação de [Disposi
 
 - Um lugar na organização no GitHub, ou um registro na lista com link para o seu próprio repositório (seção 1).
 - Uma linha na lista pública de projetos membros. Veja [Canais oficiais](OFFICIAL.md), Projetos membros. Ela repete os principais fatos do cartão do projeto.
+- Uma publicação na página de Novidades do site quando o projeto entra.
+- Modelos para o cartão, a nota de dados, a política de segurança e o guia de contribuição, e uma revisão do cartão antes de ele entrar na lista.
 - Documentos compartilhados e uma comunidade que está começando e que você pode ajudar a moldar.
 
 O projeto mantém seu código, seu próprio nome, sua renda e suas decisões. O Coletivo não leva nenhuma parte. Veja [Quem é dono de quê](OWNERSHIP.md), Quem é dono de quê.
@@ -97,9 +101,9 @@ Os limites ao poder do fundador são: o aviso é público, os motivos são públ
 3. Os usuários de qualquer serviço recebem aviso com 90 dias de antecedência e um jeito de exportar e excluir seus dados. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
 4. As promessas já feitas sobre os dados que o projeto guarda ficam com esses dados. Se a nota de dados dizia "nunca vendidos", continua assim depois que o projeto sai.
 
-**Por aviso, ou quando é convidado a sair.** Um projeto que não corrigiu um problema (seção 4) sai do mesmo modo. Ele mantém seu código, seu nome e sua renda. Só sai da lista. O fundador não toma o repositório, o nome nem a renda de um projeto, e não remove um projeto em segredo.
+**Por aviso, ou quando é convidado a sair.** Um projeto que não corrigiu um problema (seção 4) sai do mesmo modo. Ele mantém seu código, seu nome e sua renda. Só sai da lista. Pode propor de novo depois de seis meses, e a nova proposta traz um link para o aviso. O fundador não toma o repositório, o nome nem a renda de um projeto, e não remove um projeto em segredo.
 
-O que foi publicado sob uma licença aberta continua aberto. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
+O que foi publicado sob uma licença aceita não é retirado. Veja [Contrato Social](SOCIAL-CONTRACT.md), O que é aberto continua aberto.
 
 Se um projeto sai, a lista diz isso, com a data. O registro da decisão continua público.
 
