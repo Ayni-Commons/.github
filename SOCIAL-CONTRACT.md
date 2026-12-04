@@ -13,7 +13,7 @@ A project on the list of member projects has publicly committed to the nine prom
 
 To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim to be a member, so the list is what counts.
 
-Membership does not tell you more. We do not test or audit products. It says nothing about quality, safety or support. Today the check is public evidence that anyone can read and question. Membership is a public commitment that can be checked and ended. It is not a certificate.
+Membership is a public commitment, not a certificate. We do not test or audit products, so it says nothing about quality, safety or support. What it gives you is public evidence that anyone can read and question, and a commitment that can be checked and ended.
 
 The community is open to you. Anyone can use, read, comment, contribute and propose a project. The rules are few and firm: these promises, the project checklist, the Code of Conduct, and decisions made in public.
 
@@ -29,7 +29,7 @@ We want you to be free to understand how the devices you use every day work, at 
 
 ### 1. Open
 
-Every member project offers at least a basic version that an individual can use free of charge. It publishes the source (the plans the product is built from) under a licence that lets anyone study, change and share it. For hardware, it also publishes its design files. It adds guides, from first steps to deep detail. Where a level of detail is not written yet, the project says so.
+Every member project offers at least a basic version that an individual can use free of charge. It publishes the source (the plans the product is built from) under a licence that lets anyone study, change and share it. If that licence is non-commercial, the project labels it as such and does not call the product open source. For hardware, it also publishes its design files. It adds guides, from first steps to deep detail. Where a level of detail is not written yet, the project says so.
 
 ### 2. Clear from day one
 
@@ -37,7 +37,7 @@ A product is ready to use from the first page of its guide. That page tells you 
 
 ### 3. Your device stays yours
 
-The main job of a device works without an account. A project never builds a way to switch off or lock, from a distance, a device it has sold, given, lent or rented. If a product needs the network, the project says exactly what for.
+The main job of a device works without an account. A project never builds a way to switch off, lock or slow, from a distance, a device it has sold, given, lent or rented. If a product needs the network, the project says exactly what for.
 
 ### 4. Essential services are free and private
 
@@ -47,17 +47,17 @@ Essential services are free of charge. They ask for no account and no personal d
 
 No service sells or shares personal data. This holds for free and paid services, and it holds forever. Telemetry (a product reporting on how you use it) is off unless you turn it on.
 
+A service may collect personal data only with clear consent. The project asks beforehand and names the purpose. If you refuse, no essential service is blocked.
+
 ### 6. Paid editions and services are welcome, with a floor
 
-The free version does everything an individual needs. Only functions that matter just to organisations may be paid-only. A project may also sell hosting, operation and support.
-
-A service may collect personal data only with clear consent. The project asks beforehand and names the purpose. If you refuse, no essential service is blocked.
+The free version does everything an individual needs. Only functions that matter just to organisations may be paid-only. Security fixes, and protecting and exporting your own data, are never paid-only. A project may also sell hosting, operation and support.
 
 ### 7. Open stays open
 
 What a project released under its licence is not taken back. The free basic version stays free.
 
-### 8. Follow the rules or leave
+### 8. Promises kept, or off the list
 
 A project that will not follow these rules leaves the Collective. It is taken off the list of member projects. It keeps its code, its name and its income. The notice and its reasons stay public.
 
@@ -95,4 +95,4 @@ We are just getting started. We want to be honest about the stage we are in.
 
 The promises above are firm. The founder has committed not to weaken them. What counts as weakening, and how a change is made, is in [Governance](GOVERNANCE.md), Changing these documents.
 
-These words will change as the first members arrive. We would be glad to have you help write them.
+These words will change as more people join. We would be glad to have you help write them.

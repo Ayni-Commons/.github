@@ -13,9 +13,10 @@ A community agreement, written in plain words. It will grow with the people who 
 | Collect data with consent asked first | Turn analytics on by default, or pass data to an advertising or analytics company |
 | Use a permissive, copyleft or non-commercial licence, and say which | Use a licence that only lets people read the source |
 | Sell a paid edition or service next to the free one | Join with no free basic version for individuals |
+| Change the project's owner, or sell it, if you announce it in public first | Let users' personal data move to a new owner without their consent |
 | Say you are a member project while you are on the list of member projects | Say "approved", "certified" or "tested by", or say you are a member project when you are not on the list |
 
-**What you get:** a home, a link, shared documents, and a young community that you can help shape. Not sure your project fits? Open an issue titled "Question: does my project fit?" first. Asking costs nothing, and we are glad to help.
+**What you get:** a home or a link, a line in the list of member projects, a post on the website's Updates page when you join, templates for the card and the other documents, a review of your card before it is listed, and a young community that you can help shape. Not sure your project fits? Open an issue titled "Question: does my project fit?" first. Asking costs nothing, and we are glad to help.
 
 To send a change to a project you need none of this. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. This file is for people who propose or run a project. The rules behind the table are in [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privacy](DATA-AND-PRIVACY.md); and [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences and Closed parts. Words are in the [Glossary](GLOSSARY.md). The promises are in the [Social Contract](SOCIAL-CONTRACT.md).
 
@@ -24,14 +25,15 @@ To send a change to a project you need none of this. See [Licensing and contribu
 1. Anyone can propose a project, or suggest that one join. The proposal names the project owner: the person or group of maintainers that leads the project. A project does not join without its owner's agreement. The first projects are Reyin, Giano and GianOS; see each repository for its licence and plans.
 2. Open an issue in the organisation's `.github` repository, using the template in section 6.
 3. The proposal stays open for public comment for 14 days. If the project runs a service that collects personal data, put its data note in the proposal. See [Data and privacy](DATA-AND-PRIVACY.md), Before a data-collecting service starts.
-4. The founder then decides, in public, with reasons. See [Governance](GOVERNANCE.md), How decisions are made. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted. A project that wants only visibility is not.
+4. The founder then decides, in public, with reasons, within 14 days after comments close. See [Governance](GOVERNANCE.md), How decisions are made. Before listing, the founder reads each checklist item and its link; this is not a test or an audit of the product. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted. Visibility alone is not a reason to admit a project; keeping the checklist is.
 5. The founder's own projects are founding projects. They are member projects like any other: same checklist, same practical test, same notices. The list states the founder's interest. See [Governance](GOVERNANCE.md), Interests.
 6. Competing with a project of the founder, or with its paid edition or service, is never a reason to refuse, warn or remove a project. Where a project does compete, the founder says so in the decision.
 7. A project may join without moving its repository. It stays in its owner's account and the Collective lists it by link. A project that wants no dependence on the founder joins this way. If a project moves into the organisation, its project owner keeps administrator access to it.
+8. The rules may grow stricter over time. A new duty reaches your project 90 days after it is decided, and you may leave at any time (section 5).
 
 ## 2. The checklist
 
-A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true on the day the project joins.** "Not yet, by this date" is allowed only for the depth of documentation and guides. That means items 2 and 6, and the device layers in [Open devices](OPEN-DEVICES.md).
+A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true on the day the project joins.** "Not yet, by this date" is allowed only for the depth of documentation and guides. That means items 2 and 6, layer 3 in [Open devices](OPEN-DEVICES.md), and layer 2 until the device is sold or shipped.
 
 1. **A free basic version for individuals, with its source published** under a permissive, copyleft or non-commercial licence. A licence that only lets people read the source does not count. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
 2. **A README** that says what the product does and what it never does.
@@ -45,7 +47,7 @@ A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true 
 
 ### The project card
 
-The README of a member project has a section named "Ayni Commons". It starts with a short card that a person who is not technical can read. Under it come the nine checklist items, each with a link, as the evidence behind the card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself. A gap with no date and no plan is a problem in the sense of section 4.
+The README of a member project has a section named "Ayni Commons". It starts with a short card that a person who is not technical can read. Under it come the nine checklist items, each with a link, as the evidence behind the card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself, but a date may move at most twice. A gap with no date and no plan is a problem in the sense of section 4.
 
 ```
 Ayni Commons card: <project name>
@@ -59,7 +61,7 @@ Device: <"no", or a link to what this device does and what it never does>
 Report a problem: <where; and where for security problems>
 ```
 
-A card says only what is true today. A card that is wrong is a problem in the sense of section 4.
+A card says only what is true today. A card that is wrong is a problem in the sense of section 4. A member project may show the Ayni Commons logo beside its card, with a link to its line in [Official places](OFFICIAL.md), Member projects.
 
 Membership is a public commitment that can be checked and ended. It is not a certificate. The Collective tests and audits nothing.
 
@@ -69,6 +71,8 @@ A project that makes a device also fills in the self-check in [Open devices](OPE
 
 - A home in the organisation on GitHub, or a listing that links to its own repository (section 1).
 - A line in the public list of member projects. See [Official places](OFFICIAL.md), Member projects. It repeats the main facts of the project's card.
+- A post on the Updates page of the website when the project joins.
+- Templates for the card, the data note, the security policy and the contribution guide, and a review of the card before it is listed.
 - Shared documents, and a community that is just starting and that you can help shape.
 
 The project keeps its code, its own name, its income and its decisions. The Collective takes no share. See [Who owns what](OWNERSHIP.md), Who owns what.
@@ -96,9 +100,9 @@ The checks on the founder's power are: the notice is public, the reasons are pub
 3. Users of any service get 90 days of notice, and a way to export and delete their data. See [Data and privacy](DATA-AND-PRIVACY.md), Your data: export and deletion.
 4. Promises already made about data the project holds stay with that data. If the data note said "never sold", it stays so after the project leaves.
 
-**By notice, or when asked to leave.** A project that did not fix a problem (section 4) leaves in the same way. It keeps its code, its name and its income. It only leaves the list. The founder does not take a project's repository, its name or its income, and does not remove a project in secret.
+**By notice, or when asked to leave.** A project that did not fix a problem (section 4) leaves in the same way. It keeps its code, its name and its income. It only leaves the list. It may propose again after six months, and the new proposal links the notice. The founder does not take a project's repository, its name or its income, and does not remove a project in secret.
 
-What was released under an open licence stays open. See [Social Contract](SOCIAL-CONTRACT.md), Open stays open.
+What was released under an accepted licence is not taken back. See [Social Contract](SOCIAL-CONTRACT.md), Open stays open.
 
 If a project leaves, the list says so, with the date. The record of the decision stays public.
 

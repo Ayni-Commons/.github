@@ -15,8 +15,8 @@ This file is for every member project and every service of the Collective. It te
    - export of your own data.
 3. An essential service is never paid, never behind a login, and never tied to consent for anything else.
 4. A project may keep technical connection data, as section 2 says, and nothing more.
-5. A test: if a person could not use, repair, secure or leave the product without it, it is essential.
-6. A hosted service the project runs may ask for an account. The product itself, run from the open repository, never needs one.
+5. A test: if a person could not use, understand, repair, secure or leave the product without it, it is essential.
+6. A hosted service that the project runs, and that is not essential, may ask for an account. The product itself, run from the open repository, never needs one.
 
 ## 2. What never happens
 
@@ -34,7 +34,7 @@ Data made from users' data, such as a profile, a score, a list or a trained mode
 
 - **Personal data**: any information about a person or their device that could be tied to them. This includes account names, contact details, device identifiers, network addresses and usage records.
 - **Sharing**: letting anyone outside the project owner have or use personal data, for money, for a favour or for nothing. A parent, sister or buyer company is outside.
-- **Helper**: a provider that works on data only on the project's instructions, for the project. It may not use the data for anything of its own. A hosting provider can be one. Giving data to a helper is not sharing. The data note names every helper (section 7). A company related to the project owner is never a helper. A tool that uses the data for its own purposes is not a helper, whatever it is called. An analytics, advertising or crash-report tool can be such a tool. This covers a project's website too.
+- **Helper**: a provider that works on data only on the project's instructions, for the project. It may not use the data for anything of its own. A hosting provider or an email delivery service, working under a contract on the project's instructions, can be one. Giving data to a helper is not sharing. The data note names every helper (section 7). A company related to the project owner is never a helper. A tool that uses the data for its own purposes is not a helper, whatever it is called. An analytics, advertising or crash-report tool can be such a tool. A payment provider is named in the data note too, and the same test applies to it. This covers a project's website too.
 - **Telemetry**: any data a product sends about its use or its device without the person asking for that at that moment.
 
 **Connection data.** The address a request comes from, and similar technical data, is kept for 30 days or less, unless the data note gives a longer time and the reason.
@@ -50,7 +50,7 @@ A service that is not essential may collect personal data only with consent. Con
 5. **Easy to withdraw.** Withdrawing is as easy as giving. It takes no more steps.
 6. **Asked once.** A refusal is respected. The same question is not asked again at every start.
 
-Refusing consent never blocks an essential service. A person who refuses can still use, repair, secure and leave the product.
+Refusing consent never blocks an essential service. A person who refuses can still use, understand, repair, secure and leave the product.
 
 ## 4. Telemetry
 

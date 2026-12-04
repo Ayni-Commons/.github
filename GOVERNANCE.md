@@ -19,7 +19,7 @@ We are just getting started. As the community grows, decisions will be shared, a
 
 ## 2. The founder as steward
 
-The founder is the steward. The steward:
+The founder, Fernando Mazzilli, is the steward. The steward:
 
 - keeps the organisation running;
 - admits projects (see [Projects](PROJECTS.md), Joining);
@@ -91,9 +91,9 @@ The founder names one trusted person. That person can keep the accounts safe. Th
 
 The other way is to close them down in public. Either way, none of it ever becomes anyone's private property.
 
-## 7. When members arrive
+## 7. When the community grows
 
-When five maintainers who count (section 4) are active in at least two member projects, the founder and those maintainers write the next governance together. Its draft stays open for comment for 30 days. It takes effect when the founder and a majority of all the maintainers who count agree.
+When five maintainers who count (section 4) are active in at least three member projects, and at least two of those projects are not led by the founder, the founder and those maintainers write the next governance together. Its draft stays open for comment for 30 days. It takes effect when the founder and a majority of all the maintainers who count agree.
 
 They will cover a council and how the steward can be replaced. Whatever governance comes next keeps the promises of the Social Contract, unless a change follows section 4. Until then, this file stands.
 

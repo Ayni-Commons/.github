@@ -10,10 +10,10 @@ This file says which licences member projects use, and how you can contribute. E
 1. **The free basic version.** Every member project provides at least a basic version of its product that an individual can use free of charge. Its source is published under one of the licences below. A project with no such version does not join.
 2. **Accepted licences.** The licence lets anyone read, study, change and share the work. Three kinds are accepted:
    - **Permissive**, such as MIT or Apache-2.0. We prefer these for reusable libraries, because other projects can build on them most easily.
-   - **Copyleft**, such as the GNU GPL, LGPL or AGPL. Changed versions that are shared stay under the same licence.
-   - **Non-commercial**, such as Creative Commons BY-NC-SA. Anyone may use, study, change and share the work, but not sell it or use it commercially without the owner's agreement.
-3. **Say which kind.** A permissive or copyleft licence is what people usually call open source. A non-commercial licence is not: the Open Source Definition, published by the Open Source Initiative, does not allow limits on commercial use. So a project with a non-commercial licence says "source published, non-commercial licence" on its card, and does not call the product "open source".
-4. **Hardware, documents and data** follow the same three kinds. Examples: CERN-OHL for hardware, and Creative Commons BY or BY-SA for documents.
+   - **Copyleft**, such as the GNU GPL, LGPL or AGPL. Changed versions that are shared stay under the same licence. The AGPL also counts offering the program over a network as sharing.
+   - **Non-commercial**, such as PolyForm Noncommercial for software, or Creative Commons BY-NC-SA for documents. Anyone may use, study, change and share the work, but not sell it or use it commercially without the owner's agreement.
+3. **Say which kind.** A permissive or copyleft licence is an open licence, what people usually call open source. A non-commercial licence is not: the Open Source Definition, published by the Open Source Initiative, does not allow limits on commercial use. So a project with a non-commercial licence says "source published, non-commercial licence" on its card, and does not call the product "open source".
+4. **Hardware, documents and data** follow the same three kinds. Examples: CERN-OHL-P (permissive) or CERN-OHL-S and CERN-OHL-W (copyleft) for hardware, and Creative Commons BY or BY-SA for documents.
 5. Each project says in its README which licence covers which part.
 6. A project may add rules, but never rules that take away what the licence gives.
 7. What was released under one of these licences is not taken back. See [Social Contract](SOCIAL-CONTRACT.md), Open stays open.
@@ -38,7 +38,7 @@ This file says which licences member projects use, and how you can contribute. E
 
 The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
 
-Mistakes are normal, and reviewers explain. We are volunteers, an answer can take days or weeks, and asking again is fine.
+Mistakes are normal, and reviewers explain. An answer can take days or weeks, and asking again is fine.
 
 ### The rules
 
@@ -60,13 +60,13 @@ Mistakes are normal, and reviewers explain. We are volunteers, an answer can tak
 
 ## 3. Commercial licences
 
-Some projects want to sell their code under a separate commercial licence as well as the open one. For that they need a contributor grant: a short written permission from each contributor that lets the project owner also sell the contribution under a commercial licence. It is not a copyright assignment.
+Some projects want to sell their code under a separate commercial licence as well as the licence in section 1. For that they need a contributor grant: a short written permission from each contributor that lets the project owner also sell the contribution under a commercial licence. It is not a copyright assignment.
 
 1. The project says so at the top of its contribution guide, and links the grant text.
 2. The grant text is published before the project accepts outside contributions. It says in plain words what the project may do with a contribution.
 3. The same text is used for everyone. It is never changed for contributions already made.
 4. Each founding project says in its own contribution guide whether it uses one. For now each project publishes its own text. See [Open questions](OPEN-QUESTIONS.md).
-5. The open licence stays available to everyone, for every release, including work contributed while the project was a member.
+5. The licence in section 1 stays available to everyone, for every release, including work contributed while the project was a member.
 6. This never allows a paid edition to hold back what an individual needs. See [Who owns what](OWNERSHIP.md), May a project earn money.
 
 ## 4. Closed parts

@@ -8,10 +8,10 @@ This file is for member projects that make a device, and for the software that r
 ## 1. The idea
 
 1. Everyone is free to understand how the devices they use every day work, at the depth they choose.
-2. Understanding is always open to you. A person can read every layer that is written, with no account, no payment and no promise.
+2. Understanding is always open to you. A person can read every layer that is written, with no account, no payment and nothing to agree to.
 3. A device is clear from day one. A person can set up, use, get help with and leave the device by reading only the first layer in section 2, and the user guide it links. Every deeper layer is an invitation to learn more, at the reader's own pace.
 4. This is a duty of the project, and anyone can check it. If a feature needs the reader to study the design files or the source, the project has not kept it.
-5. Where layer 2 or 3 is not written yet, the project says so and gives a date. It does not leave a silent gap. Layer 4 has no "not yet" (section 2).
+5. Where layer 3 is not written yet, the project says so and gives a date. It does not leave a silent gap. Layer 2 is there by the day the device is sold or shipped, and layer 4 has no "not yet" (section 2).
 
 ## 2. Layers of documentation
 
@@ -43,7 +43,8 @@ Rules for all layers:
 - Layers are free to read. None sits behind a login, a payment or a form.
 - Each layer says which version of the device and firmware it describes. A document that no longer matches is marked.
 - Layer 4 is published by the day the device is sold or shipped. For a device, "not yet" never applies to it.
-- Layers 2 and 3 may be marked "planned", with a list of what is missing and a date.
+- Layer 2 is published by the day the device is sold or shipped.
+- Layer 3 may be marked "planned", with a list of what is missing and a date.
 - A picture or diagram has a text description.
 - The README has a small table: one row for each layer, "present", "partial" or "planned".
 
@@ -51,7 +52,7 @@ Rules for all layers:
 
 A member project's device keeps these rules.
 
-1. **Works offline.** Its main job works with no network and no account. The main job is everything layer 1 says the device does, except what by its nature needs someone else's server. If something needs a network, layer 1 says exactly what for. The device still starts, and its offline functions keep working, when that service is gone.
+1. **Works offline.** Its main job works with no network and no account. The main job is everything layer 1, the README or the sales pages say the device does, except what by its nature needs someone else's server. If something needs a network, layer 1 says exactly what for. The device still starts, and its offline functions keep working, when that service is gone.
 2. **No account required.** An account may exist for an optional paid service. It is never needed to set up or use the main job.
 3. **No remote switch-off.** The project does not build a way to switch off, lock or slow, from a distance, a device it sold, gave, lent or rented. It does not use one either.
 4. **No stop when a service ends.** If a server, a service or a subscription ends, the device keeps working.
@@ -80,7 +81,7 @@ A project that makes a device ticks these in its README. A tick needs a link, or
 
 - [ ] Layer 1, `WHAT-IT-DOES.md`, exists and fits one page.
 - [ ] A person can set up and use the device with layer 1 and the user guide only.
-- [ ] Layer 4 is published and under an open licence. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
+- [ ] Layer 4 is published and under an accepted licence. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
 - [ ] The README table shows the state of each layer, and dates for planned ones.
 - [ ] The main job works with no network and no account.
 - [ ] Anything that needs a network is named in layer 1.
@@ -91,4 +92,4 @@ A project that makes a device ticks these in its README. A tick needs a link, or
 - [ ] Parts list, schematics, opening notes and places to buy parts are published.
 - [ ] The end-of-support date is announced.
 
-The rest of the checklist (licence, closed parts, data note) is in [Projects](PROJECTS.md), The checklist. A tick that is not true is a problem. See [Projects](PROJECTS.md), When there is a problem. For layers 2 and 3, an honest "not yet" with a date is not a problem. It is never allowed for layer 4.
+The rest of the checklist (licence, closed parts, data note) is in [Projects](PROJECTS.md), The checklist. A tick that is not true is a problem. See [Projects](PROJECTS.md), When there is a problem. For layer 3, an honest "not yet" with a date is not a problem. It is never allowed for layer 4, nor for layer 2 once the device is sold or shipped.

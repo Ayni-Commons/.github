@@ -97,7 +97,7 @@ Rules: [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privac
 
 Eli has a note-taking app. It has a free tier and a Pro tier that a key unlocks. It sends usage analytics to an outside service from the first launch. It asks for an email before the download. Two modules that Eli wrote are closed.
 
-As it is, the app cannot join. Eli asks in an issue first. Together they find the changes. The Pro features go into the open repository. Eli sells hosted sync and support instead. Analytics become opt-in, through a tool that only follows Eli's instructions. The download needs no email. Eli opens the two modules.
+As it is, the app cannot join. Eli asks in an issue first. Together they find the changes. The Pro features that one person needs go into the open repository. Team features may stay paid. Eli also sells hosted sync and support. Analytics become opt-in, through a tool that only follows Eli's instructions. The download needs no email. Eli opens the two modules.
 
 Eli publishes a data note and proposes the project. People comment for 14 days. It joins.
 

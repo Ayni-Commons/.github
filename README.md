@@ -68,9 +68,9 @@ There is room for everyone, whether or not you write code.
 - **Follow along** on the Updates page of our website, ayni-cmns.org, or follow the organisation on GitHub, a website where people share the things they build.
 - **Contribute.** You need nobody's permission to send a change, and first-timers are welcome. Start with [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing, Your first contribution.
 - **Help without programming.** Read these pages and tell us what is unclear. Translate one. Try a product and write down what confused you. Tell a friend. See [Official places](OFFICIAL.md), Help wanted now.
-- **Bring a project.** First read the table at the top of [Projects](PROJECTS.md). Then open an issue, a public note, in the organisation's `.github` repository. We are small, so a listing brings modest attention today.
+- **Bring a project.** First read the table at the top of [Projects](PROJECTS.md). Then open an issue, a public note, in the organisation's `.github` repository. A listing grows in reach as the community grows.
 - **Ask anything, or raise a concern.** Write to hello@ayni-cmns.org. You do not need a GitHub account. For conduct, see the [Code of Conduct](CODE_OF_CONDUCT.md). For security, see [Security](SECURITY.md).
-- **Support us** with your time or with goods, or by covering one of our bills directly. For now we do not accept money. See [Who owns what](OWNERSHIP.md), Supporting the Collective.
+- **Support us** with your time, with goods, or by paying one of our bills directly. See [Who owns what](OWNERSHIP.md), Supporting the Collective.
 
 ## 4. Language
 

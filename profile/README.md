@@ -5,7 +5,7 @@
   <img width="100%" alt="Ayni Commons wordmark with the C2 keystone symbol" src="https://raw.githubusercontent.com/Ayni-Commons/.github/main/assets/brand/profile-banner-light.png">
 </picture>
 
-### Own your hardware. Open source. Build on each other’s work.
+### Own your hardware. Open by default. Build on each other’s work.
 
 Welcome. Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. It is open to everyone, with a few firm rules.
 

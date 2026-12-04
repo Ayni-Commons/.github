@@ -9,7 +9,7 @@ If you can help with any of them, please open an issue in the organisation's `.g
 
 ## 1. Supporting the Collective
 
-- Which intermediary will receive money gifts? See [Who owns what](OWNERSHIP.md), Supporting the Collective. Examples, with no claim about their terms: a fiscal host, which is an outside non-profit that holds money for open-source projects (Open Source Collective and Software Freedom Conservancy are known ones); later, an association of our own. Money gifts wait until we choose, in public, with the first members. Until then, we accept work, goods and directly paid bills only.
+- Which intermediary will receive money gifts? See [Who owns what](OWNERSHIP.md), Supporting the Collective. Examples, with no claim about their terms: a fiscal host, which is an outside non-profit that holds money for open-source projects (Open Source Collective and Software Freedom Conservancy are known ones); later, an association of our own. Money gifts wait until we choose, in public, with the people who take part. Until then, we accept work, goods and directly paid bills only.
 - Who decides how gifts to the Collective are used? Today the founder decides, in public, and the use is recorded in [Official places](OFFICIAL.md), Gifts received. It should become a shared decision with the next governance.
 
 ## 2. Projects and licences
@@ -27,11 +27,11 @@ If you can help with any of them, please open an issue in the organisation's `.g
 
 ## 4. Governance
 
-- How will shared governance look? Which kind of council, and how are members chosen? See [Governance](GOVERNANCE.md), When members arrive.
+- How will shared governance look? Which kind of council, and how is it chosen? See [Governance](GOVERNANCE.md), When the community grows.
 - How can the steward be replaced? How can a decision of the steward be appealed?
 - What happens to the founding projects and the list of member projects if the founder leaves the Collective?
 - What weight do these documents carry? We call them a community agreement, and nothing more is decided.
-- Should maintainers of the founder's own projects count toward shared governance? Today they do, because those are the first projects. Some readers would count only projects the founder does not own.
+- Should maintainers of the founder's own projects count toward shared governance? Today they do, because those are the first projects. The next governance also needs at least two member projects that the founder does not lead. Some readers would count only projects the founder does not own.
 
 ## 5. Language and reach
 
@@ -44,7 +44,7 @@ If you can help with any of them, please open an issue in the organisation's `.g
 
 ## 7. How we will answer them
 
-We will answer these in public, with reasons, as the first members arrive. See [Governance](GOVERNANCE.md), How decisions are made.
+We will answer these in public, with reasons, as more people join. See [Governance](GOVERNANCE.md), How decisions are made.
 
 When a question is answered, it moves out of this file into the file where its rule belongs.
 
