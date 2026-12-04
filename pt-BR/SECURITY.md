@@ -10,7 +10,7 @@ Agradecemos por ajudar a manter as pessoas seguras. Este arquivo diz como relata
 
 1. Para um projeto membro, escreva primeiro ao contato de segurança no `SECURITY.md` dele. Caso contrário, ou se o projeto não tiver respondido, escreva para security@ayni-cmns.org. O fundador repassa um relato sobre outro projeto e não fica com ele.
 2. Ou use o relato privado de vulnerabilidades do repositório no GitHub, se o repositório tiver esse recurso.
-3. **Não** abra uma issue nem um pull request públicos sobre uma vulnerabilidade, nem publique nada sobre ela.
+3. **Não** abra uma issue pública, um pull request público nem uma publicação pública para uma vulnerabilidade.
 4. Diga o que você encontrou, onde e como reproduzir o problema. Uma mensagem curta basta. Não é preciso um formato especial.
 5. Não teste com dados ou dispositivos de outras pessoas. Teste nos seus.
 6. Não tem certeza de que é um problema de segurança? Escreva em particular mesmo assim. Ninguém é criticado por perguntar.
@@ -19,7 +19,7 @@ Agradecemos por ajudar a manter as pessoas seguras. Este arquivo diz como relata
 
 1. Respondemos assim que pudermos.
 2. Contamos a você o que decidimos, e por quê.
-3. O projeto corrige o problema e depois avisa os usuários publicamente.
+3. Corrigimos o problema e depois avisamos os usuários publicamente.
 4. Damos o crédito a você no aviso, se quiser. Diga como quer aparecer no aviso, ou que não quer crédito.
 5. Correções e avisos de segurança são gratuitos e abertos a todos. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Serviços essenciais.
 6. Um relato feito de boa-fé nunca é motivo para tratarem você mal. Isso não livra ninguém das consequências de outros comportamentos. Veja [Código de Conduta](CODE_OF_CONDUCT.md).

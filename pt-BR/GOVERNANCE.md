@@ -26,12 +26,12 @@ O fundador é o guardião. O guardião:
 - admite projetos (veja [Projetos](PROJECTS.md), Entrada);
 - decide quando a discussão não resolve um assunto.
 
-A partir de agora, o fundador:
+O fundador aceita desde já estes limites. O fundador:
 
 1. decide em público, com motivos;
 2. não enfraquece sozinho uma promessa do [Contrato Social](SOCIAL-CONTRACT.md) (veja a seção 4);
 3. declara, em público e antes de decidir, qualquer interesse pessoal na decisão (veja a seção 5);
-4. guarda as contas, o domínio e a lista de projetos membros do Coletivo em nome do Coletivo, e não para uso particular, e os lista em [Canais oficiais](OFFICIAL.md).
+4. guarda as contas, o domínio e a lista de projetos membros do Coletivo para o Coletivo, e não para uso particular, e os lista em [Canais oficiais](OFFICIAL.md).
 
 ## 3. Como as decisões são tomadas
 
@@ -48,7 +48,7 @@ O prazo para comentar depende do assunto. Os prazos estão nas seções 4, 6 e 7
 
 **Mudanças comuns.** Proponha a mudança em público, como uma issue ou um pull request no repositório `.github` da organização. Ela fica aberta a comentários por 14 dias. Depois é decidida, com motivos.
 
-**Mudanças que enfraquecem uma promessa do Contrato Social.** Elas precisam de 30 dias de comentários. Precisam também da concordância da maioria de todos os mantenedores que contam, como explicado abaixo. Isso vale a partir do momento em que existirem pelo menos três deles.
+**Mudanças que enfraquecem uma promessa do Contrato Social.** Elas precisam de 30 dias de comentários. Precisam também da concordância da maioria de todos os mantenedores contabilizados, como explicado abaixo. Isso vale a partir do momento em que existirem pelo menos três deles.
 
 Antes disso, o fundador se compromete a não enfraquecer promessa nenhuma. Fortalecer e esclarecer uma promessa é permitido, como mudança comum.
 
@@ -63,16 +63,16 @@ Se alguém disser, no período de comentários e com um motivo, que uma mudança
 **Regras para toda mudança.**
 
 - Nenhuma mudança vale para o passado: ela nunca se aplica ao que aconteceu antes dela.
-- Um novo dever para os projetos membros alcança os projetos existentes 90 dias depois de decidido.
-- Os comentários são pesados pelos seus motivos, não contados. Muitas contas dizendo a mesma coisa pesam o mesmo que uma só.
+- Um novo dever para os projetos membros passa a valer para os projetos existentes 90 dias depois de decidido.
+- Os comentários são avaliados pelos seus motivos, não contados. Muitas contas dizendo a mesma coisa pesam o mesmo que uma só.
 
-**Quem conta como mantenedor.** Um mantenedor conta para estes números mínimos quando tudo isto for verdade:
+**Quem é contabilizado como mantenedor.** Um mantenedor é contabilizado para estes números mínimos quando tudo isto for verdade:
 
 - a pessoa está listada publicamente como mantenedora de um projeto membro há pelo menos seis meses;
 - a pessoa esteve ativa nesse período, ou seja, em pelo menos quatro dos seis meses revisou, incorporou ou lançou, em público, o trabalho de outras pessoas;
 - o fundador não paga a pessoa, e ela não é parente do fundador.
 
-No máximo duas pessoas contam por projeto. Mantenedores dos projetos do próprio fundador podem contar, porque esses são os primeiros projetos. Se isso deve mudar ainda está em aberto. Veja [Perguntas em aberto](OPEN-QUESTIONS.md). A lista de quem conta é pública, com o motivo de cada caso. Uma decisão de que alguém não conta também diz o motivo.
+No máximo duas pessoas são contabilizadas por projeto. Mantenedores dos projetos do próprio fundador podem ser contabilizados, porque esses são os primeiros projetos. Se isso deve mudar ainda está em aberto. Veja [Perguntas em aberto](OPEN-QUESTIONS.md). A lista de quem conta é pública, com o motivo de cada caso. Uma decisão de que alguém não conta também diz o motivo.
 
 ## 5. Interesses
 
@@ -94,11 +94,11 @@ O outro caminho é encerrar tudo em público. De qualquer forma, nada disso jama
 
 ## 7. Quando os membros chegarem
 
-Quando cinco mantenedores que contam (seção 4) estiverem ativos em pelo menos dois projetos membros, o fundador e esses mantenedores escrevem juntos a próxima governança. O rascunho fica aberto a comentários por 30 dias. Ele entra em vigor quando o fundador e a maioria de todos os mantenedores que contam concordarem.
+Quando cinco mantenedores contabilizados (seção 4) estiverem ativos em pelo menos dois projetos membros, o fundador e esses mantenedores escrevem juntos a próxima governança. O rascunho fica aberto a comentários por 30 dias. Ele entra em vigor quando o fundador e a maioria de todos os mantenedores contabilizados concordarem.
 
 Eles vão tratar de um conselho e de como o guardião pode ser substituído. Qualquer governança que vier depois mantém as promessas do Contrato Social, a menos que a mudança siga a seção 4. Até lá, este arquivo vale.
 
-Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ela diz o que mudou, quantos mantenedores contam e o que ainda está em aberto.
+Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto.
 
 Nada aqui é uma estrutura final. É um primeiro esboço.
 

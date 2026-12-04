@@ -19,7 +19,7 @@ Boas-vindas. Esta é a única lista dos canais oficiais do Coletivo, dos projeto
 
 Tudo o que não está listado aqui não é o Ayni Commons. Hoje o Coletivo não recebe dinheiro, e ninguém pode fazer isso em seu nome; páginas de doação que pagam a uma pessoa valem apenas para o projeto dessa própria pessoa. O Coletivo nunca pede dinheiro por mensagem privada e nunca envia um link de pagamento. Se você vir um, escreva para hello@ayni-cmns.org.
 
-O fundador guarda cada canal acima em nome do Coletivo, e não para uso particular. Veja [Governança](GOVERNANCE.md), O fundador como guardião.
+O fundador guarda cada canal acima para o Coletivo, e não para uso particular. Veja [Governança](GOVERNANCE.md), O fundador como guardião.
 
 ## 2. Necessidades em aberto
 
@@ -62,9 +62,9 @@ Esta é a única lista pública de projetos membros. Um projeto é membro enquan
 
 | Projeto | Dono | Tipo de licença | Versão básica gratuita | Edição ou serviço pago | Dados pessoais | Desde |
 |---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0, à sua escolha) | Sim: o editor e o conjunto de ferramentas, sempre gratuitos. Primeira versão alfa pública disponível | Reyin Cloud, planejado: apenas funções que interessam a organizações | A versão gratuita não coleta nada. Reyin Cloud: compradores e medições de uso, cada um explicado em público | Projeto fundador |
+| Reyin | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0) | Sim: o editor e o conjunto de ferramentas, sempre gratuitos. Primeira versão alfa pública disponível | Reyin Cloud, planejado: apenas funções que interessam a organizações | A versão gratuita não coleta nada. Reyin Cloud: compradores e medições de uso, cada um explicado em público | Projeto fundador |
 | Giano | Fernando Mazzilli (o fundador) | Código aberto, copyleft (AGPL-3.0-or-later para o firmware, CERN-OHL-S-2.0 para os modelos 3D) | Sim: todo o firmware e os modelos 3D. Em desenvolvimento; alfa prevista para dezembro de 2026 | Kits de desenvolvimento, chaves pré-montadas, serviços e ferramentas de implantação para organizações, ferramentas para revendedores | A versão gratuita não coleta nada. Venda de kits: apenas estatísticas anônimas de compra | Projeto fundador |
-| GianOS | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0, à sua escolha) | Sim: tudo. Em desenvolvimento; alfa prevista para dezembro de 2026 | Nenhum | Não coleta nada | Projeto fundador |
+| GianOS | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0) | Sim: tudo. Em desenvolvimento; alfa prevista para dezembro de 2026 | Nenhum | Não coleta nada | Projeto fundador |
 
 Um projeto marcado como "troca de dono em andamento" está esperando que o novo dono confirme a lista de requisitos.
 

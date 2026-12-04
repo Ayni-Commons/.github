@@ -9,12 +9,12 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Ajudante**: um fornecedor externo que lida com dados pessoais apenas para o projeto, por instrução dele, e nunca para os próprios fins. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
 - **Alfa**: uma primeira versão de teste, para quem gosta de experimentar coisas novas.
 - **Apoiador**: uma pessoa ou grupo que ajuda o Coletivo com trabalho, com materiais e equipamentos, ou pagando diretamente uma das suas contas. Doar ao dono de um projeto não faz de você um apoiador do Coletivo.
-- **Aviso**: uma mensagem pública e por escrito do fundador a um projeto que não cumpre uma regra. Ela cita o item da lista de requisitos ou a promessa em questão. Veja [Projetos](PROJECTS.md), Quando há um problema.
+- **Aviso a um projeto**: uma mensagem pública e por escrito do fundador a um projeto que não cumpre uma regra. Ela cita o item da lista de requisitos ou a promessa em questão. Veja [Projetos](PROJECTS.md), Quando há um problema.
 - **Ayni**: uma prática andina de reciprocidade. A ajuda recebida é devolvida quando outras pessoas precisam.
 - **Ayni Commons, o Coletivo**: uma casa para software e hardware abertos, e uma comunidade de quem os cria e os usa. É formado pelo fundador, pelos projetos membros e pelas pessoas que participam dos seus canais oficiais. Usar ou fazer um fork destes documentos não torna ninguém parte dele.
 - **Cartão do projeto**: o cartão curto no README de um projeto membro. Ele diz quem é o dono do projeto, a licença, quanto custa, o que continua fechado, quais dados são coletados, se o projeto faz um dispositivo e onde relatar um problema. Veja [Projetos](PROJECTS.md), A lista de requisitos.
 - **Cidadão global**: uma pessoa que participa de um mundo compartilhado, além das fronteiras de um país.
-- **Código-fonte**: os planos a partir dos quais um produto é feito. Para software, o texto do programa. Para hardware, os arquivos de design.
+- **Código-fonte**: as instruções a partir das quais um produto é feito. Para software, o texto do programa. Para hardware, os arquivos de design.
 - **Commit**: uma mudança salva nos arquivos de um projeto, com uma nota curta sobre o que mudou.
 - **Compartilhamento**: deixar que alguém que não seja o dono do projeto tenha ou use dados pessoais, por dinheiro, por um favor ou de graça. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
 - **Completo para indivíduos**: a regra de que a versão gratuita faz tudo de que um indivíduo precisa. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
@@ -33,7 +33,7 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Incubação**: a fase de quem está só começando, antes de o trabalho estar pronto.
 - **Issue**: uma nota pública em um repositório. Pode ser uma pergunta, um problema ou uma proposta.
 - **Licença aberta**: uma licença que deixa qualquer pessoa estudar, modificar, fazer e compartilhar o trabalho. Aceitamos licenças permissivas, copyleft e não comerciais, e um projeto diz qual tipo usa. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
-- **Lista de requisitos**: os nove itens que todo projeto membro cumpre. Não são as nove promessas; mostram como um projeto as cumpre. Veja [Projetos](PROJECTS.md), A lista de requisitos.
+- **Lista de requisitos**: os nove itens de Projetos que todo projeto membro cumpre. Não são as nove promessas; mostram como um projeto as cumpre. Veja [Projetos](PROJECTS.md), A lista de requisitos.
 - **Mantenedor**: uma pessoa que decide se uma mudança é aceita em um projeto membro e que pode publicar as versões lançadas dele. Cada projeto nomeia os seus mantenedores. Para a contagem na governança, veja [Governança](GOVERNANCE.md), Mudar estes documentos.
 - **Membro**: uma pessoa que participa. Por enquanto, ser membro é simplesmente participar.
 - **Merge**: incorporar a um projeto uma mudança proposta. Quem faz isso é um mantenedor.
@@ -47,7 +47,7 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **README**: a primeira página de um repositório. Diz o que é o projeto e por onde começar.
 - **Repositório**: o lugar onde os arquivos de um projeto e o seu histórico são guardados, por exemplo no GitHub.
 - **Serviços essenciais**: aquilo de que uma pessoa precisa para usar, entender, consertar, proteger ou deixar de usar um produto. Incluem o código-fonte e a documentação, os downloads, as atualizações e os avisos de segurança, e a exportação dos seus próprios dados.
-- **Sign-off**: uma linha acrescentada a um commit que diz que você escreveu a mudança ou tem o direito de compartilhá-la. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir.
+- **Sign-off**: uma linha acrescentada a um commit que diz que você escreveu a mudança ou tem o direito de compartilhá-la sob a licença do projeto. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir.
 - **Telemetria**: qualquer dado que um produto envia sobre o seu uso ou o seu dispositivo, sem que você tenha pedido isso naquele momento. Fica desligada a menos que você a ligue. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
 - **Usuário**: uma pessoa que usa um produto ou serviço. Um usuário não precisa se cadastrar nem pagar.
 - **Versão básica gratuita**: a versão de um produto que todo projeto membro oferece de graça a indivíduos, com o código-fonte publicado.

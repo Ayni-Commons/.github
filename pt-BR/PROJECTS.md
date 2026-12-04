@@ -8,7 +8,7 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 
 | Você pode | Você não pode |
 |---|---|
-| Vender edições pagas com funções de que só organizações precisam, além de hospedagem e suporte | Vender como função só paga algo de que um indivíduo precise, nem passar uma função gratuita para uma edição paga |
+| Vender edições pagas com funções de que só organizações precisam, além de hospedagem e suporte | Vender como exclusivo da versão paga algo de que um indivíduo precise, nem passar uma função gratuita para uma edição paga |
 | Manter fechado, com um rótulo: peças de terceiros sem substituto aberto, funções de edição paga voltadas só a organizações e o código privado de um serviço hospedado pago | Manter fechado qualquer coisa de que a versão gratuita precise |
 | Pedir uma conta em um serviço hospedado opcional | Pedir cadastro, e-mail ou formulário antes de downloads, atualizações ou documentação |
 | Coletar dados, pedindo o consentimento antes | Ligar a análise de uso por padrão, ou repassar dados a uma empresa de publicidade ou de análise |

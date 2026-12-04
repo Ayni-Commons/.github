@@ -41,7 +41,7 @@ Um dispositivo tem quatro camadas. Cada uma tem um link no README do projeto.
 
 Regras para todas as camadas:
 
-- As camadas são de leitura gratuita. Nenhuma fica atrás de um login, de um pagamento ou de um formulário.
+- As camadas são de leitura gratuita. Nenhuma exige login, pagamento ou formulário.
 - Cada camada diz a qual versão do dispositivo e do firmware ela se refere. Um documento que deixou de corresponder é marcado.
 - A camada 4 é publicada até o dia em que o dispositivo é vendido ou enviado. Para um dispositivo, "ainda não" nunca vale para ela.
 - As camadas 2 e 3 podem ser marcadas como "planejadas", com uma lista do que falta e uma data.

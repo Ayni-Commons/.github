@@ -8,10 +8,10 @@ Este arquivo diz quem é dono de quê, se um projeto pode ganhar dinheiro e como
 
 ## 1. Quem é dono de quê
 
-1. **Um projeto e a sua renda** pertencem ao dono do projeto. O dono fica com tudo o que o projeto ganha e cuida do que vem junto com essa renda. Isso vale para todo dono de projeto, o fundador inclusive.
+1. **Um projeto e a sua renda** pertencem ao dono do projeto. O dono fica com tudo o que o projeto ganha e é responsável pelo que vem com essa renda. Isso vale para todo dono de projeto, o fundador inclusive.
 2. **Cada contribuição** pertence ao seu autor. Ela é compartilhada sob a licença do projeto.
 3. **O nome próprio de um projeto** pertence ao dono do projeto.
-4. **O domínio, as contas e a lista de projetos membros do Coletivo** são guardados pelo fundador em nome do Coletivo, nunca para uso particular.
+4. **O domínio, as contas e a lista de projetos membros do Coletivo** são guardados pelo fundador para o Coletivo, nunca para uso particular.
 5. **Os dados dos usuários** pertencem aos usuários.
 
 ## 2. Um projeto pode ganhar dinheiro?
@@ -45,7 +45,7 @@ O dono do projeto diz isso nas notas de versão, em palavras simples, e corrige.
 
 ## 3. Apoiar o Coletivo
 
-O Coletivo não recebe dinheiro, e nenhum dinheiro destinado a ele jamais vai para uma conta pessoal, nem para a do fundador.
+O próprio Coletivo não recebe dinheiro, e nenhum dinheiro destinado a ele jamais vai para uma conta pessoal, nem para a do fundador.
 
 Agradecemos por pensar em nós. Hoje você pode apoiar o Coletivo com trabalho, com materiais e equipamentos ou pagando uma das suas contas diretamente ao fornecedor. Doações em dinheiro ficam para depois. Elas só começam quando os primeiros membros tiverem escolhido, em público, como recebê-las. Uma doação não compra voto, prioridade, dados nem voz extra.
 

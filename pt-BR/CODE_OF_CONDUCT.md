@@ -31,7 +31,7 @@ Um relato sobre o fundador feito em público também segue este código: ele tra
 ## 3. Privacidade e justiça
 
 - O nome de quem relata não é compartilhado, a menos que a pessoa concorde.
-- Ninguém pode retaliar (punir ou tratar mal) uma pessoa que relata de boa-fé. Fazer um relato não livra ninguém das consequências do próprio comportamento.
+- Ninguém pode retaliar (punir ou tratar mal) uma pessoa que relata de boa-fé. Fazer um relato não livra você das consequências dos seus outros comportamentos.
 - A pessoa citada no relato fica sabendo o que dizem que ela fez e pode responder.
 - Os relatos tratam de comportamento, não de opiniões.
 - Os relatos são tratados com cuidado, pensando em todas as pessoas envolvidas.

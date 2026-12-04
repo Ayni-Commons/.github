@@ -4,7 +4,7 @@ Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../SOCIAL-CONTRACT.md).
 
-Boas-vindas. Leia este texto primeiro. Leva cerca de cinco minutos. Outros arquivos voltam para cá quando falam das promessas.
+Boas-vindas. Leia este texto antes dos outros documentos. Leva cerca de cinco minutos. Outros arquivos voltam para cá quando falam das promessas.
 
 ## 1. O que significa ser membro
 
@@ -22,15 +22,15 @@ A comunidade está aberta para você. Qualquer pessoa pode usar, ler, comentar, 
 
 O nome vem de ayni, uma prática andina. Quando alguém ajuda você, você retribui essa ajuda quando outras pessoas precisarem. É nessa ideia que nos apoiamos.
 
-Também nos apoiamos em duas outras ideias. Um cidadão global é alguém que participa de um mundo compartilhado, além das fronteiras de um país. Um desenvolvedor cidadão é alguém que não é engenheiro profissional e mesmo assim pode moldar as próprias ferramentas. Você não precisa programar para participar.
+Duas outras ideias também nos guiam. Um cidadão global participa de um mundo compartilhado, além das fronteiras de um país. Um desenvolvedor cidadão não é engenheiro profissional e mesmo assim pode moldar as próprias ferramentas. Você não precisa programar para participar.
 
-Queremos que você seja livre para entender como funcionam os dispositivos que usa todos os dias, na profundidade que escolher. Você sempre pode olhar por dentro, e nós ajudamos você a chegar lá. Você pode começar a usar um produto na hora e aprender mais no seu ritmo. Todo mundo pode usar serviços básicos e essenciais de graça, sem ter de abrir mão dos seus dados pessoais.
+Queremos que você seja livre para entender como funcionam os dispositivos que usa todos os dias, na profundidade que escolher. Você sempre pode olhar por dentro, e nós ajudamos você a chegar lá. Você pode começar a usar um produto na hora e aprender mais no seu ritmo. Todo mundo pode usar serviços básicos e essenciais de graça, sem entregar nem vender seus dados pessoais.
 
 ## 3. Nossas nove promessas
 
 ### 1. Aberto
 
-Todo projeto membro oferece pelo menos uma versão básica que uma pessoa pode usar de graça. Ele publica o código-fonte (os planos a partir dos quais o produto é feito) sob uma licença que permite a qualquer pessoa estudar, modificar e compartilhar. No caso de hardware, publica também os arquivos de design. Acrescenta guias, dos primeiros passos aos detalhes mais profundos. Quando um nível de detalhe ainda não foi escrito, o projeto diz isso.
+Todo projeto membro oferece pelo menos uma versão básica que uma pessoa pode usar de graça. Ele publica o código-fonte (as instruções a partir das quais o produto é feito) sob uma licença que permite a qualquer pessoa estudar, modificar e compartilhar. No caso de hardware, publica também os arquivos de design. Acrescenta guias, dos primeiros passos aos detalhes mais profundos. Quando um nível de detalhe ainda não foi escrito, o projeto diz isso.
 
 ### 2. Claro desde o primeiro dia
 
@@ -40,7 +40,7 @@ Um produto está pronto para usar desde a primeira página do seu guia. Essa pá
 
 Um dispositivo cumpre a sua função principal sem exigir conta. Um projeto nunca cria um jeito de desligar ou bloquear, à distância, um dispositivo que vendeu, deu, emprestou ou alugou. Se um produto precisa da rede, o projeto diz exatamente para quê.
 
-### 4. Serviços essenciais são gratuitos e privados
+### 4. Serviços essenciais são gratuitos e respeitam a privacidade
 
 Serviços essenciais são gratuitos. Não pedem conta nem dados pessoais. Essencial é aquilo de que uma pessoa precisa para usar, entender, consertar, proteger ou deixar de usar um produto. Isso inclui o código-fonte e a documentação, os downloads, as atualizações e os avisos de segurança, e a exportação dos seus próprios dados.
 
@@ -92,7 +92,7 @@ Estamos só começando. Queremos ser honestos sobre a fase em que estamos.
 - Não temos como obrigar um projeto a cumprir uma promessa depois que ele sai. Só podemos registrar em público que ele saiu, e por quê.
 - Não temos como impedir que alguém determinado copie um trabalho aberto. É isso que significa ser aberto.
 - Qualquer pessoa pode se passar por nós ou dizer que é membro. Confie apenas nos canais e na lista de [Canais oficiais](OFFICIAL.md).
-- Por enquanto, estas promessas dependem da palavra do fundador. O que garante que essa palavra seja cumprida é o registro público e a sua liberdade de sair e de fazer um fork (tirar a sua própria cópia e seguir em frente).
+- Por enquanto, estas promessas dependem da palavra do fundador. O que sustenta essa palavra é o registro público e a sua liberdade de sair e de fazer um fork (tirar a sua própria cópia e seguir em frente).
 
 As promessas acima são firmes. O fundador se comprometeu a não enfraquecê-las. O que conta como enfraquecer, e como uma mudança é feita, está em [Governança](GOVERNANCE.md), Mudar estes documentos.
 

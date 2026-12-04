@@ -78,7 +78,7 @@ Regras: [Projetos](PROJECTS.md), seções 1 a 5.
 
 ## 5. Um serviço pago
 
-O projeto do Diego faz um painel de sensores. A versão gratuita faz tudo de que uma pessoa precisa, com os próprios dados. Uma edição paga acrescenta login corporativo, de que só organizações precisam. O cartão dele cita essa função pelo nome.
+O projeto do Diego faz um produto inventado, um painel de sensores. A versão gratuita faz tudo de que uma pessoa precisa, com os próprios dados. Uma edição paga acrescenta login corporativo, de que só organizações precisam. O cartão dele cita essa função pelo nome.
 
 ```
 Custo: versão gratuita, mais a edição Empresa
@@ -96,7 +96,7 @@ Regras: [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; 
 
 ## 6. Um aplicativo que ainda não se encaixa
 
-Eli tem um aplicativo de anotações. O aplicativo tem um plano gratuito e um plano Pro, liberado por uma chave. Desde a primeira vez que é aberto, envia dados de uso a um serviço externo. Pede um e-mail antes do download. Dois módulos que Eli escreveu são fechados.
+Eli tem um aplicativo de anotações. O aplicativo tem um plano gratuito e um plano Pro, desbloqueado por uma chave. Desde a primeira vez que é aberto, envia dados de uso a um serviço externo. Pede um e-mail antes do download. Dois módulos que Eli escreveu são fechados.
 
 Do jeito que está, o aplicativo não pode entrar. Eli pergunta primeiro em uma issue. Juntos, eles encontram as mudanças. Os recursos Pro vão para o repositório aberto. Em vez disso, Eli vende sincronização hospedada e suporte. A análise de uso passa a ficar desligada até que a pessoa escolha ligá-la, por meio de uma ferramenta que só segue as instruções de Eli. O download não pede e-mail. Eli abre os dois módulos.
 

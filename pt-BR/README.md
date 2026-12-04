@@ -25,7 +25,7 @@ Cada projeto membro mostra um cartão curto no seu README, a primeira página do
 
 Estamos só começando, e adoraríamos ter a sua companhia.
 
-O Ayni Commons foi fundado por Fernando Mazzilli, que cuida dele por enquanto. O Ayni Commons começa com três projetos:
+O Ayni Commons foi fundado por Fernando Mazzilli, que cuida dele por enquanto. O Coletivo começa com três projetos:
 
 - **Reyin**: um conjunto de ferramentas e um editor para criar e imprimir etiquetas. Já há uma primeira versão alfa pública.
 - **Giano**: uma chave de segurança em hardware. Está em desenvolvimento. A primeira versão alfa está prevista para dezembro de 2026.
@@ -70,7 +70,7 @@ Há lugar para todo mundo, saiba você programar ou não.
 - **Acompanhe** pela página de Novidades do nosso site, ayni-cmns.org, ou siga a organização no GitHub, um site onde as pessoas compartilham o que constroem.
 - **Contribua.** Você não precisa da permissão de ninguém para enviar uma mudança, e pessoas que estão começando são bem-vindas. Comece por [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir, Sua primeira contribuição.
 - **Ajude sem programar.** Leia estas páginas e diga o que ficou confuso. Traduza uma delas. Experimente um produto e anote o que confundiu você. Conte para alguém. Veja [Canais oficiais](OFFICIAL.md), Ajuda necessária agora.
-- **Traga um projeto.** Primeiro leia a tabela no começo de [Projetos](PROJECTS.md). Depois abra uma issue, uma mensagem pública no GitHub, no repositório `.github` da organização. Somos pequenos, então hoje uma entrada na lista traz pouca visibilidade.
+- **Traga um projeto.** Primeiro leia a tabela no começo de [Projetos](PROJECTS.md). Depois abra uma issue, uma nota pública, no repositório `.github` da organização. Somos pequenos, então hoje uma entrada na lista traz pouca visibilidade.
 - **Pergunte o que quiser ou conte o que preocupa você.** Escreva para hello@ayni-cmns.org. Você não precisa de conta no GitHub. Sobre conduta, veja o [Código de Conduta](CODE_OF_CONDUCT.md). Sobre segurança, veja [Segurança](SECURITY.md).
 - **Apoie-nos** com o seu tempo ou com materiais e equipamentos, ou pagando diretamente uma das nossas contas. Por enquanto não aceitamos dinheiro. Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo.
 
@@ -78,7 +78,7 @@ Há lugar para todo mundo, saiba você programar ou não.
 
 Por enquanto, o inglês é a nossa língua de trabalho, porque alcança mais gente. Não é uma prova.
 
-- Escreva no idioma em que você se sente à vontade. Tradução automática vale. Ninguém é julgado pelo seu inglês.
+- Escreva no idioma em que você se sente à vontade. Tradução automática vale. Ninguém é corrigido pelo seu inglês.
 - Estas páginas também estão em [English](../README.md) e [Italiano](../it/README.md).
 - Mais traduções são bem-vindas. Cada uma diz no topo que é uma tradução e tem um link para o texto em inglês.
 - Se duas versões divergirem, vale o texto em inglês, até que a comunidade decida outra coisa.

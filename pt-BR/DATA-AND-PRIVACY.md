@@ -26,7 +26,7 @@ Em qualquer serviço, gratuito ou pago, um projeto membro nunca faz o seguinte.
 1. Vender dados pessoais.
 2. Compartilhar dados pessoais.
 3. Montar publicidade ou perfis a partir dos dados dos usuários.
-4. Treinar modelos com os dados dos usuários sem uma autorização específica, pedida à parte.
+4. Treinar modelos com os dados dos usuários sem um consentimento separado.
 5. Fazer do consentimento uma condição para um serviço essencial.
 
 Dados gerados a partir dos dados dos usuários, como um perfil, uma pontuação, uma lista ou um modelo treinado, seguem as mesmas regras.
@@ -72,7 +72,7 @@ Recusar o consentimento nunca bloqueia um serviço essencial. Quem recusa contin
 
 ## 6. Antes de um serviço que coleta dados começar
 
-Neste arquivo, "serviço que coleta dados" é qualquer serviço que coleta dados pessoais. Antes de ele começar:
+Um "serviço que coleta dados" é qualquer serviço que coleta dados pessoais. Antes de ele começar:
 
 1. A sua nota de dados (seção 7) é publicada.
 2. Ela fica aberta a comentários públicos por 14 dias.

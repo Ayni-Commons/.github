@@ -10,7 +10,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 1. Apoiar o Coletivo
 
-- Qual intermediário vai receber as doações em dinheiro? Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo. Exemplos, sem afirmar nada sobre os termos deles: um fiscal host, que é uma organização externa sem fins lucrativos que administra doações para projetos de código aberto (Open Source Collective e Software Freedom Conservancy são conhecidas); mais adiante, uma associação nossa. As doações em dinheiro esperam até escolhermos, em público, com os primeiros membros. Até lá, aceitamos apenas trabalho, bens e contas pagas diretamente.
+- Qual intermediário vai receber as doações em dinheiro? Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo. Exemplos, sem afirmar nada sobre os termos deles: um fiscal host, que é uma organização externa sem fins lucrativos que administra doações para projetos de código aberto (Open Source Collective e Software Freedom Conservancy são conhecidas); mais adiante, uma associação nossa. As doações em dinheiro esperam até escolhermos, em público, com os primeiros membros. Até lá, aceitamos apenas trabalho, materiais, equipamentos e contas pagas diretamente.
 - Quem decide como as doações ao Coletivo são usadas? Hoje o fundador decide, em público, e o uso é registrado em [Canais oficiais](OFFICIAL.md), Doações recebidas. Isso deveria virar uma decisão compartilhada com a próxima governança.
 
 ## 2. Projetos e licenças
@@ -32,7 +32,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 - Como o guardião pode ser substituído? Como se pode recorrer de uma decisão do guardião?
 - O que acontece com os projetos fundadores e com a lista de projetos membros se o fundador deixar o Coletivo?
 - Que peso estes documentos têm? Nós os chamamos de acordo de comunidade, e nada além disso foi decidido.
-- Os mantenedores dos projetos do próprio fundador devem contar para a governança compartilhada? Hoje eles contam, porque esses são os primeiros projetos. Alguns leitores contariam apenas projetos que o fundador não possui.
+- Os mantenedores dos projetos do próprio fundador devem ser contabilizados para a governança compartilhada? Hoje eles são contabilizados, porque esses são os primeiros projetos. Alguns leitores contariam apenas projetos que o fundador não possui.
 
 ## 5. Idioma e alcance
 
