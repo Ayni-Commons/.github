@@ -47,6 +47,6 @@ Il titolare del progetto lo dice nelle note di rilascio, in parole semplici, e r
 
 Il Collettivo stesso non riceve denaro, e nessuna somma destinata al Collettivo finisce mai su un conto personale, nemmeno su quello del fondatore.
 
-Grazie di averci pensato. Oggi puoi sostenere il Collettivo con il lavoro, con dei beni, o pagando una sua spesa direttamente al fornitore. Per ora le donazioni in denaro restano in attesa. Cominceranno solo quando i primi membri avranno scelto, in pubblico, come riceverle. Una donazione non compra nessun voto, nessuna priorità, nessun dato e nessun peso in più nelle decisioni.
+Grazie di averci pensato. Oggi puoi sostenere il Collettivo con il lavoro, con dei beni, o pagando una sua spesa direttamente al fornitore. Per ora le donazioni in denaro restano in attesa. Cominceranno solo quando le persone che partecipano avranno scelto, in pubblico, come riceverle. Una donazione non compra nessun voto, nessuna priorità, nessun dato e nessun peso in più nelle decisioni.
 
 **Una donazione a un progetto va al titolare di quel progetto, non al Collettivo.** Ogni link di donazione in un progetto membro dice chi riceve il denaro. Restituire qualcosa al Collettivo è volontario, e non farlo non è mai un motivo per un avviso. Dettagli, bisogni aperti ed elenco delle donazioni: [Canali ufficiali](OFFICIAL.md).

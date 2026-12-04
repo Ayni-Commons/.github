@@ -10,14 +10,16 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 1. Apoiar o Coletivo
 
-- Qual intermediário vai receber as doações em dinheiro? Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo. Exemplos, sem afirmar nada sobre os termos deles: um fiscal host, que é uma organização externa sem fins lucrativos que administra doações para projetos de código aberto (Open Source Collective e Software Freedom Conservancy são conhecidas); mais adiante, uma associação nossa. As doações em dinheiro esperam até escolhermos, em público, com os primeiros membros. Até lá, aceitamos apenas trabalho, materiais, equipamentos e contas pagas diretamente.
+- Qual intermediário vai receber as doações em dinheiro? Veja [Quem é dono de quê](OWNERSHIP.md), Apoiar o Coletivo. Exemplos, sem afirmar nada sobre os termos deles: um fiscal host, que é uma organização externa sem fins lucrativos que administra doações para projetos de código aberto (Open Source Collective e Software Freedom Conservancy são conhecidas); mais adiante, uma associação nossa. As doações em dinheiro esperam até escolhermos, em público, com as pessoas que participam. Até lá, aceitamos apenas trabalho, materiais, equipamentos e contas pagas diretamente.
 - Quem decide como as doações ao Coletivo são usadas? Hoje o fundador decide, em público, e o uso é registrado em [Canais oficiais](OFFICIAL.md), Doações recebidas. Isso deveria virar uma decisão compartilhada com a próxima governança.
 
 ## 2. Projetos e licenças
 
 - Como um projeto que vende licenças comerciais deve coletar a autorização de cada contribuidor? Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças comerciais. Por enquanto, cada projeto publica o seu próprio texto.
+- Um projeto de dispositivo deve publicar a camada 4, os arquivos de design, no dia em que entra, ou até o primeiro dia em que o dispositivo é vendido ou enviado? Veja [Dispositivos abertos](OPEN-DEVICES.md), Camadas de documentação.
 - Todo dispositivo de segurança, como uma chave ou uma fechadura, deveria deixar o dono instalar nele a sua própria versão compilada? Hoje cada projeto diz na camada 1 o que permite, e por quê. Veja [Dispositivos abertos](OPEN-DEVICES.md), O que um dispositivo nunca faz.
 - Onde exatamente fica a linha entre um indivíduo e uma organização: por exemplo, uma família, ou um grupo de amigos que divide uma instalação? Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
+- Um serviço hospedado pago deveria incluir uma franquia gratuita, como algum espaço de armazenamento sem custo? Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 - Como lidamos com contribuidores menores de idade? Isso ainda está em aberto. Até decidirmos, se você tem menos de 18 anos, por favor pergunte a um mantenedor antes de enviar uma mudança.
 
 ## 3. Pessoas e papéis
@@ -28,7 +30,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 4. Governança
 
-- Como será a governança compartilhada? Que tipo de conselho, e como os membros são escolhidos? Veja [Governança](GOVERNANCE.md), Quando os membros chegarem.
+- Como será a governança compartilhada? Que tipo de conselho, e como ele é escolhido? Veja [Governança](GOVERNANCE.md), Quando a comunidade crescer.
 - Como o guardião pode ser substituído? Como se pode recorrer de uma decisão do guardião?
 - O que acontece com os projetos fundadores e com a lista de projetos membros se o fundador deixar o Coletivo?
 - Que peso estes documentos têm? Nós os chamamos de acordo de comunidade, e nada além disso foi decidido.
@@ -45,7 +47,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 
 ## 7. Como vamos respondê-las
 
-Vamos respondê-las em público, com motivos, conforme os primeiros membros chegarem. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas.
+Vamos respondê-las em público, com motivos, conforme mais pessoas chegarem. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas.
 
 Quando uma pergunta é respondida, ela sai deste arquivo e vai para o arquivo a que a sua regra pertence.
 

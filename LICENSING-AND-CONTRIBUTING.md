@@ -36,9 +36,9 @@ This file says which licences member projects use, and how you can contribute. E
 6. Open a pull request: a message that asks the project to add your change.
 7. A maintainer answers.
 
-The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
+The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. A name you are known by and a no-reply address, such as the one GitHub gives you, are fine. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
 
-Mistakes are normal, and reviewers explain. We are volunteers, an answer can take days or weeks, and asking again is fine.
+Mistakes are normal, and reviewers explain. An answer can take days or weeks, and asking again is fine.
 
 ### The rules
 

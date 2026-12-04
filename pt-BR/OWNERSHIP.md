@@ -47,6 +47,6 @@ O dono do projeto diz isso nas notas de versão, em palavras simples, e corrige.
 
 O próprio Coletivo não recebe dinheiro, e nenhum dinheiro destinado a ele jamais vai para uma conta pessoal, nem para a do fundador.
 
-Agradecemos por pensar em nós. Hoje você pode apoiar o Coletivo com trabalho, com materiais e equipamentos ou pagando uma das suas contas diretamente ao fornecedor. Doações em dinheiro ficam para depois. Elas só começam quando os primeiros membros tiverem escolhido, em público, como recebê-las. Uma doação não compra voto, prioridade, dados nem voz extra.
+Agradecemos por pensar em nós. Hoje você pode apoiar o Coletivo com trabalho, com materiais e equipamentos ou pagando uma das suas contas diretamente ao fornecedor. Doações em dinheiro ficam para depois. Elas só começam quando as pessoas que participam tiverem escolhido, em público, como recebê-las. Uma doação não compra voto, prioridade, dados nem voz extra.
 
 **Uma doação a um projeto vai para o dono desse projeto, não para o Coletivo.** Todo link de doação em um projeto membro diz quem recebe o dinheiro. Retribuir ao Coletivo é voluntário, e não retribuir nunca é motivo para um aviso. Detalhes, necessidades em aberto e a lista de doações: [Canais oficiais](OFFICIAL.md).

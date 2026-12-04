@@ -20,7 +20,11 @@ Abbiamo appena cominciato. Man mano che la comunità cresce, le decisioni sarann
 
 ## 2. Il fondatore come custode
 
-Il fondatore è il custode. Il custode:
+Il fondatore, Fernando Mazzilli, è il custode.
+
+Abbiamo scelto il nome ayni, che viene dalla pratica andina di ricambiare l'aiuto quando altri ne hanno bisogno. Descrive la comunità che vogliamo essere. Usiamo la parola con gratitudine, diciamo da dove viene ogni volta che raccontiamo questa storia e accogliamo volentieri i consigli delle comunità andine su come onorare meglio questa pratica.
+
+Il custode:
 
 - tiene in funzione l'organizzazione;
 - ammette i progetti (vedi [Progetti](PROJECTS.md), Entrare);
@@ -76,7 +80,7 @@ Per ogni progetto sono conteggiate al massimo due persone. Possono essere conteg
 
 ## 5. Interessi
 
-Il fondatore guida anche i primi tre progetti. Lo diciamo apertamente, perché tutti possano vedere come garantiamo l'equità.
+Il fondatore guida anche i primi tre progetti. Lo diciamo apertamente, perché tutti possano vedere come manteniamo l'equità.
 
 Prima di decidere qualsiasi cosa che riguardi uno di questi, o un progetto che faccia concorrenza a uno di essi, il fondatore lo dichiara in pubblico. Questo comprende ammettere o valutare un progetto, ogni decisione su una nota sui dati o su una donazione, e ogni avviso a un progetto il cui prodotto fa concorrenza a quello del fondatore.
 
@@ -92,13 +96,13 @@ Il fondatore indica una persona di fiducia. Quella persona può mettere al sicur
 
 L'altra strada è chiuderli in pubblico. In entrambi i casi, niente di tutto questo diventa mai proprietà privata di qualcuno.
 
-## 7. Quando arrivano i membri
+## 7. Quando la comunità cresce
 
 Quando cinque manutentori conteggiati (sezione 4) sono attivi in almeno due progetti membri, il fondatore e quei manutentori scrivono insieme la prossima governance. La sua bozza resta aperta ai commenti per 30 giorni. Entra in vigore quando il fondatore e la maggioranza di tutti i manutentori conteggiati sono d'accordo.
 
 Si occuperanno di un consiglio e del modo in cui si può sostituire il custode. Qualunque governance venga dopo mantiene le promesse del Contratto sociale, a meno che una modifica non segua la sezione 4. Fino ad allora, questo file resta valido.
 
-Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto.
+Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto. Il primo esce a dicembre 2027.
 
 Niente qui è una struttura definitiva. È un primo schizzo.
 

@@ -98,7 +98,7 @@ Regole: [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; 
 
 Eli ha un'app per prendere appunti. Ha un piano gratuito e un piano Pro che si sblocca con una chiave. Invia analisi d'uso a un servizio esterno fin dal primo avvio. Chiede un'e-mail prima del download. Due moduli scritti da Eli sono chiusi.
 
-Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro vanno nel repository aperto. Eli vende invece sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
+Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro che servono a una persona vanno nel repository aperto. Le funzioni che servono esclusivamente alle organizzazioni possono restare a pagamento. Eli vende anche sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
 
 Eli pubblica una nota sui dati e propone il progetto. Per 14 giorni le persone commentano. Il progetto entra.
 

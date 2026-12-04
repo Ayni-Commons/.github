@@ -19,7 +19,11 @@ We are just getting started. As the community grows, decisions will be shared, a
 
 ## 2. The founder as steward
 
-The founder is the steward. The steward:
+The founder, Fernando Mazzilli, is the steward.
+
+We chose the name ayni, which comes from the Andean practice of returning help when others need it. It describes the community we want to be. We use the word with gratitude, we say where it comes from whenever we tell this story, and we welcome guidance from Andean communities on how to honour the practice better.
+
+The steward:
 
 - keeps the organisation running;
 - admits projects (see [Projects](PROJECTS.md), Joining);
@@ -91,13 +95,13 @@ The founder names one trusted person. That person can keep the accounts safe. Th
 
 The other way is to close them down in public. Either way, none of it ever becomes anyone's private property.
 
-## 7. When members arrive
+## 7. When the community grows
 
 When five maintainers who count (section 4) are active in at least two member projects, the founder and those maintainers write the next governance together. Its draft stays open for comment for 30 days. It takes effect when the founder and a majority of all the maintainers who count agree.
 
 They will cover a council and how the steward can be replaced. Whatever governance comes next keeps the promises of the Social Contract, unless a change follows section 4. Until then, this file stands.
 
-Once a year, in December, the founder publishes a short review. It says what changed, how many maintainers count, and what is still open.
+Once a year, in December, the founder publishes a short review. It says what changed, how many maintainers count, and what is still open. The first is published in December 2027.
 
 Nothing here is a final structure. It is a first sketch.
 

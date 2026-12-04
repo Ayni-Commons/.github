@@ -15,7 +15,7 @@ A community agreement, written in plain words. It will grow with the people who 
 | Sell a paid edition or service next to the free one | Join with no free basic version for individuals |
 | Say you are a member project while you are on the list of member projects | Say "approved", "certified" or "tested by", or say you are a member project when you are not on the list |
 
-**What you get:** a home, a link, shared documents, and a young community that you can help shape. Not sure your project fits? Open an issue titled "Question: does my project fit?" first. Asking costs nothing, and we are glad to help.
+**What you get:** a home in the organisation, or a link from the list, and a line in the list of member projects. When you join, the website's Updates page says so. You get templates for the card and the other documents, and the founder reads your card with you before it is listed. You also join a young community that you can help shape. Not sure your project fits? Open an issue titled "Question: does my project fit?" first. Asking costs nothing, and we are glad to help.
 
 To send a change to a project you need none of this. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Contributing. This file is for people who propose or run a project. The rules behind the table are in [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privacy](DATA-AND-PRIVACY.md); and [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences and Closed parts. Words are in the [Glossary](GLOSSARY.md). The promises are in the [Social Contract](SOCIAL-CONTRACT.md).
 
@@ -28,6 +28,7 @@ To send a change to a project you need none of this. See [Licensing and contribu
 5. The founder's own projects are founding projects. They are member projects like any other: same checklist, same practical test, same notices. The list states the founder's interest. See [Governance](GOVERNANCE.md), Interests.
 6. Competing with a project of the founder, or with its paid edition or service, is never a reason to refuse, warn or remove a project. Where a project does compete, the founder says so in the decision.
 7. A project may join without moving its repository. It stays in its owner's account and the Collective lists it by link. A project that wants no dependence on the founder joins this way. If a project moves into the organisation, its project owner keeps administrator access to it.
+8. The rules may grow stricter over time. A new duty reaches your project 90 days after it is decided, and you may leave at any time (section 5).
 
 ## 2. The checklist
 
@@ -69,6 +70,8 @@ A project that makes a device also fills in the self-check in [Open devices](OPE
 
 - A home in the organisation on GitHub, or a listing that links to its own repository (section 1).
 - A line in the public list of member projects. See [Official places](OFFICIAL.md), Member projects. It repeats the main facts of the project's card.
+- A post on the Updates page of the website when the project joins.
+- Templates for the card, the data note, the security policy and the contribution guide. The founder reads the card with the project before it is listed.
 - Shared documents, and a community that is just starting and that you can help shape.
 
 The project keeps its code, its own name, its income and its decisions. The Collective takes no share. See [Who owns what](OWNERSHIP.md), Who owns what.

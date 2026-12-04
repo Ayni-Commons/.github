@@ -20,7 +20,11 @@ Estamos só começando. Conforme a comunidade crescer, as decisões serão compa
 
 ## 2. O fundador como guardião
 
-O fundador é o guardião. O guardião:
+O fundador, Fernando Mazzilli, é o guardião.
+
+Escolhemos o nome ayni, que vem da prática andina de retribuir a ajuda quando outras pessoas precisam. Ele descreve a comunidade que queremos ser. Usamos a palavra com gratidão, dizemos de onde ela vem sempre que contamos essa história e aceitamos de bom grado a orientação de comunidades andinas sobre como honrar melhor essa prática.
+
+O guardião:
 
 - mantém a organização funcionando;
 - admite projetos (veja [Projetos](PROJECTS.md), Entrada);
@@ -76,7 +80,7 @@ No máximo duas pessoas são contabilizadas por projeto. Mantenedores dos projet
 
 ## 5. Interesses
 
-O fundador também lidera os três primeiros projetos. Dizemos isso com todas as letras, para que todos possam ver como garantimos que seja justo.
+O fundador também lidera os três primeiros projetos. Dizemos isso com todas as letras, para que todos possam ver como mantemos isso justo.
 
 Antes de decidir qualquer coisa que afete um deles, ou um projeto que concorra com um deles, o fundador avisa em público. Isso inclui admitir ou avaliar um projeto, qualquer decisão sobre uma nota de dados ou uma doação, e qualquer aviso a um projeto cujo produto concorra com o do próprio fundador.
 
@@ -92,13 +96,13 @@ O fundador indica uma pessoa de confiança. Essa pessoa pode manter as contas em
 
 O outro caminho é encerrar tudo em público. De qualquer forma, nada disso jamais vira propriedade particular de alguém.
 
-## 7. Quando os membros chegarem
+## 7. Quando a comunidade crescer
 
 Quando cinco mantenedores contabilizados (seção 4) estiverem ativos em pelo menos dois projetos membros, o fundador e esses mantenedores escrevem juntos a próxima governança. O rascunho fica aberto a comentários por 30 dias. Ele entra em vigor quando o fundador e a maioria de todos os mantenedores contabilizados concordarem.
 
 Eles vão tratar de um conselho e de como o guardião pode ser substituído. Qualquer governança que vier depois mantém as promessas do Contrato Social, a menos que a mudança siga a seção 4. Até lá, este arquivo vale.
 
-Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto.
+Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto. O primeiro sai em dezembro de 2027.
 
 Nada aqui é uma estrutura final. É um primeiro esboço.
 

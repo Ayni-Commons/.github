@@ -16,7 +16,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 | Vendere un'edizione o un servizio a pagamento accanto a quello gratuito | Entrare senza una versione base gratuita per le persone |
 | Dire di essere un progetto membro finché sei nell'elenco dei progetti membri | Dire «approvato», «certificato» o «testato da», o dire di essere un progetto membro quando non sei nell'elenco |
 
-**Cosa ottieni:** una casa, un link, documenti condivisi e una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
+**Cosa ottieni:** una casa nell'organizzazione, o un link dall'elenco, e una riga nell'elenco dei progetti membri. Quando entri, la pagina Novità del sito lo annuncia. Ricevi modelli per la scheda e per gli altri documenti, e il fondatore legge la tua scheda insieme a te prima che entri nell'elenco. Entri anche in una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
 
 Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire. Questo file è per chi propone o gestisce un progetto. Le regole dietro la tabella sono in [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; [Dati e privacy](DATA-AND-PRIVACY.md); e [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze e Parti chiuse. Le parole sono nel [Glossario](GLOSSARY.md). Le promesse sono nel [Contratto sociale](SOCIAL-CONTRACT.md).
 
@@ -29,6 +29,7 @@ Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi
 5. I progetti del fondatore sono progetti fondatori. Sono progetti membri come tutti gli altri: stessa lista di controllo, stessa prova pratica, stessi avvisi. L'elenco dichiara l'interesse del fondatore. Vedi [Governance](GOVERNANCE.md), Interessi.
 6. Fare concorrenza a un progetto del fondatore, o alla sua edizione o al suo servizio a pagamento, non è mai un motivo per rifiutare, avvisare o rimuovere un progetto. Dove un progetto fa concorrenza, il fondatore lo dice nella decisione.
 7. Un progetto può entrare senza spostare il suo repository. Resta nell'account del suo titolare e il Collettivo lo elenca tramite un link. Un progetto che non vuole dipendere dal fondatore entra così. Se un progetto si sposta nell'organizzazione, il suo titolare ne mantiene l'accesso da amministratore.
+8. Le regole possono diventare più severe nel tempo. Un nuovo dovere si applica al tuo progetto 90 giorni dopo la decisione, e puoi uscire in qualsiasi momento (sezione 5).
 
 ## 2. La lista di controllo
 
@@ -70,6 +71,8 @@ Un progetto che produce un dispositivo compila anche l'autoverifica in [Disposit
 
 - Una casa nell'organizzazione su GitHub, oppure una voce nell'elenco che rimanda al suo repository (sezione 1).
 - Una riga nell'elenco pubblico dei progetti membri. Vedi [Canali ufficiali](OFFICIAL.md), Progetti membri. Ripete i fatti principali della scheda del progetto.
+- Un post nella pagina Novità del sito quando il progetto entra.
+- Modelli per la scheda, la nota sui dati, la politica di sicurezza e la guida ai contributi. Il fondatore legge la scheda insieme al progetto prima che entri nell'elenco.
 - Documenti condivisi, e una comunità che ha appena cominciato e che puoi aiutare a plasmare.
 
 Il progetto tiene il suo codice, il suo nome, le sue entrate e le sue decisioni. Il Collettivo non prende nessuna quota. Vedi [Chi possiede cosa](OWNERSHIP.md), Chi possiede cosa.

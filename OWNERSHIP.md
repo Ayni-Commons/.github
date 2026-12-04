@@ -46,6 +46,6 @@ The project owner says so in the release notes, in plain words, and fixes it. Hi
 
 The Collective does not receive money itself, and no money for it ever goes into a personal account, the founder's included.
 
-Thank you for thinking of us. Today you can support the Collective with work, with goods, or by paying one of its bills directly to the provider. Money gifts wait. They begin only when the first members have chosen, in public, how to receive them. A gift buys no vote, no priority, no data and no extra say.
+Thank you for thinking of us. Today you can support the Collective with work, with goods, or by paying one of its bills directly to the provider. Money gifts wait. They begin only when the people who take part have chosen, in public, how to receive them. A gift buys no vote, no priority, no data and no extra say.
 
 **A gift to a project goes to that project's owner, not to the Collective.** Every donation link in a member project says who receives the money. Giving back to the Collective is voluntary, and not giving back is never a reason for a notice. Details, open needs and the list of gifts: [Official places](OFFICIAL.md).

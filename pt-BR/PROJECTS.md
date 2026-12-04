@@ -16,7 +16,7 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 | Vender uma edição ou serviço pago ao lado do gratuito | Entrar sem uma versão básica gratuita para indivíduos |
 | Dizer que é um projeto membro enquanto estiver na lista de projetos membros | Dizer "aprovado", "certificado" ou "testado por", ou dizer que é um projeto membro sem estar na lista de projetos membros |
 
-**O que você recebe:** um lugar, um link, documentos compartilhados e uma comunidade jovem que você pode ajudar a moldar. Não tem certeza de que o seu projeto se encaixa? Abra antes uma issue com o título "Pergunta: meu projeto se encaixa?". Perguntar não custa nada, e teremos prazer em ajudar.
+**O que você recebe:** um lugar na organização, ou um link a partir da lista, e uma linha na lista de projetos membros. Quando você entra, a página de Novidades do site conta isso. Você recebe modelos para o cartão e os outros documentos, e o fundador lê o seu cartão com você antes de ele entrar na lista. Você também entra em uma comunidade jovem que pode ajudar a moldar. Não tem certeza de que o seu projeto se encaixa? Abra antes uma issue com o título "Pergunta: meu projeto se encaixa?". Perguntar não custa nada, e teremos prazer em ajudar.
 
 Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Como contribuir. Este arquivo é para quem propõe ou conduz um projeto. As regras por trás da tabela estão em [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?; em [Dados e privacidade](DATA-AND-PRIVACY.md); e em [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças e Partes fechadas. As palavras estão no [Glossário](GLOSSARY.md). As promessas estão no [Contrato Social](SOCIAL-CONTRACT.md).
 
@@ -29,6 +29,7 @@ Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [L
 5. Os projetos do próprio fundador são projetos fundadores. São projetos membros como quaisquer outros: mesma lista de requisitos, mesmo teste prático, mesmos avisos. A lista declara o interesse do fundador. Veja [Governança](GOVERNANCE.md), Interesses.
 6. Concorrer com um projeto do fundador, ou com a edição ou o serviço pago dele, nunca é motivo para recusar, advertir ou remover um projeto. Quando um projeto de fato concorre, o fundador diz isso na decisão.
 7. Um projeto pode entrar sem transferir o seu repositório. Ele fica na conta do seu dono, e o Coletivo põe na lista um link para ele. Um projeto que não quer depender do fundador entra assim. Se um projeto for transferido para a organização, o dono do projeto mantém acesso de administrador a ele.
+8. As regras podem ficar mais rígidas com o tempo. Um novo dever passa a valer para o seu projeto 90 dias depois de decidido, e você pode sair a qualquer momento (seção 5).
 
 ## 2. A lista de requisitos
 
@@ -70,6 +71,8 @@ Um projeto que faz um dispositivo também preenche a autoavaliação de [Disposi
 
 - Um lugar na organização no GitHub, ou um registro na lista com link para o seu próprio repositório (seção 1).
 - Uma linha na lista pública de projetos membros. Veja [Canais oficiais](OFFICIAL.md), Projetos membros. Ela repete os principais fatos do cartão do projeto.
+- Uma publicação na página de Novidades do site quando o projeto entra.
+- Modelos para o cartão, a nota de dados, a política de segurança e o guia de contribuição. O fundador lê o cartão com o projeto antes de ele entrar na lista.
 - Documentos compartilhados e uma comunidade que está começando e que você pode ajudar a moldar.
 
 O projeto mantém seu código, seu próprio nome, sua renda e suas decisões. O Coletivo não leva nenhuma parte. Veja [Quem é dono de quê](OWNERSHIP.md), Quem é dono de quê.
