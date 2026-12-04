@@ -12,7 +12,7 @@ Este arquivo é para projetos membros que fazem um dispositivo e para o software
 2. Entender está sempre ao seu alcance. Uma pessoa pode ler cada camada que estiver escrita, sem conta, sem pagamento e sem nada para aceitar.
 3. Um dispositivo é claro desde o primeiro dia. Uma pessoa consegue configurar, usar, pedir ajuda e deixar de usar o dispositivo lendo apenas a primeira camada da seção 2 e o guia do usuário que ela indica. Cada camada mais profunda é um convite para aprender mais, no ritmo do leitor.
 4. Isso é um dever do projeto, e qualquer pessoa pode conferir. Se um recurso exige que o leitor estude os arquivos de design ou o código-fonte, o projeto não cumpriu o dever.
-5. Onde a camada 3 ainda não foi escrita, o projeto diz isso e dá uma data. Ele não deixa uma lacuna em silêncio. A camada 2 fica pronta até o dia em que o dispositivo é vendido ou enviado, e a camada 4 não admite "ainda não" (seção 2).
+5. Onde a camada 2 ou 3 ainda não foi escrita, o projeto diz isso e dá uma data. Ele não deixa uma lacuna em silêncio. A camada 2 fica pronta até o primeiro dia em que o dispositivo é vendido ou enviado, e a camada 4 não admite "ainda não" (seção 2).
 
 ## 2. Camadas de documentação
 
@@ -44,7 +44,7 @@ Regras para todas as camadas:
 - As camadas são de leitura gratuita. Nenhuma exige login, pagamento ou formulário.
 - Cada camada diz a qual versão do dispositivo e do firmware ela se refere. Um documento que deixou de corresponder é marcado.
 - A camada 4 é publicada até o dia em que o dispositivo é vendido ou enviado. Para um dispositivo, "ainda não" nunca vale para ela.
-- A camada 2 é publicada até o dia em que o dispositivo é vendido ou enviado.
+- A camada 2 é publicada até o primeiro dia em que o dispositivo é vendido ou enviado. Antes desse dia, pode ser marcada como "planejada", com uma data.
 - A camada 3 pode ser marcada como "planejada", com uma lista do que falta e uma data.
 - Uma imagem ou diagrama tem uma descrição em texto.
 - O README tem uma pequena tabela: uma linha para cada camada, "presente", "parcial" ou "planejada".
@@ -86,7 +86,7 @@ Um projeto que faz um dispositivo marca estes itens no seu README. Cada item mar
 - [ ] A tabela do README mostra o estado de cada camada, e as datas das planejadas.
 - [ ] A função principal funciona sem rede e sem conta.
 - [ ] Tudo o que precisa de rede está nomeado na camada 1.
-- [ ] Não existe desligamento nem bloqueio remoto.
+- [ ] Não existe desligamento, bloqueio nem redução de velocidade remotos.
 - [ ] A camada 1 diz se o dono pode instalar a sua própria versão compilada e, se não, por quê.
 - [ ] As atualizações são opcionais, e o jeito de se recuperar está escrito.
 - [ ] Os passos de compilação funcionam numa máquina limpa.

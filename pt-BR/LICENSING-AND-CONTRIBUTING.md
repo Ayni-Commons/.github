@@ -61,13 +61,13 @@ Errar é normal, e quem revisa explica. Uma resposta pode levar dias ou semanas,
 
 ## 3. Licenças comerciais
 
-Alguns projetos querem vender o seu código sob uma licença comercial separada, além da licença da seção 1. Para isso precisam de uma autorização do contribuidor: uma permissão curta, por escrito, de cada contribuidor, que permite ao dono do projeto vender também a contribuição sob uma licença comercial. Não é uma cessão de direitos autorais.
+Alguns projetos querem vender o seu código sob uma licença comercial separada, além da licença do projeto (seção 1). Para isso precisam de uma autorização do contribuidor: uma permissão curta, por escrito, de cada contribuidor, que permite ao dono do projeto vender também a contribuição sob uma licença comercial. Não é uma cessão de direitos autorais.
 
 1. O projeto diz isso no topo do seu guia de contribuição e inclui o link para o texto da autorização.
 2. O texto da autorização é publicado antes de o projeto aceitar contribuições de fora. Ele diz em palavras simples o que o projeto pode fazer com uma contribuição.
 3. O mesmo texto vale para todo mundo. Ele nunca é mudado para contribuições já feitas.
 4. Cada projeto fundador diz no seu próprio guia de contribuição se usa uma. Por enquanto, cada projeto publica o seu próprio texto. Veja [Perguntas em aberto](OPEN-QUESTIONS.md).
-5. A licença da seção 1 continua disponível para todos, em cada versão lançada, inclusive para o trabalho contribuído enquanto o projeto era membro.
+5. A licença do projeto (seção 1) continua disponível para todos, em cada versão lançada, inclusive para o trabalho contribuído enquanto o projeto era membro.
 6. Isso nunca permite que uma edição paga retenha aquilo de que um indivíduo precisa. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 
 ## 4. Partes fechadas

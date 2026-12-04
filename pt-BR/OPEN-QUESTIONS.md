@@ -32,7 +32,7 @@ Se você puder ajudar com alguma delas, abra uma issue no repositório `.github`
 - Como o guardião pode ser substituído? Como se pode recorrer de uma decisão do guardião?
 - O que acontece com os projetos fundadores e com a lista de projetos membros se o fundador deixar o Coletivo?
 - Que peso estes documentos têm? Nós os chamamos de acordo de comunidade, e nada além disso foi decidido.
-- Os mantenedores dos projetos do próprio fundador devem ser contabilizados para a governança compartilhada? Hoje eles são contabilizados, porque esses são os primeiros projetos. A próxima governança também precisa de pelo menos dois projetos membros que o fundador não lidera. Alguns leitores contariam apenas projetos que o fundador não possui.
+- Os mantenedores dos projetos do próprio fundador devem ser contabilizados para a governança compartilhada? Hoje eles são contabilizados, porque esses são os primeiros projetos. A próxima governança também precisa de pelo menos dois projetos membros que não sejam projetos fundadores. Alguns leitores contariam apenas projetos que o fundador não possui.
 
 ## 5. Idioma e alcance
 

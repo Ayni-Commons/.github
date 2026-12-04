@@ -36,7 +36,7 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Licença aceita**: uma licença que deixa qualquer pessoa estudar, modificar, fazer e compartilhar o trabalho. Três tipos são aceitos: permissiva, copyleft e não comercial. Um projeto diz qual tipo usa, e identifica como tal uma licença não comercial. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
 - **Lista de requisitos**: os nove itens de Projetos que todo projeto membro cumpre. Não são as nove promessas; mostram como um projeto as cumpre. Veja [Projetos](PROJECTS.md), A lista de requisitos.
 - **Mantenedor**: uma pessoa que decide se uma mudança é aceita em um projeto membro e que pode publicar as versões lançadas dele. Cada projeto nomeia os seus mantenedores. Para a contagem na governança, veja [Governança](GOVERNANCE.md), Mudar estes documentos.
-- **Membro**: forma curta de projeto membro. As pessoas não precisam ser membros: qualquer pessoa pode participar.
+- **Membro**: forma abreviada de "projeto membro". As pessoas participam sem se tornar membros.
 - **Merge**: incorporar a um projeto uma mudança proposta. Quem faz isso é um mantenedor.
 - **Nota de dados**: uma página pública e curta que diz quais dados pessoais um projeto coleta, por quê, por quanto tempo e quem ajuda a processá-los. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), A nota de dados.
 - **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos.
