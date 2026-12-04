@@ -9,8 +9,8 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 | Puoi | Non puoi |
 |---|---|
 | Vendere edizioni a pagamento con funzioni che servono solo alle organizzazioni, più hosting e assistenza | Rendere disponibile solo a pagamento qualcosa che serve a una persona, o spostare una funzione gratuita in un'edizione a pagamento |
-| Tenere chiuso, con un'etichetta: pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio ospitato a pagamento | Tenere chiuso qualsiasi cosa serva alla versione gratuita |
-| Chiedere un account in un servizio ospitato facoltativo | Chiedere una registrazione, un'e-mail o un modulo prima di download, aggiornamenti o documentazione |
+| Tenere chiuso, con un'etichetta: pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio online a pagamento | Tenere chiuso qualsiasi cosa serva alla versione gratuita |
+| Chiedere un account in un servizio online facoltativo | Chiedere una registrazione, un'e-mail o un modulo prima di download, aggiornamenti o documentazione |
 | Raccogliere dati chiedendo prima il consenso | Attivare l'analisi d'uso per impostazione predefinita, o passare dati a un'azienda di pubblicità o di analisi d'uso |
 | Usare una licenza permissiva, copyleft o non commerciale, dicendo quale | Usare una licenza che permette solo di leggere il sorgente |
 | Vendere un'edizione o un servizio a pagamento accanto a quello gratuito | Entrare senza una versione base gratuita per le persone |
@@ -18,7 +18,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 
 **Cosa ottieni:** una casa, un link, documenti condivisi e una comunità giovane che puoi aiutare a plasmare. Non sai se il tuo progetto è adatto? Apri prima una issue intitolata «Domanda: il mio progetto va bene?». Chiedere non costa nulla, e siamo contenti di aiutare.
 
-Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire. Questo file è per chi propone o gestisce un progetto. Le regole dietro la tabella sono in [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro; [Dati e privacy](DATA-AND-PRIVACY.md); e [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze e Parti chiuse. Le parole sono in [GLOSSARY.md](GLOSSARY.md). Le promesse sono in [SOCIAL-CONTRACT.md](SOCIAL-CONTRACT.md).
+Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire. Questo file è per chi propone o gestisce un progetto. Le regole dietro la tabella sono in [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; [Dati e privacy](DATA-AND-PRIVACY.md); e [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze e Parti chiuse. Le parole sono nel [Glossario](GLOSSARY.md). Le promesse sono nel [Contratto sociale](SOCIAL-CONTRACT.md).
 
 ## 1. Entrare
 
@@ -32,17 +32,17 @@ Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi
 
 ## 2. La lista di controllo
 
-Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 sono vere il giorno in cui il progetto entra.** «Non ancora, entro questa data» è ammesso solo per la profondità della documentazione e delle guide. Cioè per le voci 2 e 6, e per i livelli dei dispositivi in [Dispositivi aperti](OPEN-DEVICES.md).
+Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 devono essere soddisfatte fin dal giorno dell'ingresso.** «Non ancora, entro questa data» è ammesso solo per la profondità della documentazione e delle guide. Cioè per le voci 2 e 6, e per i livelli dei dispositivi in [Dispositivi aperti](OPEN-DEVICES.md).
 
 1. **Una versione base gratuita per le persone, con il sorgente pubblicato** con una licenza permissiva, copyleft o non commerciale. Una licenza che permette solo di leggere il sorgente non vale. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
 2. **Un README** che dice cosa fa il prodotto e cosa non fa mai.
 3. **Una nota sui dati, e nessuna voce dell'elenco «Cosa non succede mai».** Nessuna vendita né condivisione di dati personali. L'analisi d'uso e la telemetria sono disattivate per impostazione predefinita. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Cosa non succede mai e La nota sui dati.
 4. **I servizi essenziali non richiedono un account**, né un'e-mail né un modulo. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Servizi essenziali.
-5. **Completa per le persone.** La versione gratuita fa tutto ciò che serve a una persona; solo le funzioni che interessano soltanto alle organizzazioni sono solo a pagamento, e la versione gratuita non si restringe mai. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro.
+5. **Completa per le persone.** La versione gratuita fa tutto ciò che serve a una persona; possono essere a pagamento solo le funzioni che servono esclusivamente alle organizzazioni, e la versione gratuita non viene mai ridotta. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 6. **Una guida ai contributi.** Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire.
-7. **Il Codice di Condotta.** Vedi [Codice di Condotta](CODE_OF_CONDUCT.md).
+7. **Il Codice di condotta.** Vedi [Codice di condotta](CODE_OF_CONDUCT.md).
 8. **Un modo per segnalare i problemi di sicurezza.** Vedi [Sicurezza](SECURITY.md).
-9. **Etichette oneste, e parti chiuse solo di tre tipi:** pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio ospitato a pagamento. Nessuna di queste serve alla versione gratuita. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+9. **Etichette oneste, e parti chiuse solo di tre tipi:** pezzi di terze parti senza sostituto aperto, funzioni di un'edizione a pagamento pensate solo per le organizzazioni, e il codice privato di un servizio online a pagamento. Nessuna di queste serve alla versione gratuita. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
 
 ### La scheda del progetto
 
@@ -82,11 +82,11 @@ Chiunque può far notare che un progetto non rispetta la lista di controllo. Chi
 2. **Avviso scritto pubblico.** Se parlarne non ha risolto, il fondatore legge il reclamo. Se una regola non è rispettata, il fondatore pubblica un avviso. Indica la voce della lista di controllo o la promessa in questione, e dice perché. Dichiara ogni interesse del fondatore, per esempio fare concorrenza ai suoi progetti. Il progetto ha 30 giorni per rimediare. Resta nell'elenco, e l'elenco rimanda all'avviso. Il progetto può rispondere in pubblico, e il fondatore replica prima di decidere se è stato risolto. Se nessuna regola è violata, il fondatore chiude il reclamo in pubblico, con le motivazioni. Un reclamo che ne ripete uno già deciso viene chiuso con un link.
 3. **Uscire.** Se dopo 30 giorni il problema c'è ancora, il progetto lascia il Collettivo (sezione 5).
 
-**Danno urgente agli utenti.** Il fondatore può togliere subito il progetto dall'elenco dei progetti membri e spiegare in pubblico perché. Esempi: dati personali venduti o fatti trapelare, un aggiornamento che impedisce agli utenti di accedere, un prodotto venduto come progetto membro che non è il progetto che era entrato. Il fondatore indica il danno e chi è a rischio. La rimozione dura al massimo 30 giorni. Entro quel termine il fondatore pubblica l'avviso ordinario o rimette il progetto nell'elenco. Non tocca mai il repository, il suo accesso o il suo contenuto.
+**Danno urgente agli utenti.** Il fondatore può togliere subito il progetto dall'elenco dei progetti membri e spiegare in pubblico perché. Esempi: dati personali venduti o divulgati, un aggiornamento che impedisce agli utenti di accedere, un prodotto venduto come progetto membro che non è il progetto che era entrato. Il fondatore indica il danno e chi è a rischio. La rimozione dura al massimo 30 giorni. Entro quel termine il fondatore pubblica l'avviso ordinario o rimette il progetto nell'elenco. Non tocca mai il repository, il suo accesso o il suo contenuto.
 
-**Cambio di titolare.** Un cambio di titolare del progetto, compresa la vendita dell'azienda che lo possiede, viene annunciato in pubblico prima che avvenga. Il nuovo titolare conferma la lista di controllo in pubblico entro 30 giorni. Fino ad allora l'elenco segna il progetto come «cambio di titolare in corso». Per i dati, l'acquirente è una parte esterna. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
+**Cambio di titolare.** Un cambio di titolare del progetto, compresa la vendita dell'azienda che lo possiede, viene annunciato in pubblico prima che avvenga. Il nuovo titolare conferma la lista di controllo in pubblico entro 30 giorni. Fino ad allora l'elenco segna il progetto come «cambio di titolare in corso». Per i dati, l'acquirente conta come soggetto esterno. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
 
-I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni sono pubbliche, e il progetto può andarsene con il suo codice e il suo nome. Vedi [Governance](GOVERNANCE.md), Il fondatore come custode. Come si possa fare ricorso contro una decisione è ancora aperto. Se il problema è in un progetto del fondatore, l'avviso lo dice e il fondatore chiede commenti pubblici prima di agire. Una prova pratica fallita resta valida finché non viene risolta. [Domande aperte](OPEN-QUESTIONS.md) elenca ciò che è ancora aperto.
+I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni sono pubbliche, e il progetto può andarsene con il suo codice e il suo nome. Vedi [Governance](GOVERNANCE.md), Il fondatore come custode. Come si possa fare ricorso contro una decisione è ancora aperto. Se il problema è in un progetto del fondatore, l'avviso lo dice e il fondatore chiede commenti pubblici prima di agire. Una prova pratica non superata resta agli atti finché il problema non è risolto. [Domande aperte](OPEN-QUESTIONS.md) elenca ciò che è ancora aperto.
 
 ## 5. Uscire
 
@@ -99,7 +99,7 @@ I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni
 
 **Per avviso, o quando si viene invitati a uscire.** Un progetto che non ha risolto un problema (sezione 4) esce nello stesso modo. Tiene il suo codice, il suo nome e le sue entrate. Lascia soltanto l'elenco. Il fondatore non prende il repository, il nome o i guadagni di un progetto, e non rimuove un progetto di nascosto.
 
-Ciò che è stato rilasciato con una licenza aperta resta aperto. Vedi [Contratto Sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
+Ciò che è stato rilasciato con una licenza aperta resta aperto. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
 
 Se un progetto se ne va, l'elenco lo dice, con la data. La registrazione della decisione resta pubblica.
 

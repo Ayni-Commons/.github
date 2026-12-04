@@ -1,5 +1,6 @@
-# Codice di Condotta
+# Codice di condotta
 Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../CODE_OF_CONDUCT.md).
 
@@ -17,20 +18,20 @@ Questi sono esempi, non un elenco completo. Usa il buon senso e chiedi se hai du
 
 ## 2. Segnalare
 
-Ogni progetto gestisce la condotta nei propri spazi. Scrive a conduct@ayni-cmns.org solo quando ha bisogno di aiuto o la questione riguarda il Collettivo.
+Per segnalare, scrivi a un manutentore del progetto dove è successo. Per gli spazi condivisi del Collettivo, o per segnalare i manutentori di un progetto, scrivi a conduct@ayni-cmns.org.
 
-Per segnalare, scrivi a un manutentore del progetto dove è successo. Per gli spazi condivisi del Collettivo, o per i manutentori di un progetto, scrivi a conduct@ayni-cmns.org.
+Ogni progetto gestisce le questioni di comportamento nei propri spazi. Scrive a conduct@ayni-cmns.org solo quando ha bisogno di aiuto o la questione riguarda il Collettivo.
 
 Una segnalazione fatta in malafede, o come spam, può essere chiusa con una riga di motivazione. Se era pubblica, anche la motivazione è pubblica.
 
-Per ora le segnalazioni inviate a conduct@ayni-cmns.org le legge il fondatore. Se una segnalazione riguarda il fondatore, la persona può farla in pubblico, o a un manutentore di cui si fida. Trovare un secondo contatto indipendente è uno dei primi ruoli che la comunità vuole coprire. Vedi [Domande aperte](OPEN-QUESTIONS.md).
+Per ora le segnalazioni inviate a conduct@ayni-cmns.org le legge il fondatore. Se una segnalazione riguarda il fondatore, la persona può farla in pubblico, o a un manutentore di cui si fida. Un secondo contatto indipendente è uno dei primi ruoli che la comunità vuole coprire. Vedi [Domande aperte](OPEN-QUESTIONS.md).
 
-Anche una segnalazione sul fondatore fatta in pubblico segue questo codice: riguarda i comportamenti e non pubblica informazioni private. Il fondatore risponde nello stesso posto, e non prende nessun provvedimento di condotta contro la persona per averla fatta.
+Anche una segnalazione sul fondatore fatta in pubblico segue questo codice: riguarda i comportamenti e non pubblica informazioni private. Il fondatore risponde nello stesso posto, e non prende provvedimenti contro la persona per averla fatta.
 
 ## 3. Riservatezza ed equità
 
 - Il nome di chi segnala non viene condiviso, a meno che non sia d'accordo.
-- Nessuno può prendere ritorsioni (punire o trattare male) contro una persona che segnala in buona fede. Una segnalazione non ti mette al riparo per il resto del tuo comportamento.
+- Nessuno può prendere ritorsioni (punire o trattare male) contro una persona che segnala in buona fede. Fare una segnalazione non ti mette al riparo dalle conseguenze del tuo comportamento in altre occasioni.
 - La persona segnalata viene informata di ciò che le si attribuisce e può rispondere.
 - Le segnalazioni riguardano i comportamenti, non le opinioni.
 - Le segnalazioni sono gestite con attenzione per tutte le persone coinvolte.
@@ -41,12 +42,12 @@ Scegliamo il provvedimento più leggero che fermi il danno. I provvedimenti sono
 
 1. una parola in privato;
 2. un avvertimento pubblico;
-3. un divieto temporaneo;
+3. una sospensione temporanea;
 4. l'allontanamento.
 
 I provvedimenti non sono una scala che dobbiamo salire gradino per gradino. Un caso grave può cominciare più in alto.
 
-Un divieto o un allontanamento vale negli spazi di chi l'ha deciso. Una persona che viene allontanata può chiedere la decisione e le sue motivazioni. L'allontanamento di un manutentore viene annunciato in pubblico, con le motivazioni.
+Una sospensione o un allontanamento vale negli spazi di chi l'ha deciso. Una persona che viene allontanata può chiedere la decisione e le sue motivazioni. L'allontanamento di un manutentore viene annunciato in pubblico, con le motivazioni.
 
 Dissentire dalle regole, dire che un progetto viola una regola o criticare il fondatore non è mai, di per sé, una violazione di questo codice. Un progetto non può usare questo codice per fermare un reclamo di questo tipo. Il repository `.github` dell'organizzazione è sempre aperto per farlo.
 
