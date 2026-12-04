@@ -1,5 +1,5 @@
 # Licenças e contribuição
-Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+Versão 0.9 · Ayni Commons, em incubação · 2026-12-04
 
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../LICENSING-AND-CONTRIBUTING.md).

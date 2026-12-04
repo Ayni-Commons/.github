@@ -1,5 +1,5 @@
 # Ayni Commons: inizia da qui
-Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+Versione 0.9 · Ayni Commons, in incubazione · 2026-12-04
 
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../README.md).
 

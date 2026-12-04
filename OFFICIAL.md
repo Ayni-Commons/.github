@@ -1,5 +1,5 @@
 # Official places
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 A community agreement, written in plain words. It will grow with the people who join.
 

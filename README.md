@@ -1,5 +1,5 @@
 # Ayni Commons: start here
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 Welcome. Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. Projects from any country and any culture are welcome here.
 
