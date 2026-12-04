@@ -3,7 +3,7 @@ Version 0.7 · Ayni Commons, in incubation · 2026-12-03
 
 Welcome. Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. Projects from any country and any culture are welcome here.
 
-We share one belief. You should be free to understand the things you use every day, as deeply as you like. So every project explains itself, from a plain first page to the full design. Start using it right away, and go deeper whenever you are curious.
+We share one belief. You should be free to understand how the technology you use every day works, as deeply as you like. So every project explains itself, from a plain first page to the full design. Start using it right away, and go deeper whenever you are curious.
 
 **What it means when a project is one of ours.** Every member project has made nine promises in public, and it shows how it keeps each one. A few of them:
 
@@ -13,7 +13,7 @@ We share one belief. You should be free to understand the things you use every d
 - Your data is never sold.
 - The free version does everything a person needs for themselves.
 
-Each member project shows a short card in its README, the first page of its repository. The card tells you who owns the project, what is free, what is paid, what stays closed and what data it collects. You can find every member project in [Official places](OFFICIAL.md), Member projects. A project that stops keeping its promises comes off the list of member projects.
+Each member project shows a short card. Its README, the first page of its repository, gives the card in brief and links to the full card. The card tells you who owns the project, in which way it is open, what is free, what is paid, what stays closed and what data it collects. You can find every member project in [Official places](OFFICIAL.md), Member projects. A project that stops keeping its promises comes off the list of member projects.
 
 **What it does not mean.** We do not test or audit products. Being a member says nothing about quality, safety or support. It is a public commitment that anyone can check, not a certificate. Anyone can claim that a project is a member, so the list is what counts.
 

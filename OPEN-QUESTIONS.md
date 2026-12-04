@@ -15,8 +15,11 @@ If you can help with any of them, please open an issue in the organisation's `.g
 ## 2. Projects and licences
 
 - How should a project that sells commercial licences collect each contributor's grant? See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Commercial licences. For now each project publishes its own text.
+- Must a device project publish layer 4, the design files, on the day it joins, or by the first day the device is sold or shipped? See [Open devices](OPEN-DEVICES.md), Layers of documentation.
 - Should every security device, such as a key or a lock, let its owner install their own build? Today each project says in layer 1 what it allows, and why. See [Open devices](OPEN-DEVICES.md), What a device never does.
 - Where exactly is the line between an individual and an organisation: for example a family, or a group of friends sharing one installation? See [Who owns what](OWNERSHIP.md), May a project earn money.
+- May a project take payments through a payment provider that keeps some of the payer's data for its own records? Today a payment provider is a helper only if it uses the data for nothing of its own. See [Data and privacy](DATA-AND-PRIVACY.md), Four words.
+- Should a paid hosted service include a free allowance, such as some storage at no charge? See [Who owns what](OWNERSHIP.md), May a project earn money.
 - How do we handle contributors who are minors? This is still open. Until we decide, if you are under 18, please ask a maintainer before you send a change.
 
 ## 3. People and roles

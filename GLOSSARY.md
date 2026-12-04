@@ -33,12 +33,13 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Member project**: a project that has been admitted and keeps the rules. It may say it is a member project of Ayni Commons. A founding project is one.
 - **Merge**: to add a proposed change to a project. A maintainer does it.
 - **Notice to a project**: a public, written message from the founder to a project that does not keep a rule. It names the checklist item or promise concerned. See [Projects](PROJECTS.md), When there is a problem.
-- **Open core**: a free, open version plus paid functions on top. Here the free version must be complete for individuals.
-- **Open licence**: a permissive or copyleft licence, what people usually call open source. A non-commercial licence is accepted, but it is not an open licence. See Accepted licence.
+- **Open core**: a free, open version plus paid functions on top. Here the free version must be complete for individuals. On the project card it is one of the three kinds of openness: some parts of the project's own are, or will be, paid or closed. See Openness.
+- **Open licence**: a permissive or copyleft licence, what people usually call open source. A non-commercial licence is accepted, but it is not an open licence. See Accepted licence. Outside this entry, "open" on its own, as in "open software" or "Open stays open", means that the source is published under an accepted licence.
+- **Openness**: what the project card says about how open a project is. There are three kinds: "Open source" (everything the project makes is open), "Open core" (open for individuals; some parts paid or closed) and "Source published, non-commercial" (source published; no commercial use). A non-commercial licence is never called open source. See [Projects](PROJECTS.md), The project card.
 - **Opt-in**: off until you choose to turn it on.
 - **Paid edition or service**: anything a project or its owner charges for in connection with the product. This includes paid editions, hosting, subscriptions, licence keys, apps, add-ons and support.
 - **Personal data**: any information about a person or their device that could be tied to them. Exact meaning: [Data and privacy](DATA-AND-PRIVACY.md), Four words.
-- **Project card**: the short card in a member project's README. It says who owns the project, its licence, what it costs, what stays closed, what data it collects, whether it makes a device, and where to report a problem. See [Projects](PROJECTS.md), The checklist.
+- **Project card**: a member project's short card, in full in its repository and in brief in its README. It says what the project is, who owns it, its state, in which way it is open, its licence, what is paid, what stays closed, what data it collects, whether it is a device or software, how to contribute and where to report a problem. See [Projects](PROJECTS.md), The project card.
 - **Project owner**: the person or group that controls a project's repository and decides for it. If it is a company or a group, the README names it and who controls it. The project belongs to them, and they keep what it earns.
 - **Pull request**: a message that says "please add my change to your project". A maintainer reads it before it is added.
 - **README**: the first page of a repository. It says what the project is and where to start.

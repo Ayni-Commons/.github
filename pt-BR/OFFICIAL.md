@@ -60,11 +60,13 @@ Você não precisa de conta no GitHub. Escreva para hello@ayni-cmns.org.
 
 Esta é a única lista pública de projetos membros. Um projeto é membro enquanto estiver nesta lista, e só então. Um projeto sai da lista por escolha própria ou pelos passos de [Projetos](PROJECTS.md), Quando há um problema e Saída. O fundador mantém a lista atualizada, em público.
 
-| Projeto | Dono | Tipo de licença | Versão básica gratuita | Edição ou serviço pago | Dados pessoais | Desde |
-|---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0) | Sim: o editor e o conjunto de ferramentas, sempre gratuitos. Primeira versão alfa pública disponível | Reyin Cloud, planejado: apenas funções que interessam a organizações | A versão gratuita não coleta nada. Reyin Cloud: compradores e medições de uso, cada um explicado em público | Projeto fundador |
-| Giano | Fernando Mazzilli (o fundador) | Código aberto, copyleft (AGPL-3.0-or-later para o firmware, CERN-OHL-S-2.0 para os modelos 3D) | Sim: todo o firmware e os modelos 3D. Em desenvolvimento; alfa prevista para dezembro de 2026 | Kits de desenvolvimento, chaves pré-montadas, serviços e ferramentas de implantação para organizações, ferramentas para revendedores | A versão gratuita não coleta nada. Venda de kits: apenas estatísticas anônimas de compra | Projeto fundador |
-| GianOS | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0) | Sim: tudo. Em desenvolvimento; alfa prevista para dezembro de 2026 | Nenhum | Não coleta nada | Projeto fundador |
+| Projeto | O que é | Dono | Estado | Abertura | Licença | Partes pagas | Partes fechadas | Coleta seus dados | Desde |
+|---|---|---|---|---|---|---|---|---|---|
+| Reyin | Um conjunto de ferramentas e um editor para criar e imprimir etiquetas | Fernando Mazzilli (o fundador); projeto fundador | Versão de teste: uma primeira versão alfa pública está disponível | Open core · partes para organizações em planejamento | Permissiva · MIT ou Apache-2.0 | Em planejamento: Reyin Cloud, apenas funções que interessam a organizações | Em planejamento: apenas o que é exclusivo do Reyin Cloud | Em planejamento. A versão gratuita não coleta nada. Reyin Cloud: compradores e medições de uso, cada um explicado em público | 2026-12-03 |
+| Giano | Uma chave de segurança em hardware | Fernando Mazzilli (o fundador); projeto fundador | Em desenvolvimento. Uma primeira versão alfa está prevista para dezembro de 2026; o código é publicado com ela | Open core · partes para organizações em planejamento | Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0 | Kits de desenvolvimento, chaves pré-montadas, serviços e ferramentas de implantação para organizações, ferramentas para revendedores | Em planejamento: apenas ferramentas para organizações. Nenhum firmware do próprio projeto é fechado. O código que o fabricante de um chip grava no chip não conta | A versão gratuita não coleta nada. Venda de kits: apenas estatísticas anônimas de compra | 2026-12-03 |
+| GianOS | Uma plataforma de firmware para dispositivos pequenos | Fernando Mazzilli (o fundador); projeto fundador | Em desenvolvimento. Uma primeira versão alfa está prevista para dezembro de 2026; o código é publicado com ela | Código aberto | Permissiva · MIT ou Apache-2.0 | Não | Não. O código que o fabricante de um chip grava no chip não conta | Não | 2026-12-03 |
+
+Todo projeto membro promete uma versão gratuita, completa para indivíduos, com o código-fonte publicado. A tabela mostra o que difere entre os projetos. O cartão de cada projeto traz os detalhes. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 
 Um projeto marcado como "troca de dono em andamento" está esperando que o novo dono confirme a lista de requisitos.
 

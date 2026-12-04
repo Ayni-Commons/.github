@@ -13,7 +13,7 @@ Este arquivo diz quais licenças os projetos membros usam e como você pode cont
    - **Permissiva**, como MIT ou Apache-2.0. Preferimos essas para bibliotecas reutilizáveis, porque outros projetos conseguem aproveitá-las com mais facilidade.
    - **Copyleft**, como a GNU GPL, a LGPL ou a AGPL. As versões modificadas que forem compartilhadas continuam sob a mesma licença. A AGPL também considera compartilhamento oferecer o programa pela rede.
    - **Não comercial**, como a PolyForm Noncommercial para software, ou a Creative Commons BY-NC-SA para documentos. Qualquer pessoa pode usar, estudar, modificar e compartilhar o trabalho, mas não pode vendê-lo nem usá-lo comercialmente sem a concordância do dono.
-3. **Diga qual tipo.** Uma licença permissiva ou copyleft é uma licença aberta, o que as pessoas costumam chamar de código aberto. Uma licença não comercial não é: a Definição de Código Aberto (Open Source Definition), publicada pela Open Source Initiative, não permite limites ao uso comercial. Por isso, um projeto com licença não comercial diz "código-fonte publicado, licença não comercial" no seu cartão, e não chama o produto de "código aberto".
+3. **Diga qual tipo.** Uma licença permissiva ou copyleft é uma licença aberta, o que as pessoas costumam chamar de código aberto. Uma licença não comercial não é: a Definição de Código Aberto (Open Source Definition), publicada pela Open Source Initiative, não permite limites ao uso comercial. Por isso, um projeto com licença não comercial diz "Código-fonte publicado, não comercial" no seu cartão, e não chama o produto de "código aberto". O cartão indica um de três tipos de abertura. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 4. **Hardware, documentos e dados** seguem os mesmos três tipos. Exemplos: CERN-OHL-P (permissiva) ou CERN-OHL-S e CERN-OHL-W (copyleft) para hardware, e Creative Commons BY ou BY-SA para documentos.
 5. Cada projeto diz no seu README qual licença cobre qual parte.
 6. Um projeto pode acrescentar regras, mas nunca regras que tirem o que a licença dá.
@@ -37,7 +37,7 @@ Este arquivo diz quais licenças os projetos membros usam e como você pode cont
 6. Abra um pull request: uma mensagem que pede ao projeto que incorpore a sua mudança.
 7. Um mantenedor responde.
 
-O sign-off acrescenta uma linha ao seu commit: `Signed-off-by: Seu Nome <seu e-mail>`. Ela quer dizer: "Eu escrevi isto, ou tenho o direito de compartilhar sob a licença deste projeto." Use o nome e o e-mail das suas configurações do Git. A linha é pública e fica no histórico do projeto. Na dúvida, pergunte ao projeto. Esqueceu? Rode `git commit --amend -s` para o último commit. O sign-off é exigido a partir do dia em que um projeto entra, e não para o histórico anterior.
+O sign-off acrescenta uma linha ao seu commit: `Signed-off-by: Seu Nome <seu e-mail>`. Ela quer dizer: "Eu escrevi isto, ou tenho o direito de compartilhar sob a licença deste projeto." Use o nome e o e-mail das suas configurações do Git. Um nome pelo qual você é conhecido e um endereço no-reply, como o que o GitHub oferece, servem. A linha é pública e fica no histórico do projeto. Na dúvida, pergunte ao projeto. Esqueceu? Rode `git commit --amend -s` para o último commit. O sign-off é exigido a partir do dia em que um projeto entra, e não para o histórico anterior.
 
 Errar é normal, e quem revisa explica. Uma resposta pode levar dias ou semanas, e não tem problema perguntar de novo.
 
@@ -77,6 +77,8 @@ Um projeto membro só pode ter uma parte fechada em três casos:
 1. Uma peça feita por outra pessoa, sem substituto aberto. Exemplos: o firmware do fabricante de um chip, uma fonte tipográfica.
 2. Uma função de uma edição paga que interessa apenas a organizações. Veja [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 3. O código privado de um serviço hospedado pago, como a cobrança.
+
+O código que o fabricante de um chip grava no próprio chip, que o projeto não distribui e não pode substituir, não conta como parte fechada. O cartão do projeto diz isso.
 
 A versão gratuita nunca precisa de uma parte fechada. Código de que a versão gratuita precisa nunca é fechado. Cada parte fechada:
 

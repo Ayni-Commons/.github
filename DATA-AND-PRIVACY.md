@@ -67,7 +67,7 @@ Refusing consent never blocks an essential service. A person who refuses can sti
 4. Export and deletion are free of charge.
 5. When a project leaves the Collective or ends a service, users get 90 days of notice and a way to export and delete. See [Projects](PROJECTS.md), Leaving.
 6. Promises already made about data a project holds stay with that data.
-7. A buyer is an outside party. If the project, or the company that holds the data, changes hands, the data does not move to the new owner unless the consent rules in section 3 are met. Users are told before, and can export and delete first.
+7. A buyer is an outside party. If the project, or the company that holds the data, changes hands, the data does not move to the new owner unless the consent rules in section 3 are met. The change is announced in public before it happens, and always before any personal data moves. Users are told before, and can export and delete first.
 
 ## 6. Before a data-collecting service starts
 

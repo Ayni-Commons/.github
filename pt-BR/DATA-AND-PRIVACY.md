@@ -68,7 +68,7 @@ Recusar o consentimento nunca bloqueia um serviço essencial. Quem recusa contin
 4. Exportação e exclusão são gratuitas.
 5. Quando um projeto deixa o Coletivo ou encerra um serviço, os usuários recebem aviso com 90 dias de antecedência e um jeito de exportar e excluir. Veja [Projetos](PROJECTS.md), Saída.
 6. As promessas já feitas sobre os dados que um projeto guarda ficam com esses dados.
-7. Um comprador é uma parte externa. Se o projeto, ou a empresa que guarda os dados, mudar de mãos, os dados não passam ao novo dono a menos que as regras de consentimento da seção 3 sejam cumpridas. Os usuários são avisados antes e podem exportar e excluir primeiro.
+7. Um comprador é uma parte externa. Se o projeto, ou a empresa que guarda os dados, mudar de mãos, os dados não passam ao novo dono a menos que as regras de consentimento da seção 3 sejam cumpridas. A mudança é anunciada em público antes de acontecer, e sempre antes que qualquer dado pessoal mude de mãos. Os usuários são avisados antes e podem exportar e excluir primeiro.
 
 ## 6. Antes de um serviço que coleta dados começar
 

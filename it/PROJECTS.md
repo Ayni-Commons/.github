@@ -26,7 +26,7 @@ Per inviare una modifica a un progetto non ti serve niente di tutto questo. Vedi
 1. Chiunque può proporre un progetto, o suggerire che ne entri uno. La proposta indica il titolare del progetto: la persona o il gruppo di manutentori che lo guida. Un progetto non entra senza l'accordo del suo titolare. I primi progetti sono Reyin, Giano e GianOS; vedi ogni repository per la sua licenza e i suoi piani.
 2. Apri una issue nel repository `.github` dell'organizzazione, usando il modello della sezione 6.
 3. La proposta resta aperta ai commenti pubblici per 14 giorni. Se il progetto gestisce un servizio che raccoglie dati personali, metti la sua nota sui dati nella proposta. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Prima che parta un servizio che raccoglie dati.
-4. Poi il fondatore decide, in pubblico, con le motivazioni, entro 14 giorni dalla chiusura dei commenti. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni. Prima di inserire il progetto nell'elenco, il fondatore legge ogni voce della lista di controllo e il suo link; non è un test né una verifica del prodotto. Un rifiuto indica la voce della lista di controllo o la promessa in questione. Un progetto che rispetta la lista di controllo viene ammesso. La sola visibilità non è un motivo per ammettere un progetto; rispettare la lista di controllo sì.
+4. Poi il fondatore decide, in pubblico, con le motivazioni, entro 14 giorni dalla chiusura dei commenti. Se il fondatore non rispetta questo termine, pubblica il motivo e una nuova data nella stessa issue. Vedi [Governance](GOVERNANCE.md), Come si prendono le decisioni. Prima di inserire il progetto nell'elenco, il fondatore legge ogni voce della lista di controllo e il suo link; non è un test né una verifica del prodotto. Un rifiuto indica la voce della lista di controllo o la promessa in questione. Un progetto che rispetta la lista di controllo viene ammesso. La sola visibilità non è un motivo per ammettere un progetto; rispettare la lista di controllo sì.
 5. I progetti del fondatore sono progetti fondatori. Sono progetti membri come tutti gli altri: stessa lista di controllo, stessa prova pratica, stessi avvisi. L'elenco dichiara l'interesse del fondatore. Vedi [Governance](GOVERNANCE.md), Interessi.
 6. Fare concorrenza a un progetto del fondatore, o alla sua edizione o al suo servizio a pagamento, non è mai un motivo per rifiutare, avvisare o rimuovere un progetto. Dove un progetto fa concorrenza, il fondatore lo dice nella decisione.
 7. Un progetto può entrare senza spostare il suo repository. Resta nell'account del suo titolare e il Collettivo lo elenca tramite un link. Un progetto che non vuole dipendere dal fondatore entra così. Se un progetto si sposta nell'organizzazione, il suo titolare ne mantiene l'accesso da amministratore.
@@ -48,18 +48,67 @@ Un progetto membro rispetta tutte queste voci. **Le voci 1, 3, 4, 5, 7, 8 e 9 so
 
 ### La scheda del progetto
 
-Il README di un progetto membro ha una sezione chiamata «Ayni Commons». Inizia con una breve scheda che anche una persona non tecnica può leggere. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte; un terzo spostamento è un problema nel senso della sezione 4. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
+Ogni progetto membro ha una scheda: una breve dichiarazione che anche una persona non tecnica può leggere. La scheda completa si trova in un file chiamato `AYNI-COMMONS.md`, in cima al repository. Sotto ci sono le nove voci della lista di controllo, ciascuna con un link, come prova a sostegno della scheda. Il README ha una sezione chiamata «Ayni Commons» con la scheda in breve, in un paragrafo che rimanda alla scheda completa. Per un «non ancora» la voce dice cosa manca ed entro quando. Spostare quella data, in pubblico, non è di per sé una violazione, ma una data si può spostare al massimo due volte; un terzo spostamento è un problema nel senso della sezione 4. Una lacuna senza data e senza piano è un problema nel senso della sezione 4.
 
 ```
-Scheda Ayni Commons: <nome del progetto>
-Titolare: <chi possiede questo progetto>
-Versione base gratuita: sì. Licenza: <nomi>, <open source (permissiva) / open source (copyleft) / sorgente pubblicato, non commerciale>
-Costo: versione gratuita, più <edizione o servizio a pagamento, oppure niente>
-Funzioni solo a pagamento: <elenco, oppure nessuna>
-Parti chiuse: <"nessuna", oppure cosa resta chiuso e perché>
-Dati personali: <"non raccoglie nulla", oppure un link alla nota sui dati>
-Dispositivo: <"no", oppure un link a cosa fa questo dispositivo e cosa non fa mai>
-Segnala un problema: <dove; e dove per i problemi di sicurezza>
+**Scheda Ayni Commons: <nome del progetto>.** <Che cos'è, in una frase.> Membro da <data>.
+
+- **Titolare:** <chi possiede questo progetto>
+- **Stato:** <In sviluppo / Versione di prova / Disponibile>. <Una frase.>
+- **Apertura:** <Open source / Open core / Sorgente pubblicato, non commerciale>. <Una frase.>
+- **Licenza:** <tipo · identificativo>. <Quale parte copre ciascuna licenza.>
+- **Versione gratuita:** <cosa contiene>
+- **Parti a pagamento:** <Sì / In programma / No>. <Cosa si vende.>
+- **Solo nella versione a pagamento:** <ogni funzione per nome, oppure «Niente.»>
+- **Parti chiuse:** <Sì / In programma / No>. <Cosa è chiuso, chi l'ha fatto e perché.>
+- **Raccoglie i tuoi dati:** <Sì / In programma / No>. <Quando e cosa, con un link alla nota sui dati.>
+- **Dispositivo o programma:** <Un dispositivo / Un programma>. <Per un dispositivo, un link a cosa fa e cosa non fa mai.>
+- **Come contribuire:** <Come proporre una modifica; eventuali accordi; eventuale licenza commerciale.>
+- **Segnala un problema:** <Dove; e dove per i problemi di sicurezza.>
+
+Ogni progetto membro promette una versione gratuita, completa per le persone, con il sorgente pubblicato. Questa scheda mostra in che cosa differiscono i progetti.
+
+Questa scheda è una promessa pubblica del progetto stesso. Non è un certificato: Ayni Commons non testa né verifica i progetti. Un progetto è membro solo finché è nell'elenco dei progetti membri. [Controlla l'elenco dei progetti membri](<link>).
+```
+
+Il paragrafo nel README:
+
+```
+**Progetto membro di Ayni Commons.** Stato: <stato>. Titolare: <titolare>.
+Apertura: <tipo>. Licenza: <tipo · identificativo>.
+Parti a pagamento: <sì / in programma / no> · Parti chiuse: <sì / in programma / no> · Raccoglie i tuoi dati: <sì / in programma / no>.
+[Leggi la scheda completa](AYNI-COMMONS.md). Promessa pubblica del progetto stesso, non un certificato.
+```
+
+**Apertura.** È di uno di tre tipi. Vale il primo che è vero:
+
+1. Il sorgente della versione gratuita (il programma, o i file di progettazione di un dispositivo) ha una licenza non commerciale, in tutto o in parte: **Sorgente pubblicato, non commerciale**, in breve «Solo uso non commerciale». Il sorgente è pubblicato. Chiunque può usarlo, studiarlo, modificarlo e condividerlo, ma non venderlo né usarlo commercialmente senza l'accordo del titolare. Non è open source.
+2. Il progetto ha, o ha annunciato, una parte chiusa propria, o una funzione a pagamento che serve solo alle organizzazioni: **Open core**. La versione per le persone è open source e completa. Alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse. Se sono tutte solo annunciate, la scheda dice «Open core · parti per le organizzazioni in programma».
+3. Altrimenti: **Open source**. Tutto ciò che il progetto realizza è pubblicato con licenze aperte: open source per il software, hardware aperto per un dispositivo. Nulla di suo è chiuso.
+
+Una parte chiusa fatta da altri, un servizio a pagamento che si limita a far funzionare la versione gratuita e una licenza commerciale venduta accanto a quella del progetto non cambiano il tipo. Le righe della scheda li mostrano.
+
+**Parole di risposta.** Parti a pagamento, Parti chiuse e Raccoglie i tuoi dati iniziano con una di tre parole:
+
+- **Sì**: esiste oggi.
+- **In programma**: oggi non esiste, e il progetto l'ha annunciato.
+- **No**: non esiste, e non è annunciato niente del genere.
+
+Ciò che è annunciato è «in programma», mai «no». Quando valgono sia «sì» sia «in programma», la parola è «sì», e la frase li nomina entrambi.
+
+**Licenza.** Una riga: il tipo di licenza in una parola, poi il nome della licenza con la sua versione. Esempi: «Permissiva · MIT o Apache-2.0», «Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0». Una licenza commerciale venduta accanto è indicata alla fine: «; anche una licenza commerciale».
+
+**Codice dentro un chip.** Il codice che il produttore di un chip inserisce nel chip stesso non conta come parte chiusa. La riga Parti chiuse lo dice. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
+
+**Forme più brevi.** Una forma più breve della scheda, come il paragrafo nel README, mantiene il titolare, il tipo di apertura, la riga della licenza, le tre parole di risposta e la riga sulla promessa pubblica. Rimanda alla scheda completa e non dice mai nulla che la scheda completa non dica.
+
+Un esempio inventato del paragrafo, per Vereda, un'app per camminate:
+
+```
+**Progetto membro di Ayni Commons.** Stato: disponibile. Titolare: Vereda, un'azienda di cinque persone.
+Apertura: sorgente pubblicato, non commerciale. Licenza: Non commerciale · PolyForm-Noncommercial-1.0.0; anche una licenza commerciale.
+Parti a pagamento: sì · Parti chiuse: sì · Raccoglie i tuoi dati: sì.
+[Leggi la scheda completa](AYNI-COMMONS.md). Promessa pubblica del progetto stesso, non un certificato.
 ```
 
 Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4. Un progetto membro può mostrare il logo di Ayni Commons accanto alla sua scheda, con un link alla sua riga in [Canali ufficiali](OFFICIAL.md), Progetti membri. Il logo dice solo che il progetto è in quell'elenco, e viene tolto quando il progetto lascia l'elenco.
@@ -88,7 +137,7 @@ Chiunque può far notare che un progetto non rispetta la lista di controllo. Chi
 
 **Danno urgente agli utenti.** Il fondatore può togliere subito il progetto dall'elenco dei progetti membri e spiegare in pubblico perché. Esempi: dati personali venduti o divulgati, un aggiornamento che impedisce agli utenti di accedere, un prodotto venduto come progetto membro che non è il progetto che era entrato. Il fondatore indica il danno e chi è a rischio. La rimozione dura al massimo 30 giorni. Entro quel termine il fondatore pubblica l'avviso ordinario o rimette il progetto nell'elenco. Non tocca mai il repository, il suo accesso o il suo contenuto.
 
-**Cambio di titolare.** Un cambio di titolare del progetto, compresa la vendita dell'azienda che lo possiede, viene annunciato in pubblico prima che avvenga. Il nuovo titolare conferma la lista di controllo in pubblico entro 30 giorni. Fino ad allora l'elenco segna il progetto come «cambio di titolare in corso». Per i dati, l'acquirente conta come soggetto esterno. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
+**Cambio di titolare.** Un cambio di titolare del progetto, compresa la vendita dell'azienda che lo possiede, viene annunciato in pubblico prima che avvenga, e sempre prima che qualsiasi dato personale passi di mano. Il nuovo titolare conferma la lista di controllo in pubblico entro 30 giorni. Fino ad allora l'elenco segna il progetto come «cambio di titolare in corso». Per i dati, l'acquirente conta come soggetto esterno. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), I tuoi dati: esportazione e cancellazione.
 
 I contrappesi al potere del fondatore sono: l'avviso è pubblico, le motivazioni sono pubbliche, e il progetto può andarsene con il suo codice e il suo nome. Vedi [Governance](GOVERNANCE.md), Il fondatore come custode. Come si possa fare ricorso contro una decisione è ancora aperto. Se il problema è in un progetto del fondatore, l'avviso lo dice e il fondatore chiede commenti pubblici prima di agire. Una prova pratica non superata resta valida finché il problema non è risolto. [Domande aperte](OPEN-QUESTIONS.md) elenca ciò che è ancora aperto.
 
@@ -115,8 +164,10 @@ Copia questo in una nuova issue. Bastano risposte brevi.
 Nome del progetto:
 Cosa fa (3 righe):
 Cosa non fa mai:
-La scheda (sezione 2), compilata come bozza: titolare, licenza, costo, parti
-chiuse, dati personali, dispositivo, dove segnalare un problema.
+La scheda (sezione 2), compilata come bozza: che cos'è, titolare, stato,
+apertura, licenza, versione gratuita, parti a pagamento, solo nella versione
+a pagamento, parti chiuse, raccoglie i tuoi dati, dispositivo o programma,
+come contribuire, dove segnalare un problema.
 Link al repository. Resterà dov'è o si sposterà nell'organizzazione?
 Eventuali interessi personali che il fondatore o altri dovrebbero conoscere:
 Lista di controllo (sezione 2): spunta ogni voce, oppure di' cosa manca ed entro quando.

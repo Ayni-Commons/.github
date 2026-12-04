@@ -6,13 +6,14 @@ Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../
 
 Estas são as palavras que usamos de um jeito especial e as palavras técnicas que quem chega pode não conhecer. Cada uma tem um único sentido, aqui. Estão em ordem alfabética.
 
+- **Abertura**: o que o cartão do projeto diz sobre o quanto um projeto é aberto. Há três tipos: "Código aberto" (tudo o que o projeto faz é aberto), "Open core" (aberto para indivíduos; algumas partes pagas ou fechadas) e "Código-fonte publicado, não comercial" (código-fonte publicado; sem uso comercial). Uma licença não comercial nunca é chamada de código aberto. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Ajudante**: um fornecedor externo que lida com dados pessoais apenas para o projeto, por instrução dele, e nunca para os próprios fins. Sentido exato: [Dados e privacidade](DATA-AND-PRIVACY.md), Quatro palavras.
 - **Alfa**: uma primeira versão de teste, para quem gosta de experimentar coisas novas.
 - **Apoiador**: uma pessoa ou grupo que ajuda o Coletivo com trabalho, com materiais e equipamentos, ou pagando diretamente uma das suas contas. Doar ao dono de um projeto não faz de você um apoiador do Coletivo.
 - **Aviso a um projeto**: uma mensagem pública e por escrito do fundador a um projeto que não cumpre uma regra. Ela cita o item da lista de requisitos ou a promessa em questão. Veja [Projetos](PROJECTS.md), Quando há um problema.
 - **Ayni**: uma prática andina de reciprocidade. A ajuda recebida é devolvida quando outras pessoas precisam.
 - **Ayni Commons, o Coletivo**: uma casa para software e hardware abertos, e uma comunidade de quem os cria e os usa. É formado pelo fundador, pelos projetos membros e pelas pessoas que participam dos seus canais oficiais. Usar ou fazer um fork destes documentos não torna ninguém parte dele.
-- **Cartão do projeto**: o cartão curto no README de um projeto membro. Ele diz quem é o dono do projeto, a licença, quanto custa, o que continua fechado, quais dados são coletados, se o projeto faz um dispositivo e onde relatar um problema. Veja [Projetos](PROJECTS.md), A lista de requisitos.
+- **Cartão do projeto**: o cartão curto de um projeto membro, completo no seu repositório e resumido no seu README. Ele diz o que é o projeto, quem é o dono, o seu estado, de que maneira ele é aberto, a licença, o que é pago, o que continua fechado, quais dados são coletados, se é um dispositivo ou um programa, como contribuir e onde relatar um problema. Veja [Projetos](PROJECTS.md), O cartão do projeto.
 - **Cidadão global**: uma pessoa que participa de um mundo compartilhado, além das fronteiras de um país.
 - **Código-fonte**: as instruções a partir das quais um produto é feito. Para software, o texto do programa. Para hardware, os arquivos de design.
 - **Commit**: uma mudança salva nos arquivos de um projeto, com uma nota curta sobre o que mudou.
@@ -32,14 +33,14 @@ Estas são as palavras que usamos de um jeito especial e as palavras técnicas q
 - **Guardião**: a pessoa que cuida da organização e decide quando a discussão não resolve um assunto. Hoje, é o fundador.
 - **Incubação**: a fase de quem está só começando, antes de o trabalho estar pronto.
 - **Issue**: uma nota pública em um repositório. Pode ser uma pergunta, um problema ou uma proposta.
-- **Licença aberta**: uma licença permissiva ou copyleft, o que as pessoas costumam chamar de código aberto. Uma licença não comercial é aceita, mas não é uma licença aberta. Veja Licença aceita.
+- **Licença aberta**: uma licença permissiva ou copyleft, o que as pessoas costumam chamar de código aberto. Uma licença não comercial é aceita, mas não é uma licença aberta. Veja Licença aceita. Fora deste verbete, "aberto" sozinho, como em "software e hardware abertos" ou "O que é aberto continua aberto", quer dizer que o código-fonte é publicado sob uma licença aceita.
 - **Licença aceita**: uma licença que deixa qualquer pessoa estudar, modificar, fazer e compartilhar o trabalho. Três tipos são aceitos: permissiva, copyleft e não comercial. Um projeto diz qual tipo usa, e identifica como tal uma licença não comercial. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
 - **Lista de requisitos**: os nove itens de Projetos que todo projeto membro cumpre. Não são as nove promessas; mostram como um projeto as cumpre. Veja [Projetos](PROJECTS.md), A lista de requisitos.
 - **Mantenedor**: uma pessoa que decide se uma mudança é aceita em um projeto membro e que pode publicar as versões lançadas dele. Cada projeto nomeia os seus mantenedores. Para a contagem na governança, veja [Governança](GOVERNANCE.md), Mudar estes documentos.
 - **Membro**: forma abreviada de "projeto membro". As pessoas participam sem se tornar membros.
 - **Merge**: incorporar a um projeto uma mudança proposta. Quem faz isso é um mantenedor.
 - **Nota de dados**: uma página pública e curta que diz quais dados pessoais um projeto coleta, por quê, por quanto tempo e quem ajuda a processá-los. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), A nota de dados.
-- **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos.
+- **Open core**: uma versão gratuita e aberta mais funções pagas por cima. Aqui, a versão gratuita precisa ser completa para indivíduos. No cartão do projeto, é um dos três tipos de abertura: algumas partes do próprio projeto são, ou serão, pagas ou fechadas. Veja Abertura.
 - **Opt-in**: algo que fica desligado até que você escolha ligá-lo.
 - **Parte fechada**: uma peça de um produto cujo código-fonte não é publicado. Só três tipos são permitidos, cada um com um rótulo. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
 - **Projeto fundador**: um projeto membro que pertence ao fundador ou é controlado por ele. Ele cumpre todas as regras de um projeto membro, e o interesse do fundador é listado ao lado dele.

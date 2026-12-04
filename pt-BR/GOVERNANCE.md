@@ -20,7 +20,11 @@ Estamos só começando. Conforme a comunidade crescer, as decisões serão compa
 
 ## 2. O fundador como guardião
 
-O fundador, Fernando Mazzilli, é o guardião. O guardião:
+O fundador, Fernando Mazzilli, é o guardião.
+
+Escolhemos o nome ayni, que vem da prática andina de retribuir a ajuda quando outras pessoas precisam. Ele descreve a comunidade que queremos ser. Usamos a palavra com gratidão, dizemos de onde ela vem sempre que contamos essa história e aceitamos de bom grado a orientação de comunidades andinas sobre como honrar melhor essa prática.
+
+O guardião:
 
 - mantém a organização funcionando;
 - admite projetos (veja [Projetos](PROJECTS.md), Entrada);
@@ -98,7 +102,7 @@ A próxima governança é escrita quando duas coisas forem verdade. Cinco manten
 
 Eles vão tratar de um conselho e de como o guardião pode ser substituído. Qualquer governança que vier depois mantém as promessas do Contrato Social, a menos que a mudança siga a seção 4. Até lá, este arquivo vale.
 
-Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto.
+Uma vez por ano, em dezembro, o fundador publica um breve balanço do ano. Ele diz o que mudou, quantos mantenedores são contabilizados e o que ainda está em aberto. O primeiro sai em dezembro de 2027.
 
 Nada aqui é uma estrutura final. É um primeiro esboço.
 

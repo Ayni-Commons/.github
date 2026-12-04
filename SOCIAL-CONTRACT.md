@@ -9,7 +9,7 @@ Welcome. Read this before the other documents. It takes about five minutes. Othe
 
 Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. We welcome people from every country and culture.
 
-A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. If it stops keeping them, it comes off the list. The card is a short section in the project's README. It shows who owns the project, what it costs, what is paid-only, what stays closed and what data it collects.
+A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. If it stops keeping them, it comes off the list. The card is a short page in the project's repository, and the project's README gives it in brief. It shows who owns the project, in which way it is open, what it costs, what is paid-only, what stays closed and what data it collects.
 
 To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim that a project is a member, so the list is what counts.
 

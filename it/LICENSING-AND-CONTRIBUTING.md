@@ -13,7 +13,7 @@ Questo file dice quali licenze usano i progetti membri e come puoi contribuire. 
    - **Permissiva**, come MIT o Apache-2.0. Le preferiamo per le librerie riutilizzabili, perché altri progetti le possono riutilizzare più facilmente.
    - **Copyleft**, come GNU GPL, LGPL o AGPL. Le versioni modificate che vengono condivise restano con la stessa licenza. L'AGPL considera condivisione anche l'offerta del programma attraverso la rete.
    - **Non commerciale**, come PolyForm Noncommercial per il software, o Creative Commons BY-NC-SA per i documenti. Chiunque può usare, studiare, modificare e condividere il lavoro, ma non venderlo né usarlo commercialmente senza l'accordo del titolare.
-3. **Di' quale tipo.** Una licenza permissiva o copyleft è una licenza aperta, ciò che di solito si chiama open source. Una licenza non commerciale no: la Open Source Definition, pubblicata dalla Open Source Initiative, non ammette limiti all'uso commerciale. Quindi un progetto con una licenza non commerciale scrive sulla sua scheda «sorgente pubblicato, licenza non commerciale», e non chiama il prodotto «open source».
+3. **Di' quale tipo.** Una licenza permissiva o copyleft è una licenza aperta, ciò che di solito si chiama open source. Una licenza non commerciale no: la Open Source Definition, pubblicata dalla Open Source Initiative, non ammette limiti all'uso commerciale. Quindi un progetto con una licenza non commerciale scrive sulla sua scheda «Sorgente pubblicato, non commerciale», e non chiama il prodotto «open source». La scheda indica uno di tre tipi di apertura. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
 4. **Hardware, documenti e dati** seguono gli stessi tre tipi. Esempi: CERN-OHL-P (permissiva) o CERN-OHL-S e CERN-OHL-W (copyleft) per l'hardware, e Creative Commons BY o BY-SA per i documenti.
 5. Ogni progetto dice nel suo README quale licenza copre quale parte.
 6. Un progetto può aggiungere regole, ma mai regole che tolgano ciò che la licenza concede.
@@ -37,7 +37,7 @@ Questo file dice quali licenze usano i progetti membri e come puoi contribuire. 
 6. Apri una pull request: un messaggio che chiede al progetto di aggiungere la tua modifica.
 7. Un manutentore ti risponde.
 
-Il sign-off aggiunge una riga al tuo commit: `Signed-off-by: Il Tuo Nome <la tua e-mail>`. Significa: «L'ho scritto io, oppure ho il diritto di condividerlo con la licenza di questo progetto». Usa il nome e l'e-mail che hai nelle impostazioni di Git. La riga è pubblica e resta nella cronologia del progetto. Chiedi al progetto se hai dubbi. Te lo sei dimenticato? Esegui `git commit --amend -s` per l'ultimo commit. Viene richiesto dal giorno in cui un progetto entra, non per la sua storia precedente.
+Il sign-off aggiunge una riga al tuo commit: `Signed-off-by: Il Tuo Nome <la tua e-mail>`. Significa: «L'ho scritto io, oppure ho il diritto di condividerlo con la licenza di questo progetto». Usa il nome e l'e-mail che hai nelle impostazioni di Git. Vanno bene anche un nome con cui sei conosciuto e un indirizzo no-reply, come quello che ti dà GitHub. La riga è pubblica e resta nella cronologia del progetto. Chiedi al progetto se hai dubbi. Te lo sei dimenticato? Esegui `git commit --amend -s` per l'ultimo commit. Viene richiesto dal giorno in cui un progetto entra, non per la sua storia precedente.
 
 Gli errori sono normali, e i revisori spiegano. Una risposta può richiedere giorni o settimane, e chiedere di nuovo va benissimo.
 
@@ -77,6 +77,8 @@ Un progetto membro può avere una parte chiusa solo in tre casi:
 1. Un pezzo fatto da qualcun altro, senza un sostituto aperto. Esempi: il firmware del produttore di un chip, un carattere tipografico.
 2. Una funzione di un'edizione a pagamento che interessa soltanto alle organizzazioni. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 3. Il codice privato di un servizio online a pagamento, come la fatturazione.
+
+Il codice che il produttore di un chip inserisce nel chip stesso, che il progetto non distribuisce e non può sostituire, non conta come parte chiusa. La scheda del progetto lo dice.
 
 La versione gratuita non ha mai bisogno di una parte chiusa. Il codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
 

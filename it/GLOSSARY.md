@@ -7,6 +7,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi arriva potrebbe non conoscere. Ognuna ha qui un solo significato. Sono in ordine alfabetico.
 
 - **Alpha**: una prima versione di prova, per chi ama provare cose nuove.
+- **Apertura**: ciò che la scheda del progetto dice su quanto è aperto un progetto. Ci sono tre tipi: «Open source» (tutto ciò che il progetto realizza è aperto), «Open core» (aperto per le persone; alcune parti a pagamento o chiuse) e «Sorgente pubblicato, non commerciale» (sorgente pubblicato; nessun uso commerciale). Una licenza non commerciale non si chiama mai open source. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
 - **Avviso a un progetto**: un messaggio pubblico e scritto del fondatore a un progetto che non rispetta una regola. Indica la voce della lista di controllo o la promessa in questione. Vedi [Progetti](PROJECTS.md), Quando c'è un problema.
 - **Ayni**: una pratica andina di reciprocità. L'aiuto ricevuto viene restituito quando gli altri ne hanno bisogno.
 - **Ayni Commons, il Collettivo**: una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Ne fanno parte il fondatore, i progetti membri e le persone che partecipano ai suoi canali ufficiali. Usare o fare un fork di questi documenti non fa di nessuno una parte del Collettivo.
@@ -29,13 +30,13 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Indebolire una promessa**: vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
 - **Issue**: una nota pubblica in un repository. Può essere una domanda, un problema o una proposta.
 - **Licenza accettata**: una licenza che permette a chiunque di studiare, modificare, realizzare e condividere il lavoro. Si accettano tre tipi: permissiva, copyleft e non commerciale. Un progetto dice quale tipo usa, e indica come tale una licenza non commerciale. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
-- **Licenza aperta**: una licenza permissiva o copyleft, ciò che di solito si chiama open source. Una licenza non commerciale è accettata, ma non è una licenza aperta. Vedi Licenza accettata.
+- **Licenza aperta**: una licenza permissiva o copyleft, ciò che di solito si chiama open source. Una licenza non commerciale è accettata, ma non è una licenza aperta. Vedi Licenza accettata. Fuori da questa voce, «aperto» da solo, come in «il software e l'hardware aperti» o «Ciò che è aperto resta aperto», vuol dire che il sorgente è pubblicato con una licenza accettata.
 - **Lista di controllo**: le nove voci di Progetti che ogni progetto membro rispetta. Non sono le nove promesse: mostrano come un progetto le mantiene. Vedi [Progetti](PROJECTS.md), La lista di controllo.
 - **Manutentore**: una persona che decide se una modifica viene accettata in un progetto membro, e che può pubblicarne i rilasci. Ogni progetto nomina i suoi manutentori. Per il conteggio nella governance, vedi [Governance](GOVERNANCE.md), Modificare questi documenti.
 - **Membro**: abbreviazione di «progetto membro». Le persone partecipano senza diventare membri.
 - **Merge**: l'integrazione in un progetto di una modifica proposta. La fa un manutentore.
 - **Nota sui dati**: una breve pagina pubblica che dice quali dati personali raccoglie un progetto, perché, per quanto tempo e chi aiuta a trattarli. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), La nota sui dati.
-- **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone.
+- **Open core**: una versione gratuita e aperta più funzioni a pagamento sopra. Qui la versione gratuita deve essere completa per le persone. Sulla scheda del progetto è uno dei tre tipi di apertura: alcune parti proprie del progetto sono, o saranno, a pagamento o chiuse. Vedi Apertura.
 - **Opt-in**: un'opzione che resta disattivata finché non scegli di attivarla.
 - **Parte chiusa**: un componente di un prodotto il cui sorgente non è pubblicato. Sono ammessi solo tre tipi, ciascuno con un'etichetta. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Parti chiuse.
 - **Progetto fondatore**: un progetto membro posseduto o controllato dal fondatore. Rispetta ogni regola di un progetto membro, e l'interesse del fondatore è elencato accanto.
@@ -43,7 +44,7 @@ Sono le parole che usiamo in un modo particolare, e le parole tecniche che chi a
 - **Pull request**: un messaggio che dice «per favore aggiungi la mia modifica al tuo progetto». Un manutentore la legge prima che venga aggiunta.
 - **README**: la prima pagina di un repository. Dice cos'è il progetto e da dove cominciare.
 - **Repository**: il posto dove si conservano i file di un progetto e la loro storia, per esempio su GitHub.
-- **Scheda del progetto**: la breve scheda nel README di un progetto membro. Dice chi possiede il progetto, la sua licenza, quanto costa, cosa resta chiuso, quali dati raccoglie, se produce un dispositivo e dove segnalare un problema. Vedi [Progetti](PROJECTS.md), La lista di controllo.
+- **Scheda del progetto**: la breve scheda di un progetto membro, completa nel suo repository e in breve nel suo README. Dice che cos'è il progetto, chi lo possiede, il suo stato, in che modo è aperto, la sua licenza, cosa è a pagamento, cosa resta chiuso, quali dati raccoglie, se è un dispositivo o un programma, come contribuire e dove segnalare un problema. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
 - **Servizi essenziali**: ciò che una persona deve poter fare per usare, capire, riparare, mettere in sicurezza o smettere di usare un prodotto. Comprendono sorgente e documentazione, download, aggiornamenti e avvisi di sicurezza, ed esportazione dei propri dati.
 - **Sign-off**: una riga aggiunta a un commit che dice che hai scritto tu la modifica, o che hai il diritto di condividerla con la licenza del progetto. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire.
 - **Sorgente**: le istruzioni da cui si costruisce un prodotto. Per il software, il testo del programma. Per l'hardware, i file di progettazione.

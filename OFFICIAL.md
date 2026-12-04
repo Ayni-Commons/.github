@@ -59,11 +59,13 @@ You do not need a GitHub account. Write to hello@ayni-cmns.org.
 
 This is the one public list of member projects. A project is a member while it is on this list, and only then. A project leaves the list by its own choice or by the steps in [Projects](PROJECTS.md), When there is a problem and Leaving. The founder keeps the list current, in public.
 
-| Project | Owner | Licence kind | Free basic version | Paid edition or service | Personal data | Since |
-|---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: the editor and the toolkit, always free. First public alpha available | Reyin Cloud, planned: only functions that matter to organisations | The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | Founding project |
-| Giano | Fernando Mazzilli (the founder) | Open source, copyleft (AGPL-3.0-or-later for firmware, CERN-OHL-S-2.0 for the 3D models) | Yes: all firmware and the 3D models. In development; alpha expected in December 2026 | Development kits, pre-assembled keys, services and deployment tools for organisations, tools for vendors | The free version collects nothing. Kit sales: anonymous purchase statistics only | Founding project |
-| GianOS | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: everything. In development; alpha expected in December 2026 | None | Collects nothing | Founding project |
+| Project | What it is | Owner | State | Openness | Licence | Paid parts | Closed parts | Collects your data | Since |
+|---|---|---|---|---|---|---|---|---|---|
+| Reyin | A toolkit and editor for designing and printing labels | Fernando Mazzilli (the founder); founding project | Test version: a first public alpha is available | Open core · parts for organisations planned | Permissive · MIT or Apache-2.0 | Planned: Reyin Cloud, only functions that matter to organisations | Planned: only what is exclusive to Reyin Cloud | Planned. The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | 2026-12-03 |
+| Giano | A hardware security key | Fernando Mazzilli (the founder); founding project | In development. A first alpha is expected in December 2026; the code is published with it | Open core · parts for organisations planned | Copyleft · AGPL-3.0-or-later and CERN-OHL-S-2.0 | Development kits, pre-assembled keys, services and deployment tools for organisations, tools for vendors | Planned: only tools for organisations. No firmware of the project's own is closed. Code that a chip's maker builds into the chip is not counted | The free version collects nothing. Kit sales: anonymous purchase statistics only | 2026-12-03 |
+| GianOS | A firmware platform for small devices | Fernando Mazzilli (the founder); founding project | In development. A first alpha is expected in December 2026; the code is published with it | Open source | Permissive · MIT or Apache-2.0 | No | No. Code that a chip's maker builds into the chip is not counted | No | 2026-12-03 |
+
+Every member project promises a free version that is complete for individuals, with its source published. The table shows what differs between projects. Each project's own card has the details. See [Projects](PROJECTS.md), The project card.
 
 A project marked "owner changing" is waiting for its new owner to confirm the checklist.
 

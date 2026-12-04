@@ -25,7 +25,7 @@ To send a change to a project you need none of this. See [Licensing and contribu
 1. Anyone can propose a project, or suggest that one join. The proposal names the project owner: the person or group of maintainers that leads the project. A project does not join without its owner's agreement. The first projects are Reyin, Giano and GianOS; see each repository for its licence and plans.
 2. Open an issue in the organisation's `.github` repository, using the template in section 6.
 3. The proposal stays open for public comment for 14 days. If the project runs a service that collects personal data, put its data note in the proposal. See [Data and privacy](DATA-AND-PRIVACY.md), Before a data-collecting service starts.
-4. The founder then decides, in public, with reasons, within 14 days after comments close. See [Governance](GOVERNANCE.md), How decisions are made. Before listing, the founder reads each checklist item and its link; this is not a test or an audit of the product. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted. Visibility alone is not a reason to admit a project; keeping the checklist is.
+4. The founder then decides, in public, with reasons, within 14 days after comments close. If the founder misses that limit, the founder posts the reason and a new date in the same issue. See [Governance](GOVERNANCE.md), How decisions are made. Before listing, the founder reads each checklist item and its link; this is not a test or an audit of the product. A refusal names the checklist item or promise concerned. A project that keeps the checklist is admitted. Visibility alone is not a reason to admit a project; keeping the checklist is.
 5. The founder's own projects are founding projects. They are member projects like any other: same checklist, same practical test, same notices. The list states the founder's interest. See [Governance](GOVERNANCE.md), Interests.
 6. Competing with a project of the founder, or with its paid edition or service, is never a reason to refuse, warn or remove a project. Where a project does compete, the founder says so in the decision.
 7. A project may join without moving its repository. It stays in its owner's account and the Collective lists it by link. A project that wants no dependence on the founder joins this way. If a project moves into the organisation, its project owner keeps administrator access to it.
@@ -47,18 +47,67 @@ A member project keeps to all of these. **Items 1, 3, 4, 5, 7, 8 and 9 are true 
 
 ### The project card
 
-The README of a member project has a section named "Ayni Commons". It starts with a short card that a person who is not technical can read. Under it come the nine checklist items, each with a link, as the evidence behind the card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself, but a date may move at most twice; a third move is a problem in the sense of section 4. A gap with no date and no plan is a problem in the sense of section 4.
+Every member project has a card: a short statement that a person who is not technical can read. The full card is in a file named `AYNI-COMMONS.md` at the top of the repository. Under it come the nine checklist items, each with a link, as the evidence behind the card. The README has a section named "Ayni Commons" with the card in brief, in one paragraph that links to the full card. For a "not yet" the item says what is missing and by when. Moving that date, in public, is not a breach by itself, but a date may move at most twice; a third move is a problem in the sense of section 4. A gap with no date and no plan is a problem in the sense of section 4.
 
 ```
-Ayni Commons card: <project name>
-Owner: <who owns this project>
-Free basic version: yes. Licence: <names>, <open source (permissive) / open source (copyleft) / source published, non-commercial>
-Cost: free version, plus <paid edition or service, or nothing>
-Paid-only functions: <list, or none>
-Closed: <"nothing", or what stays closed and why>
-Personal data: <"collects nothing", or a link to the data note>
-Device: <"no", or a link to what this device does and what it never does>
-Report a problem: <where; and where for security problems>
+**Ayni Commons card: <project name>.** <What it is, in one sentence.> Member since <date>.
+
+- **Owner:** <who owns this project>
+- **State:** <In development / Test version / Released>. <One sentence.>
+- **Openness:** <Open source / Open core / Source published, non-commercial>. <One sentence.>
+- **Licence:** <kind · identifier>. <Which part each licence covers.>
+- **Free version:** <what it holds>
+- **Paid parts:** <Yes / Planned / No>. <What is sold.>
+- **Only in the paid version:** <each function by name, or "Nothing.">
+- **Closed parts:** <Yes / Planned / No>. <What is closed, who made it and why.>
+- **Collects your data:** <Yes / Planned / No>. <When and what, with a link to the data note.>
+- **Device or software:** <A device / Software>. <For a device, a link to what it does and what it never does.>
+- **How to contribute:** <How to send a change; any agreement; any commercial licence.>
+- **Report a problem:** <Where; and where for security problems.>
+
+Every member project promises a free version that is complete for individuals, with its source published. This card shows what differs between projects.
+
+This card is the project's own public promise. It is not a certificate: Ayni Commons does not test or audit projects. A project is a member only while it is on the list of member projects. [Check the list of member projects](<link>).
+```
+
+The paragraph in the README:
+
+```
+**Member project of Ayni Commons.** State: <state>. Owner: <owner>.
+Openness: <kind>. Licence: <kind · identifier>.
+Paid parts: <yes / planned / no> · Closed parts: <yes / planned / no> · Collects your data: <yes / planned / no>.
+[Read the full card](AYNI-COMMONS.md). The project's own public promise, not a certificate.
+```
+
+**Openness.** It is one of three kinds. Take the first that is true:
+
+1. The source of the free version (the program, or a device's design files) is under a non-commercial licence, in whole or in part: **Source published, non-commercial**, or in short "Non-commercial use only". The source is published. Anyone may use, study, change and share it, but not sell it or use it commercially without the owner's agreement. This is not open source.
+2. The project has, or has announced, a closed part of its own, or a paid function that only organisations need: **Open core**. The version for individuals is open source and complete. Some parts of the project's own are, or will be, paid or closed. If all of these are only announced, the card says "Open core · parts for organisations planned".
+3. Otherwise: **Open source**. Everything the project makes is published under open licences: open source for the software, open hardware for a device. Nothing of its own is closed.
+
+A closed part made by someone else, a paid service that only runs the free version, and a commercial licence sold beside the project's licence do not change the kind. The lines of the card show them.
+
+**Answer words.** Paid parts, Closed parts and Collects your data start with one of three words:
+
+- **Yes**: it exists today.
+- **Planned**: it does not exist today, and the project has announced it.
+- **No**: it does not exist, and nothing of the kind is announced.
+
+What is announced is "planned", never "no". When "yes" and "planned" are both true, the word is "yes", and the sentence names both.
+
+**Licence.** One line: the kind of licence in one word, then the licence's name with its version. Examples: "Permissive · MIT or Apache-2.0", "Copyleft · AGPL-3.0-or-later and CERN-OHL-S-2.0". A commercial licence sold beside it is named at the end: "; also a commercial licence".
+
+**Code inside a chip.** Code that a chip's maker builds into the chip itself is not counted as a closed part. The Closed parts line says so. See [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Closed parts.
+
+**Shorter forms.** A shorter form of the card, such as the paragraph in the README, keeps the owner, the kind of openness, the licence line, the three answer words and the line about the public promise. It links to the full card, and never says anything the full card does not.
+
+An invented example of the paragraph, for Vereda, a walking app:
+
+```
+**Member project of Ayni Commons.** State: released. Owner: Vereda, a company of five people.
+Openness: source published, non-commercial. Licence: Non-commercial · PolyForm-Noncommercial-1.0.0; also a commercial licence.
+Paid parts: yes · Closed parts: yes · Collects your data: yes.
+[Read the full card](AYNI-COMMONS.md). The project's own public promise, not a certificate.
 ```
 
 A card says only what is true today. A card that is wrong is a problem in the sense of section 4. A member project may show the Ayni Commons logo beside its card, with a link to its line in [Official places](OFFICIAL.md), Member projects. The logo says only that the project is on that list, and it comes down when the project leaves the list.
@@ -87,7 +136,7 @@ Anyone can point out that a project does not keep the checklist. Anyone may also
 
 **Urgent harm to users.** The founder may take the project off the list of member projects at once, and explain why in public. Examples: personal data being sold or leaked, an update that locks users out, a product sold as a member project that is not the project that joined. The founder names the harm and who is at risk. The removal lasts at most 30 days. By then the founder posts the ordinary notice or puts the project back on the list. It never touches the repository, its access or its contents.
 
-**Change of owner.** A change of project owner, including a sale of the company that owns the project, is announced in public before it happens. The new owner confirms the checklist in public within 30 days. Until then the list marks the project "owner changing". For data, the buyer is an outside party. See [Data and privacy](DATA-AND-PRIVACY.md), Your data: export and deletion.
+**Change of owner.** A change of project owner, including a sale of the company that owns the project, is announced in public before it happens, and always before any personal data moves. The new owner confirms the checklist in public within 30 days. Until then the list marks the project "owner changing". For data, the buyer is an outside party. See [Data and privacy](DATA-AND-PRIVACY.md), Your data: export and deletion.
 
 The checks on the founder's power are: the notice is public, the reasons are public, and the project can leave with its code and name. See [Governance](GOVERNANCE.md), The founder as steward. How a decision can be appealed is still open. If the problem is in the founder's own project, the notice says so and the founder asks for public comment before acting. A failed practical test stands until it is fixed. [Open questions](OPEN-QUESTIONS.md) lists what is still open.
 
@@ -114,8 +163,10 @@ Copy this into a new issue. Short answers are fine.
 Project name:
 What it does (3 lines):
 What it never does:
-The card (section 2), filled in as a draft: owner, licence, cost, closed
-parts, personal data, device, where to report a problem.
+The card (section 2), filled in as a draft: what it is, owner, state,
+openness, licence, free version, paid parts, only in the paid version,
+closed parts, collects your data, device or software, how to contribute,
+where to report a problem.
 Repository link. Will it stay where it is, or move into the organisation?
 Any personal interest the founder or others should know about:
 Checklist (section 2): tick each item, or say what is missing and by when.

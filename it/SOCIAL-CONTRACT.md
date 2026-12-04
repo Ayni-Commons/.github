@@ -10,7 +10,7 @@ Ti diamo il benvenuto. Leggi questo documento prima degli altri: ci vogliono cir
 
 Ayni Commons è una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Diamo il benvenuto a persone di ogni paese e di ogni cultura.
 
-Un progetto presente nell'elenco dei progetti membri si è impegnato pubblicamente a rispettare le nove promesse qui sotto. Sulla sua scheda mostra come mantiene ciascuna. Se smette di mantenerle, viene tolto dall'elenco. La scheda è una breve sezione nel README del progetto. Mostra chi è il titolare del progetto, quanto costa, cosa è solo a pagamento, cosa resta chiuso e quali dati raccoglie.
+Un progetto presente nell'elenco dei progetti membri si è impegnato pubblicamente a rispettare le nove promesse qui sotto. Sulla sua scheda mostra come mantiene ciascuna. Se smette di mantenerle, viene tolto dall'elenco. La scheda è una breve pagina nel repository del progetto, e il README del progetto la riporta in breve. Mostra chi è il titolare del progetto, in che modo è aperto, quanto costa, cosa è solo a pagamento, cosa resta chiuso e quali dati raccoglie.
 
 Per controllare, cerca il progetto in [Canali ufficiali](OFFICIAL.md), Progetti membri. Chiunque può dire che un progetto è membro, quindi conta l'elenco.
 

@@ -12,7 +12,7 @@ This file says which licences member projects use, and how you can contribute. E
    - **Permissive**, such as MIT or Apache-2.0. We prefer these for reusable libraries, because other projects can build on them most easily.
    - **Copyleft**, such as the GNU GPL, LGPL or AGPL. Changed versions that are shared stay under the same licence. The AGPL also counts offering the program over a network as sharing.
    - **Non-commercial**, such as PolyForm Noncommercial for software, or Creative Commons BY-NC-SA for documents. Anyone may use, study, change and share the work, but not sell it or use it commercially without the owner's agreement.
-3. **Say which kind.** A permissive or copyleft licence is an open licence, what people usually call open source. A non-commercial licence is not: the Open Source Definition, published by the Open Source Initiative, does not allow limits on commercial use. So a project with a non-commercial licence says "source published, non-commercial licence" on its card, and does not call the product "open source".
+3. **Say which kind.** A permissive or copyleft licence is an open licence, what people usually call open source. A non-commercial licence is not: the Open Source Definition, published by the Open Source Initiative, does not allow limits on commercial use. So a project with a non-commercial licence says "Source published, non-commercial" on its card, and does not call the product "open source". The card names one of three kinds of openness. See [Projects](PROJECTS.md), The project card.
 4. **Hardware, documents and data** follow the same three kinds. Examples: CERN-OHL-P (permissive) or CERN-OHL-S and CERN-OHL-W (copyleft) for hardware, and Creative Commons BY or BY-SA for documents.
 5. Each project says in its README which licence covers which part.
 6. A project may add rules, but never rules that take away what the licence gives.
@@ -36,7 +36,7 @@ This file says which licences member projects use, and how you can contribute. E
 6. Open a pull request: a message that asks the project to add your change.
 7. A maintainer answers.
 
-The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
+The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. A name you are known by and a no-reply address, such as the one GitHub gives you, are fine. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
 
 Mistakes are normal, and reviewers explain. An answer can take days or weeks, and asking again is fine.
 
@@ -76,6 +76,8 @@ A member project may have a closed part in only three cases:
 1. A piece made by someone else, with no open replacement. Examples: a chip maker's firmware, a font.
 2. A function of a paid edition that matters just to organisations. See [Who owns what](OWNERSHIP.md), May a project earn money.
 3. The private code of a hosted paid service, such as billing.
+
+Code that a chip's maker builds into the chip itself, which the project does not ship and cannot replace, is not counted as a closed part. The project's card says so.
 
 The free version never needs a closed part. Code that the free version needs is never closed. Each closed part:
 

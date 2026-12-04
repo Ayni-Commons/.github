@@ -20,7 +20,11 @@ Abbiamo appena cominciato. Man mano che la comunità cresce, le decisioni sarann
 
 ## 2. Il fondatore come custode
 
-Il fondatore, Fernando Mazzilli, è il custode. Il custode:
+Il fondatore, Fernando Mazzilli, è il custode.
+
+Abbiamo scelto il nome ayni, che viene dalla pratica andina di ricambiare l'aiuto quando altri ne hanno bisogno. Descrive la comunità che vogliamo essere. Usiamo la parola con gratitudine, diciamo da dove viene ogni volta che raccontiamo questa storia e accogliamo volentieri i consigli delle comunità andine su come onorare meglio questa pratica.
+
+Il custode:
 
 - tiene in funzione l'organizzazione;
 - ammette i progetti (vedi [Progetti](PROJECTS.md), Entrare);
@@ -98,7 +102,7 @@ La prossima governance viene scritta quando sono vere due cose. Cinque manutento
 
 Si occuperanno di un consiglio e del modo in cui si può sostituire il custode. Qualunque governance venga dopo mantiene le promesse del Contratto sociale, a meno che una modifica non segua la sezione 4. Fino ad allora, questo file resta valido.
 
-Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto.
+Una volta all'anno, a dicembre, il fondatore pubblica un breve resoconto. Dice cosa è cambiato, quanti manutentori sono conteggiati e cosa è ancora aperto. Il primo esce a dicembre 2027.
 
 Niente qui è una struttura definitiva. È un primo schizzo.
 

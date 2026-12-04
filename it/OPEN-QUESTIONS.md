@@ -16,8 +16,11 @@ Se puoi aiutare con una qualsiasi di queste, per favore apri una issue nel repos
 ## 2. Progetti e licenze
 
 - Un progetto che vende licenze commerciali come dovrebbe raccogliere la concessione di ogni contributore? Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze commerciali. Per ora ogni progetto pubblica il proprio testo.
+- Un progetto che fa un dispositivo deve pubblicare il livello 4, i file di progettazione, il giorno in cui entra, o entro il primo giorno in cui il dispositivo viene venduto o spedito? Vedi [Dispositivi aperti](OPEN-DEVICES.md), I livelli della documentazione.
 - Ogni dispositivo di sicurezza, come una chiave o una serratura, dovrebbe permettere al proprietario di installarci una propria versione compilata? Oggi ogni progetto dice nel livello 1 cosa permette, e perché. Vedi [Dispositivi aperti](OPEN-DEVICES.md), Cosa non fa mai un dispositivo.
 - Dove passa esattamente il confine tra una persona e un'organizzazione: per esempio una famiglia, o un gruppo di amici che condividono un'installazione? Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
+- Un progetto può ricevere pagamenti tramite un fornitore di pagamenti che conserva alcuni dati di chi paga per i propri registri? Oggi un fornitore di pagamenti è un incaricato solo se non usa i dati per nulla di suo. Vedi [Dati e privacy](DATA-AND-PRIVACY.md), Quattro parole.
+- Un servizio online a pagamento dovrebbe includere una quota gratuita, per esempio un po' di spazio di archiviazione senza costi? Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 - Come gestiamo i contributori minorenni? Questo è ancora aperto. Finché non decidiamo, se hai meno di 18 anni, per favore chiedi a un manutentore prima di inviare una modifica.
 
 ## 3. Persone e ruoli

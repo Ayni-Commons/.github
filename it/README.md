@@ -5,7 +5,7 @@ Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](.
 
 Ti diamo il benvenuto. Ayni Commons è una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Qui sono benvenuti progetti di ogni paese e di ogni cultura.
 
-Condividiamo una convinzione. Ognuno deve poter capire come funziona la tecnologia che usa ogni giorno, tanto a fondo quanto vuole. Per questo ogni progetto racconta com'è fatto, da una prima pagina semplice fino ai file di progettazione completi. Puoi iniziare a usarlo subito e andare più a fondo quando ti viene la curiosità.
+Condividiamo una convinzione. Ognuno dovrebbe essere libero di capire come funziona la tecnologia che usa ogni giorno, tanto a fondo quanto vuole. Per questo ogni progetto racconta com'è fatto, da una prima pagina semplice fino ai file di progettazione completi. Puoi iniziare a usarlo subito e andare più a fondo quando ti viene la curiosità.
 
 **Cosa significa che un progetto è dei nostri.** Ogni progetto membro ha fatto nove promesse in pubblico e mostra come mantiene ciascuna. Eccone alcune:
 
@@ -15,7 +15,7 @@ Condividiamo una convinzione. Ognuno deve poter capire come funziona la tecnolog
 - I tuoi dati non vengono mai venduti.
 - La versione gratuita fa tutto ciò che serve a una persona per sé.
 
-Ogni progetto membro mostra una breve scheda nel suo README, la prima pagina del suo repository. La scheda ti dice chi è il titolare del progetto, cosa è gratuito, cosa è a pagamento, cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
+Ogni progetto membro mostra una breve scheda. Il suo README, la prima pagina del suo repository, riporta la scheda in breve e rimanda alla scheda completa. La scheda ti dice chi è il titolare del progetto, in che modo è aperto, cosa è gratuito, cosa è a pagamento, cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
 
 **Cosa non significa.** Non testiamo né verifichiamo i prodotti. Essere membro non dice nulla su qualità, sicurezza o assistenza. È un impegno pubblico che chiunque può controllare, non un certificato. Chiunque può dire che un progetto è membro, quindi conta l'elenco.
 

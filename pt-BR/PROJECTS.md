@@ -26,7 +26,7 @@ Para enviar uma mudança a um projeto, você não precisa de nada disso. Veja [L
 1. Qualquer pessoa pode propor um projeto, ou sugerir que um entre. A proposta nomeia o dono do projeto: a pessoa ou o grupo de mantenedores que lidera o projeto. Um projeto não entra sem a concordância do seu dono. Os primeiros projetos são Reyin, Giano e GianOS; veja o repositório de cada um para a licença e os planos.
 2. Abra uma issue no repositório `.github` da organização, usando o modelo da seção 6.
 3. A proposta fica aberta a comentários públicos por 14 dias. Se o projeto opera um serviço que coleta dados pessoais, ponha a nota de dados dele na proposta. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Antes de um serviço que coleta dados começar.
-4. Depois, o fundador decide, em público, com motivos, em até 14 dias após o fim dos comentários. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Antes de pôr o projeto na lista, o fundador lê cada item da lista de requisitos e o seu link; isso não é um teste nem uma auditoria do produto. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido. A visibilidade, sozinha, não é motivo para admitir um projeto; cumprir a lista de requisitos é.
+4. Depois, o fundador decide, em público, com motivos, em até 14 dias após o fim dos comentários. Se o fundador perder esse prazo, ele publica o motivo e uma nova data na mesma issue. Veja [Governança](GOVERNANCE.md), Como as decisões são tomadas. Antes de pôr o projeto na lista, o fundador lê cada item da lista de requisitos e o seu link; isso não é um teste nem uma auditoria do produto. Uma recusa cita o item da lista de requisitos ou a promessa em questão. Um projeto que cumpre a lista de requisitos é admitido. A visibilidade, sozinha, não é motivo para admitir um projeto; cumprir a lista de requisitos é.
 5. Os projetos do próprio fundador são projetos fundadores. São projetos membros como quaisquer outros: mesma lista de requisitos, mesmo teste prático, mesmos avisos. A lista declara o interesse do fundador. Veja [Governança](GOVERNANCE.md), Interesses.
 6. Concorrer com um projeto do fundador, ou com a edição ou o serviço pago dele, nunca é motivo para recusar, advertir ou remover um projeto. Quando um projeto de fato concorre, o fundador diz isso na decisão.
 7. Um projeto pode entrar sem transferir o seu repositório. Ele fica na conta do seu dono, e o Coletivo põe na lista um link para ele. Um projeto que não quer depender do fundador entra assim. Se um projeto for transferido para a organização, o dono do projeto mantém acesso de administrador a ele.
@@ -48,18 +48,67 @@ Um projeto membro cumpre todos estes. **Os itens 1, 3, 4, 5, 7, 8 e 9 valem já 
 
 ### O cartão do projeto
 
-O README de um projeto membro tem uma seção chamada "Ayni Commons". Ela começa com um cartão curto que uma pessoa não técnica consegue ler. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação, mas uma data pode mudar no máximo duas vezes; uma terceira mudança é um problema no sentido da seção 4. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
+Todo projeto membro tem um cartão: uma declaração curta que uma pessoa não técnica consegue ler. O cartão completo fica em um arquivo chamado `AYNI-COMMONS.md` no topo do repositório. Abaixo dele vêm os nove itens da lista de requisitos, cada um com um link, como a evidência por trás do cartão. O README tem uma seção chamada "Ayni Commons" com o cartão resumido, em um parágrafo que leva ao cartão completo. Para um "ainda não", o item diz o que falta e até quando. Mudar essa data, em público, não é por si só uma violação, mas uma data pode mudar no máximo duas vezes; uma terceira mudança é um problema no sentido da seção 4. Uma lacuna sem data e sem plano é um problema no sentido da seção 4.
 
 ```
-Cartão Ayni Commons: <nome do projeto>
-Dono: <quem é dono deste projeto>
-Versão básica gratuita: sim. Licença: <nomes>, <código aberto (permissiva) / código aberto (copyleft) / código-fonte publicado, não comercial>
-Custo: versão gratuita, mais <edição ou serviço pago, ou nada>
-Funções só pagas: <lista, ou nenhuma>
-Fechado: <"nada", ou o que continua fechado e por quê>
-Dados pessoais: <"não coleta nada", ou um link para a nota de dados>
-Dispositivo: <"não", ou um link para o que este dispositivo faz e o que nunca faz>
-Relatar um problema: <onde; e onde, para problemas de segurança>
+**Cartão Ayni Commons: <nome do projeto>.** <O que é, em uma frase.> Membro desde <data>.
+
+- **Dono:** <quem é dono deste projeto>
+- **Estado:** <Em desenvolvimento / Versão de teste / Lançado>. <Uma frase.>
+- **Abertura:** <Código aberto / Open core / Código-fonte publicado, não comercial>. <Uma frase.>
+- **Licença:** <tipo · identificador>. <Que parte cada licença cobre.>
+- **Versão gratuita:** <o que ela inclui>
+- **Partes pagas:** <Sim / Em planejamento / Não>. <O que é vendido.>
+- **Só na versão paga:** <cada função pelo nome, ou "Nada.">
+- **Partes fechadas:** <Sim / Em planejamento / Não>. <O que é fechado, quem fez e por quê.>
+- **Coleta seus dados:** <Sim / Em planejamento / Não>. <Quando e o quê, com um link para a nota de dados.>
+- **Dispositivo ou programa:** <Um dispositivo / Um programa>. <Para um dispositivo, um link para o que ele faz e o que nunca faz.>
+- **Como contribuir:** <Como enviar uma mudança; qualquer acordo; qualquer licença comercial.>
+- **Relatar um problema:** <Onde; e onde, para problemas de segurança.>
+
+Todo projeto membro promete uma versão gratuita, completa para indivíduos, com o código-fonte publicado. Este cartão mostra o que difere entre os projetos.
+
+Este cartão é uma promessa pública do próprio projeto. Não é um certificado: o Ayni Commons não testa nem audita os projetos. Um projeto só é membro enquanto está na lista de projetos membros. [Confira a lista de projetos membros](<link>).
+```
+
+O parágrafo no README:
+
+```
+**Projeto membro do Ayni Commons.** Estado: <estado>. Dono: <dono>.
+Abertura: <tipo>. Licença: <tipo · identificador>.
+Partes pagas: <sim / em planejamento / não> · Partes fechadas: <sim / em planejamento / não> · Coleta seus dados: <sim / em planejamento / não>.
+[Ver o cartão completo](AYNI-COMMONS.md). Promessa pública do próprio projeto, não um certificado.
+```
+
+**Abertura.** É um de três tipos. Fique com o primeiro que for verdadeiro:
+
+1. O código-fonte da versão gratuita (o programa, ou os arquivos de design de um dispositivo) está sob uma licença não comercial, no todo ou em parte: **Código-fonte publicado, não comercial**, ou, de forma curta, "Só uso não comercial". O código-fonte é publicado. Qualquer pessoa pode usar, estudar, modificar e compartilhar, mas não pode vendê-lo nem usá-lo comercialmente sem a concordância do dono. Não é código aberto.
+2. O projeto tem, ou já anunciou, uma parte fechada própria, ou uma função paga de que só organizações precisam: **Open core**. A versão para indivíduos é de código aberto e completa. Algumas partes do próprio projeto são, ou serão, pagas ou fechadas. Se todas elas só foram anunciadas, o cartão diz "Open core · partes para organizações em planejamento".
+3. Nos demais casos: **Código aberto**. Tudo o que o projeto faz é publicado sob licenças abertas: código aberto para o software, hardware aberto para um dispositivo. Nada do próprio projeto é fechado.
+
+Uma parte fechada feita por terceiros, um serviço pago que só opera a versão gratuita e uma licença comercial vendida ao lado da licença do projeto não mudam o tipo. As linhas do cartão mostram esses casos.
+
+**Palavras de resposta.** Partes pagas, Partes fechadas e Coleta seus dados começam com uma de três palavras:
+
+- **Sim**: existe hoje.
+- **Em planejamento**: não existe hoje, e o projeto já anunciou.
+- **Não**: não existe, e nada do tipo foi anunciado.
+
+O que foi anunciado é "em planejamento", nunca "não". Quando "sim" e "em planejamento" valem ao mesmo tempo, a palavra é "sim", e a frase cita os dois.
+
+**Licença.** Uma linha: o tipo de licença em uma palavra, depois o nome da licença com a versão. Exemplos: "Permissiva · MIT ou Apache-2.0", "Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0". Uma licença comercial vendida ao lado dela aparece no fim: "; também uma licença comercial".
+
+**Código dentro de um chip.** O código que o fabricante de um chip grava no próprio chip não conta como parte fechada. A linha Partes fechadas diz isso. Veja [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Partes fechadas.
+
+**Formas mais curtas.** Uma forma mais curta do cartão, como o parágrafo no README, mantém o dono, o tipo de abertura, a linha da licença, as três palavras de resposta e a linha sobre a promessa pública. Ela leva ao cartão completo e nunca diz nada que o cartão completo não diga.
+
+Um exemplo fictício do parágrafo, para o Vereda, um aplicativo de caminhadas:
+
+```
+**Projeto membro do Ayni Commons.** Estado: lançado. Dono: Vereda, uma empresa de cinco pessoas.
+Abertura: código-fonte publicado, não comercial. Licença: Não comercial · PolyForm-Noncommercial-1.0.0; também uma licença comercial.
+Partes pagas: sim · Partes fechadas: sim · Coleta seus dados: sim.
+[Ver o cartão completo](AYNI-COMMONS.md). Promessa pública do próprio projeto, não um certificado.
 ```
 
 Um cartão diz apenas o que é verdade hoje. Um cartão errado é um problema no sentido da seção 4. Um projeto membro pode mostrar o logo do Ayni Commons ao lado do seu cartão, com um link para a sua linha em [Canais oficiais](OFFICIAL.md), Projetos membros. O logo diz apenas que o projeto está nessa lista, e sai quando o projeto deixa a lista.
@@ -88,7 +137,7 @@ Qualquer pessoa pode apontar que um projeto não cumpre a lista de requisitos. Q
 
 **Dano urgente aos usuários.** O fundador pode retirar o projeto da lista de projetos membros na hora e explicar o motivo em público. Exemplos: dados pessoais sendo vendidos ou vazados, uma atualização que impede os usuários de acessar o produto, um produto vendido como projeto membro que não é o projeto que entrou. O fundador nomeia o dano e quem está em risco. A retirada dura no máximo 30 dias. Até lá, o fundador publica o aviso comum ou devolve o projeto à lista de projetos membros. A retirada nunca afeta o repositório, o acesso a ele ou o seu conteúdo.
 
-**Mudança de dono.** Uma mudança de dono do projeto, inclusive a venda da empresa que é dona do projeto, é anunciada em público antes de acontecer. O novo dono confirma a lista de requisitos em público em até 30 dias. Até lá, a lista marca o projeto como "troca de dono em andamento". Quanto aos dados, o comprador é uma parte externa. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
+**Mudança de dono.** Uma mudança de dono do projeto, inclusive a venda da empresa que é dona do projeto, é anunciada em público antes de acontecer, e sempre antes que qualquer dado pessoal mude de mãos. O novo dono confirma a lista de requisitos em público em até 30 dias. Até lá, a lista marca o projeto como "troca de dono em andamento". Quanto aos dados, o comprador é uma parte externa. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Seus dados: exportação e exclusão.
 
 Os limites ao poder do fundador são: o aviso é público, os motivos são públicos, e o projeto pode sair com seu código e seu nome. Veja [Governança](GOVERNANCE.md), O fundador como guardião. Como recorrer de uma decisão ainda está em aberto. Se o problema está num projeto do próprio fundador, o aviso diz isso e o fundador pede comentários públicos antes de agir. Uma reprovação no teste prático continua valendo até que o problema seja corrigido. [Perguntas em aberto](OPEN-QUESTIONS.md) lista o que ainda está em aberto.
 
@@ -115,8 +164,10 @@ Copie isto para uma nova issue. Respostas curtas servem.
 Nome do projeto:
 O que ele faz (3 linhas):
 O que ele nunca faz:
-O cartão (seção 2), preenchido como rascunho: dono, licença, custo, partes
-fechadas, dados pessoais, dispositivo, onde relatar um problema.
+O cartão (seção 2), preenchido como rascunho: o que é, dono, estado,
+abertura, licença, versão gratuita, partes pagas, só na versão paga,
+partes fechadas, coleta seus dados, dispositivo ou programa, como
+contribuir, onde relatar um problema.
 Link do repositório. Ele vai ficar onde está, ou vai para a organização?
 Qualquer interesse pessoal que o fundador ou outras pessoas devam conhecer:
 Lista de requisitos (seção 2): marque cada item, ou diga o que falta e até quando.
