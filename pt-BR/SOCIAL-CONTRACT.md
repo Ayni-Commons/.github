@@ -75,7 +75,7 @@ Qualquer pessoa pode ler o que foi decidido e por quê.
 - Serviços gratuitos, consentimento e os seus dados: [Dados e privacidade](DATA-AND-PRIVACY.md).
 - Ganhar dinheiro e a regra "completo para indivíduos": [Quem é dono de quê](OWNERSHIP.md), Um projeto pode ganhar dinheiro?
 - Licenças: [Licenças e contribuição](LICENSING-AND-CONTRIBUTING.md), Licenças.
-- Quem é membro: [Canais oficiais](OFFICIAL.md), Projetos membros.
+- Quais projetos são membros: [Canais oficiais](OFFICIAL.md), Projetos membros.
 - Sair ou ser convidado a sair: [Projetos](PROJECTS.md), Saída.
 - Como as decisões são tomadas: [Governança](GOVERNANCE.md). Palavras: [Glossário](GLOSSARY.md).
 

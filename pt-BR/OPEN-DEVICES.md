@@ -93,4 +93,4 @@ Um projeto que faz um dispositivo marca estes itens no seu README. Cada item mar
 - [ ] Lista de peças, esquemas elétricos, instruções para abrir o dispositivo e lugares para comprar peças estão publicados.
 - [ ] A data de fim do suporte está anunciada.
 
-O resto da lista de requisitos (licença, partes fechadas, nota de dados) está em [Projetos](PROJECTS.md), A lista de requisitos. Marcar um item que não é verdade é um problema. Veja [Projetos](PROJECTS.md), Quando há um problema. Para a camada 3, um "ainda não" honesto, com data, não é um problema. Nunca é permitido para a camada 4, nem para a camada 2 depois que o dispositivo é vendido ou enviado.
+O resto da lista de requisitos (licença, partes fechadas, nota de dados) está em [Projetos](PROJECTS.md), A lista de requisitos. Marcar um item que não é verdade é um problema. Veja [Projetos](PROJECTS.md), Quando há um problema. Para a camada 3, e para a camada 2 até o dispositivo ser vendido ou enviado, um "ainda não" honesto, com data, não é um problema. Nunca é permitido para a camada 4, nem para a camada 2 depois que o dispositivo é vendido ou enviado.
