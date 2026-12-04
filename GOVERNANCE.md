@@ -23,7 +23,7 @@ The founder, Fernando Mazzilli, is the steward.
 
 We chose the name ayni, which comes from the Andean practice of returning help when others need it. It describes the community we want to be. We use the word with gratitude, we say where it comes from whenever we tell this story, and we welcome guidance from Andean communities on how to honour the practice better.
 
-The steward:
+As steward, the founder:
 
 - keeps the organisation running;
 - admits projects (see [Projects](PROJECTS.md), Joining);

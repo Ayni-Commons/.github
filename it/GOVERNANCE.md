@@ -22,9 +22,9 @@ Abbiamo appena cominciato. Man mano che la comunità cresce, le decisioni sarann
 
 Il fondatore, Fernando Mazzilli, è il custode.
 
-Abbiamo scelto il nome ayni, che viene dalla pratica andina di ricambiare l'aiuto quando altri ne hanno bisogno. Descrive la comunità che vogliamo essere. Usiamo la parola con gratitudine, diciamo da dove viene ogni volta che raccontiamo questa storia e accogliamo volentieri i consigli delle comunità andine su come onorare meglio questa pratica.
+Abbiamo scelto il nome ayni, che viene dalla pratica andina di ricambiare l'aiuto quando altri ne hanno bisogno. Descrive la comunità che vogliamo essere. Usiamo la parola con gratitudine, diciamo da dove viene ogni volta che raccontiamo questa storia e accogliamo volentieri le indicazioni delle comunità andine su come onorare meglio questa pratica.
 
-Il custode:
+Come custode, il fondatore:
 
 - tiene in funzione l'organizzazione;
 - ammette i progetti (vedi [Progetti](PROJECTS.md), Entrare);
