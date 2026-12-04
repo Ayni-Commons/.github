@@ -60,13 +60,13 @@ Mistakes are normal, and reviewers explain. An answer can take days or weeks, an
 
 ## 3. Commercial licences
 
-Some projects want to sell their code under a separate commercial licence as well as the licence in section 1. For that they need a contributor grant: a short written permission from each contributor that lets the project owner also sell the contribution under a commercial licence. It is not a copyright assignment.
+Some projects want to sell their code under a separate commercial licence as well as the project's licence (section 1). For that they need a contributor grant: a short written permission from each contributor that lets the project owner also sell the contribution under a commercial licence. It is not a copyright assignment.
 
 1. The project says so at the top of its contribution guide, and links the grant text.
 2. The grant text is published before the project accepts outside contributions. It says in plain words what the project may do with a contribution.
 3. The same text is used for everyone. It is never changed for contributions already made.
 4. Each founding project says in its own contribution guide whether it uses one. For now each project publishes its own text. See [Open questions](OPEN-QUESTIONS.md).
-5. The licence in section 1 stays available to everyone, for every release, including work contributed while the project was a member.
+5. The project's licence (section 1) stays available to everyone, for every release, including work contributed while the project was a member.
 6. This never allows a paid edition to hold back what an individual needs. See [Who owns what](OWNERSHIP.md), May a project earn money.
 
 ## 4. Closed parts

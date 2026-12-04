@@ -67,7 +67,7 @@ Carla builds a small sensor kit. She wants a home and some visibility. She opens
 
 People comment for 14 days. The founder decides and gives reasons. The project joins.
 
-Carla keeps the checklist. It has an open licence, a clear README, a data note and a way to report security problems. She labels any closed part honestly. She puts the project card in her README. In return, the project gets a home, visibility and a line in the list of member projects.
+Carla keeps the checklist. It has an accepted licence, a clear README, a data note and a way to report security problems. She labels any closed part honestly. She puts the project card in her README. In return, the project gets a home, visibility and a line in the list of member projects.
 
 Two years later, Carla adds a feature that breaks a promise. Someone tells her in public. They talk first. If it were not fixed, she would get a written notice and 30 days to fix it.
 
@@ -97,7 +97,7 @@ Rules: [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privac
 
 Eli has a note-taking app. It has a free tier and a Pro tier that a key unlocks. It sends usage analytics to an outside service from the first launch. It asks for an email before the download. Two modules that Eli wrote are closed.
 
-As it is, the app cannot join. Eli asks in an issue first. Together they find the changes. The Pro features that one person needs go into the open repository. Team features may stay paid. Eli also sells hosted sync and support. Analytics become opt-in, through a tool that only follows Eli's instructions. The download needs no email. Eli opens the two modules.
+As it is, the app cannot join. Eli asks in an issue first. Together they find the changes. The Pro features that one person needs go into the open repository. Functions that matter just to organisations may stay paid. Eli also sells hosted sync and support. Analytics become opt-in, through a tool that only follows Eli's instructions. The download needs no email. Eli opens the two modules.
 
 Eli publishes a data note and proposes the project. People comment for 14 days. It joins.
 

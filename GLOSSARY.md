@@ -29,7 +29,7 @@ These are the words we use in a special way, and the technical words a newcomer 
 - **Issue**: a public note in a repository. It can be a question, a problem or a proposal.
 - **Main job**: every function that layer 1 (`WHAT-IT-DOES.md`), the README or the sales pages say a device does, except functions that need someone else's server by their nature, such as messaging another person.
 - **Maintainer**: a person who decides whether a change is accepted into a member project, and who can publish its releases. Each project names its maintainers. For counting in governance, see [Governance](GOVERNANCE.md), Changing these documents.
-- **Member**: short for member project. People do not need membership: anyone can take part.
+- **Member**: short for member project. People take part without becoming members.
 - **Member project**: a project that has been admitted and keeps the rules. It may say it is a member project of Ayni Commons. A founding project is one.
 - **Merge**: to add a proposed change to a project. A maintainer does it.
 - **Notice to a project**: a public, written message from the founder to a project that does not keep a rule. It names the checklist item or promise concerned. See [Projects](PROJECTS.md), When there is a problem.

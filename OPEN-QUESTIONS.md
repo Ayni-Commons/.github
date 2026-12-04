@@ -31,7 +31,7 @@ If you can help with any of them, please open an issue in the organisation's `.g
 - How can the steward be replaced? How can a decision of the steward be appealed?
 - What happens to the founding projects and the list of member projects if the founder leaves the Collective?
 - What weight do these documents carry? We call them a community agreement, and nothing more is decided.
-- Should maintainers of the founder's own projects count toward shared governance? Today they do, because those are the first projects. The next governance also needs at least two member projects that the founder does not lead. Some readers would count only projects the founder does not own.
+- Should maintainers of the founder's own projects count toward shared governance? Today they do, because those are the first projects. The next governance also needs at least two member projects that are not founding projects. Some readers would count only projects the founder does not own.
 
 ## 5. Language and reach
 

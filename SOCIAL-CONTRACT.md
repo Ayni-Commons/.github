@@ -11,9 +11,9 @@ Ayni Commons is a home for open software and open hardware, and a community of t
 
 A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. If it stops keeping them, it comes off the list. The card is a short section in the project's README. It shows who owns the project, what it costs, what is paid-only, what stays closed and what data it collects.
 
-To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim to be a member, so the list is what counts.
+To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim that a project is a member, so the list is what counts.
 
-Membership is a public commitment, not a certificate. We do not test or audit products, so it says nothing about quality, safety or support. What it gives you is public evidence that anyone can read and question, and a commitment that can be checked and ended.
+Membership is a public commitment, not a certificate. We do not test or audit products, so membership says nothing about quality, safety or support. What it gives you is public evidence that anyone can read and question, and a commitment that can be checked and ended.
 
 The community is open to you. Anyone can use, read, comment, contribute and propose a project. The rules are few and firm: these promises, the project checklist, the Code of Conduct, and decisions made in public.
 
@@ -51,7 +51,7 @@ A service may collect personal data only with clear consent. The project asks be
 
 ### 6. Paid editions and services are welcome, with a floor
 
-The free version does everything an individual needs. Only functions that matter just to organisations may be paid-only. Security fixes, and protecting and exporting your own data, are never paid-only. A project may also sell hosting, operation and support.
+The free version does everything an individual needs. Only functions that matter just to organisations may be paid-only. Security fixes, the protections an individual needs, and exporting and deleting your own data are never paid-only. A project may also sell hosting, operation and support.
 
 ### 7. Open stays open
 
@@ -90,7 +90,7 @@ We are just getting started. We want to be honest about the stage we are in.
 
 - We cannot make a project keep a promise after it leaves. We can only record in public that it left, and why.
 - We cannot stop a determined person from copying open work. That is what open means.
-- Anyone can pretend to be us, or claim to be a member. Trust only the places and the list in [Official places](OFFICIAL.md).
+- Anyone can pretend to be us, or claim that a project is a member. Trust only the places and the list in [Official places](OFFICIAL.md).
 - For now these promises rest on the founder's word. What keeps that word honest is the public record and your freedom to leave and fork (make your own copy and carry on).
 
 The promises above are firm. The founder has committed not to weaken them. What counts as weakening, and how a change is made, is in [Governance](GOVERNANCE.md), Changing these documents.
