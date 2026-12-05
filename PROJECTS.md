@@ -139,7 +139,7 @@ Openness: source published, non-commercial. The other two kinds: open source, op
 [Read the full card](AYNI-COMMONS.md). The project's own public promise, not a certificate.
 ```
 
-A card says only what is true today. A card that is wrong is a problem in the sense of section 4. A member project may show the Ayni Commons logo beside its card, with a link to its line in [Official places](OFFICIAL.md), Member projects. The logo says only that the project is on that list, and it comes down when the project leaves the list.
+A card says only what is true today. A card that is wrong is a problem in the sense of section 4. A member project may show the Ayni Commons logo beside its card, with a link to its line in [Official places](OFFICIAL.md), Member projects. The logo says only that the project is on that list, and it comes down when the project leaves the list. Only member projects may use the card, as set out in the [brand-use permission](BRAND-USE.md).
 
 Membership is a public commitment that can be checked and ended. It is not a certificate. The Collective tests and audits nothing.
 

@@ -140,7 +140,7 @@ Abertura: código-fonte publicado, não comercial. Os outros dois tipos: código
 [Ver o cartão completo](AYNI-COMMONS.md). Promessa pública do próprio projeto, não um certificado.
 ```
 
-Um cartão diz apenas o que é verdade hoje. Um cartão errado é um problema no sentido da seção 4. Um projeto membro pode mostrar o logo do Ayni Commons ao lado do seu cartão, com um link para a sua linha em [Canais oficiais](OFFICIAL.md), Projetos membros. O logo diz apenas que o projeto está nessa lista, e sai quando o projeto deixa a lista.
+Um cartão diz apenas o que é verdade hoje. Um cartão errado é um problema no sentido da seção 4. Um projeto membro pode mostrar o logo do Ayni Commons ao lado do seu cartão, com um link para a sua linha em [Canais oficiais](OFFICIAL.md), Projetos membros. O logo diz apenas que o projeto está nessa lista, e sai quando o projeto deixa a lista. Só projetos membros podem usar o cartão, nos termos da [permissão de uso da marca](../BRAND-USE.md).
 
 Ser membro é um compromisso público que pode ser conferido e encerrado. Não é um certificado. O Coletivo não testa nem audita nada.
 

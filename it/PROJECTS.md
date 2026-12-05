@@ -140,7 +140,7 @@ Apertura: sorgente pubblicato, non commerciale. Gli altri due tipi: open source,
 [Leggi la scheda completa](AYNI-COMMONS.md). Promessa pubblica del progetto stesso, non un certificato.
 ```
 
-Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4. Un progetto membro può mostrare il logo di Ayni Commons accanto alla sua scheda, con un link alla sua riga in [Canali ufficiali](OFFICIAL.md), Progetti membri. Il logo dice solo che il progetto è in quell'elenco, e viene tolto quando il progetto lascia l'elenco.
+Una scheda dice solo ciò che è vero oggi. Una scheda sbagliata è un problema nel senso della sezione 4. Un progetto membro può mostrare il logo di Ayni Commons accanto alla sua scheda, con un link alla sua riga in [Canali ufficiali](OFFICIAL.md), Progetti membri. Il logo dice solo che il progetto è in quell'elenco, e viene tolto quando il progetto lascia l'elenco. Solo i progetti membri possono usare la scheda, secondo il [permesso d'uso del marchio](../BRAND-USE.md).
 
 Essere membro è un impegno pubblico che si può controllare e che può finire. Non è un certificato. Il Collettivo non testa né verifica nulla.
 
