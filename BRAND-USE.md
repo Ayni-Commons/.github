@@ -8,7 +8,7 @@ credit: **“Logo by Ayni Commons.”** Link the credit to the official
 organization profile where practical.
 
 This permission includes the technical copies needed for the permitted
-display and proportional resizing. It does not grant permission to
+display and proportional resizing. Except as the next section allows, it does not grant permission to
 redistribute the mark as a standalone asset, redraw or modify it, use it
 as your own brand, make products bearing it, or imply sponsorship or
 endorsement. Ask the rights holder before any use beyond this permission.
