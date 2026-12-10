@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 2,
+  "id": "01G52N3TB6BXZ8FJS3QM5V2PMD",
+  "name": "Ayni Commons poster 100 × 150 mm · R6c Text panel",
+  "media": {
+    "size": {
+      "width": 100000,
+      "length": 150000
+    },
+    "kind": "die-cut",
+    "dpi": "use-printer"
+  },
+  "margins": {
+    "top": 2000,
+    "right": 2000,
+    "bottom": 2000,
+    "left": 2000
+  },
+  "variables": [],
+  "elements": [
+    {
+      "type": "image",
+      "id": "art-0",
+      "frame": {
+        "x": 4004,
+        "y": 4004,
+        "w": 93967,
+        "h": 73698
+      },
+      "locked": true,
+      "source": "sha256:76c26a1314d62289275cfab092f18fbf98ab489ed24cbdc6ab19387d5ff505b1",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "image",
+      "id": "art-1",
+      "frame": {
+        "x": 2127,
+        "y": 98722,
+        "w": 95844,
+        "h": 49173
+      },
+      "locked": true,
+      "source": "sha256:af9efe2a928416492b9ba3d42f9ad5b59b2ee5f1056aaec100c50996357534b4",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "image",
+      "id": "art-2",
+      "frame": {
+        "x": 4004,
+        "y": 77701,
+        "w": 500,
+        "h": 21021
+      },
+      "locked": true,
+      "source": "sha256:2d68bb38d35226a32dd34caa50a97d0a3d409fca0f31c52a1274ea8bf02cbcfa",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "image",
+      "id": "art-3",
+      "frame": {
+        "x": 50550,
+        "y": 77701,
+        "w": 47422,
+        "h": 21021
+      },
+      "locked": true,
+      "source": "sha256:699e7ed058f624a14aaed27325eb25f6ec176d8d0996ab07618dea0ac4dd5403",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "image",
+      "id": "ayni-lockup",
+      "frame": {
+        "x": 7000,
+        "y": 7000,
+        "w": 37162,
+        "h": 6256
+      },
+      "locked": true,
+      "source": "sha256:184c2c8f6e4738a3009f2569bdfc5cebf58dd2ed7bc97b2086e58403f2ada123",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "frame": {
+        "x": 7000,
+        "y": 17257,
+        "w": 40999,
+        "h": 18090
+      },
+      "locked": true,
+      "text": "Shared work grows when it is passed on.",
+      "sizePt": 14,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "body",
+      "frame": {
+        "x": 7000,
+        "y": 38347,
+        "w": 40999,
+        "h": 22610
+      },
+      "locked": true,
+      "text": "Ayni is an Andean practice of reciprocity: help received is returned when others need it. Ayni Commons takes its name from it. It is a home for open software and open hardware.",
+      "sizePt": 7.5,
+      "weight": 500,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "invite",
+      "frame": {
+        "x": 7000,
+        "y": 63957,
+        "w": 40999,
+        "h": 10980
+      },
+      "locked": true,
+      "text": "Take a sticker from the right. Each one hides a step.",
+      "sizePt": 8.5,
+      "weight": 700,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "qr",
+      "id": "qr",
+      "frame": {
+        "x": 6500,
+        "y": 77937,
+        "w": 20646,
+        "h": 20646
+      },
+      "locked": true,
+      "payload": {
+        "format": "url",
+        "url": "https://ayni-cmns.org/"
+      },
+      "ecc": "M",
+      "minModuleUm": 625
+    },
+    {
+      "type": "text",
+      "id": "url",
+      "frame": {
+        "x": 7000,
+        "y": 99183,
+        "w": 40999,
+        "h": 3870
+      },
+      "locked": true,
+      "text": "ayni-cmns.org",
+      "sizePt": 9,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "scan",
+      "frame": {
+        "x": 7000,
+        "y": 103353,
+        "w": 40999,
+        "h": 6460
+      },
+      "locked": true,
+      "text": "Scan to see the member projects.",
+      "sizePt": 7.5,
+      "weight": 500,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "line",
+      "id": "spot1-tl-h",
+      "frame": {
+        "x": 55000,
+        "y": 3500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-tl-v",
+      "frame": {
+        "x": 55000,
+        "y": 3500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-tr-h",
+      "frame": {
+        "x": 94800,
+        "y": 3500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-tr-v",
+      "frame": {
+        "x": 97625,
+        "y": 3500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-bl-h",
+      "frame": {
+        "x": 55000,
+        "y": 36125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-bl-v",
+      "frame": {
+        "x": 55000,
+        "y": 33300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-br-h",
+      "frame": {
+        "x": 94800,
+        "y": 36125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-br-v",
+      "frame": {
+        "x": 97625,
+        "y": 33300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "text",
+      "id": "spot1-num",
+      "frame": {
+        "x": 59000,
+        "y": 6900,
+        "w": 7000,
+        "h": 10330
+      },
+      "locked": true,
+      "text": "1",
+      "sizePt": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot1-head",
+      "frame": {
+        "x": 66500,
+        "y": 7700,
+        "w": 27500,
+        "h": 8600
+      },
+      "locked": true,
+      "text": "Take one.",
+      "sizePt": 10,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot1-line",
+      "frame": {
+        "x": 59000,
+        "y": 20700,
+        "w": 35000,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "Keep it, or stick it where it will be seen.",
+      "sizePt": 7.5,
+      "weight": 600,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "line",
+      "id": "spot2-tl-h",
+      "frame": {
+        "x": 55000,
+        "y": 58000,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-tl-v",
+      "frame": {
+        "x": 55000,
+        "y": 58000,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-tr-h",
+      "frame": {
+        "x": 94800,
+        "y": 58000,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-tr-v",
+      "frame": {
+        "x": 97625,
+        "y": 58000,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-bl-h",
+      "frame": {
+        "x": 55000,
+        "y": 90625,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-bl-v",
+      "frame": {
+        "x": 55000,
+        "y": 87800,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-br-h",
+      "frame": {
+        "x": 94800,
+        "y": 90625,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-br-v",
+      "frame": {
+        "x": 97625,
+        "y": 87800,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "text",
+      "id": "spot2-num",
+      "frame": {
+        "x": 59000,
+        "y": 61400,
+        "w": 7000,
+        "h": 10330
+      },
+      "locked": true,
+      "text": "2",
+      "sizePt": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot2-head",
+      "frame": {
+        "x": 66500,
+        "y": 62200,
+        "w": 27500,
+        "h": 8600
+      },
+      "locked": true,
+      "text": "Give one away.",
+      "sizePt": 10,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot2-line",
+      "frame": {
+        "x": 59000,
+        "y": 75200,
+        "w": 35000,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "To someone who fixes, builds or shares.",
+      "sizePt": 7.5,
+      "weight": 600,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "line",
+      "id": "spot3-tl-h",
+      "frame": {
+        "x": 55000,
+        "y": 112500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-tl-v",
+      "frame": {
+        "x": 55000,
+        "y": 112500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-tr-h",
+      "frame": {
+        "x": 94800,
+        "y": 112500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-tr-v",
+      "frame": {
+        "x": 97625,
+        "y": 112500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-bl-h",
+      "frame": {
+        "x": 55000,
+        "y": 145125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-bl-v",
+      "frame": {
+        "x": 55000,
+        "y": 142300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-br-h",
+      "frame": {
+        "x": 94800,
+        "y": 145125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-br-v",
+      "frame": {
+        "x": 97625,
+        "y": 142300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "text",
+      "id": "spot3-num",
+      "frame": {
+        "x": 59000,
+        "y": 115900,
+        "w": 7000,
+        "h": 10330
+      },
+      "locked": true,
+      "text": "3",
+      "sizePt": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot3-head",
+      "frame": {
+        "x": 66500,
+        "y": 116700,
+        "w": 27500,
+        "h": 8600
+      },
+      "locked": true,
+      "text": "Pass this poster on.",
+      "sizePt": 10,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot3-line",
+      "frame": {
+        "x": 59000,
+        "y": 129700,
+        "w": 35000,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "Or stick it where the next person will find it.",
+      "sizePt": 7.5,
+      "weight": 600,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    }
+  ],
+  "meta": {
+    "created": "2026-12-10T00:00:00Z",
+    "modified": "2026-12-10T00:00:00Z",
+    "tags": [
+      "ayni-commons",
+      "promo",
+      "size:100x150",
+      "stock:white",
+      "lang:en",
+      "final"
+    ],
+    "template": true,
+    "images": {
+      "sha256:184c2c8f6e4738a3009f2569bdfc5cebf58dd2ed7bc97b2086e58403f2ada123": "iVBORw0KGgoAAAANSUhEUgAAASkAAAAyCAAAAAAllHKyAAACXElEQVR42u3a4W7DIAwE4Hv/l/akTeoC+OyD0ChtnD9rA6HwBQgmg9WhHVhMK6ljAoqqpDZK4VeqqEpqm9QfUlGlUigpXar5WweR+gcqqUzK+1hSEdSbF+qfNLqRnoPU4KU2s8uwWuDFUlhrMbBHCofj7lKIvu6UMucq4KZUyGovVPdEsxKoO1EhGRJKdTc261jQzagQjySoUrZR6uyD4lop6OMKLynQ9r5GNWg+54Tj1hdLumCYmJRGsvF5Qh5Wfa2cFjY9r6t/9DD8/zpMXTiWN9zUMDErzc+GcM6RqJo+Mz4VjlIQpOKpcKxa20gv1VyXoDQ3G4IupUk1923sG/ClMCXVNdl7SIYtdxOj0poRG0u5cLJUN2w6PSqFUMqDdz6xbHYuWx+59DKiFB1y/c85A1KV4jeGdGAhkZXm1Q7xyijvVP6sw27MmhS2SiWlmdPPBinHZVHKoip/iFT/dFOlkC3Q4UlhSspuKjWsElyVRAokUDss5exTpdoFlS6FKSlbloK2ALlEirSfmJyRwudLebFQJpWNCz9Og01I+RFjdu3eVUJzhSvFRK6XGqPaeNW6IhWsgf0ylKdcQMUj2kUpspMXR0KzUhbHVVk0A0EKihTbXtKkjM96NLo+J2WmrBJcqWDWvkCK3BmyT7ImFZbGtnqQd5yku9ETTlujUDF7gwEqT8LxQCoqzUg2yPP29FbtDd/ZbdgdhiiFkgoplqS+DMogUUxT3fEl8GYp2ypl3yaFmb2Vh0K9SeobD4gMRVVSE1IawuOpSkqXEgnwdCpZ6vGdSv8HuKd3qh9T4F4pzKqQBQAAAABJRU5ErkJggg==",
+      "sha256:76c26a1314d62289275cfab092f18fbf98ab489ed24cbdc6ab19387d5ff505b1": "iVBORw0KGgoAAAANSUhEUgAAAu8AAAJNCAAAAACkPMRoAAAMBUlEQVR42u3d23LbuBZFUfz/T7Nf0p04ndgkDWwsAGM++VyqlKJGVixasFrTlC7NCDzeeRfvvIv3Lby7DPUX3VXgnXfxzrt451288y7eeRfvvPMu3nkX77yLd97FO+/inXfexTvv4p138c67eOddvPMu3nnnXbzzLt55F++8i3fexTvvvIt33sU77+Kdd/HOu3jnnXeXgXfexTvv4p138c67eOddrjnvvIt33sU77+Kdd/HOu3jnnXfxzrt451288y7eeRfvvPMu3nkX77yLd97FO+/inXfxzjvv4p138c67eOddvPMu3nnnXbzzLt55F++8i3fexTvvLr1rzzvv4p138c67eOddvPMu3nnnXbzzLt55F++8i3fexTvvvIt33sU77+Kdd/HOu3jn3UV3zXnnXbzzLt55F++8i3fexTvvvIt33sU77+Kdd/HOu3jnnXfxzrt451288y7eeRfvvIt33nkX77yLd97FO+/inXfxzjvv4p138c67eOddvPMu3nl36V173nkX77yLd97FO+/inXfxzjvv4p138c67eOddvPMu3nnnXbzzLt55F++8i3fexTvvLrqrwDvv4p138c67eOddvPMu3nnnXbzzLt55F++8i3fexTvvvIt33sU77+Kdd/HOu3jnXbzzzrt451288y7eeRfvvIt33nkX77yLd97FO+/inXfxzjvvLgPvvIt33sU77+Kdd/HOu1xz3nkX77yLd97FO+/inXfxzjvv4p138c67eOddvPMu3nnnXbzzLt55F++8i3fexTvv4p133sU77+Kdd/HOu3jnXbzzzrt451288y7eeRfvvIt33l1615533sU77+Kdd/HOu3jnXbzzzrt451288y7eeRfvvIt33nkX77yLd97FO+/inXfxzruL7przzrt451288y7eeRfvvIt33nkX77yLd97FO+/inXfxzjvv4p138c67eOddvPMu3nkX77zzLt55F++8i3fexTvv4p133sU77+Kdd/HOu3jnXbzz7tK79rzzLt55F++8i3fexTvv4p133sU77+Kdd/HOu3jnXbzzzrt451288y7eeRfvvIt33l10V4F33sU77+Kdd/HOu3jnXbzzzrt451288y7eeRfvvOux95//l5//7z99db3+qrW//K9jHu6vX1U+HO8reO+t6frce9+Hu2r/rvC+pPeCAWztuHnnfQXvY+b9r943nnfeQ71XDOCp8857tvdB83619fE+fzjeE71PNHRt/XC8x3sfNe/XqfPOe5r3kgG8/vgtzt7z7vXqQt47z/tX3necd94TvdfM+68/dzpl3nlfx3vvef/C+5bzznug9xJNH95GsyjeF1/xvor3Ppquu943vZHJe5z3qnn/8Z/O+iEr74t47z/vn3rfdN55j/NeNu///gN/0rzzvoj3AfP+mfdtb9PwHua9bt5/3J87at55X8P7iHn/xPu28857mPeS14I//4vj3iLJ+1reO8571fnVqG+FeI/yXjnvN87zbfoOeAJX8d5z3ovOrwa+A57AEO8lmq7rNo0Nb9PwvpD3rvPu/Krmeq+d9+vUeed9Ee89vip6uNRXurzneC+e9+fnVzf4ISvv63jvPO/9z68ucCOT9xjv1fP++PzqDu+h4T3Fe6ue9+7nV1f4u8J7jveCbxb+9IhH/ZCV9xDv9fNeeX415lsh3mO8V8/7zfN8e72HhvcM7xPmvfD8as4rXd5TvI8awC/eexw/78351f28z5h351c1z/soTV8cHTztPTS8J3ifMu+Dzq9mv9LlPcP7hHl/d3518R+y8h7gfc68jzm/Gn4jk/cI7zPm/dX51S3eAU9giPdWOe9Dzq/m/13hfb73KfPu/Krmeq+d9+vUeed99v2ZcS/OPv9jLP3S0/nVxb0Xz/t16rzznuK9dN7vn+fb6C2SvMd4r5732vOrIS8WeA/y3vfpvf2h9SfdpuE9xXv5vO9zfvXBt0K853gvnvf351cXvpHJe4j3+nkfd341+JUu7zHeq+f99fnVlX9OxXuG9wnzPuz8avKNTN5TvJfP+9vzq835VX3T+0BNn3s/7T00vId47/uvd7vvfd3vTS7nVxf1PmXef/y48ah55z3E+4R5f3aeb5P30PAe4H3OvH987g95Dw3vEd77Pr3tvvel8Tq/urj30nl3flWTvE+Z9+vUeec9xHvtvG/1KfG3H473gPszU+b9OnXeec/wXjzv16nzznuK99J5/8751WVf6fIe473703vX+0m3aXgP8t5n3q/n3o+Zd95jvJfP+y9vGTxm3nkP8t7n6b2ee1/zpeerr3gP8V4/7z9P/Jwz77zneK+e98fn+XZ4iyTvGd4nzPt/g3fQvPMe47183p9+HuUWt2l4j/A+Y97Hn18N/FaI9xDv9fP+7fOrK34rxHuC9ynzPvz8auIrXd4zvE+Y9++eX13ylS7vAd7nzPvo86tB8954z/I+Y96dX9Vk752e3ud/jIPuwvM+33ufp/fFH2Pll57Or67uvXber1PnnffZ92emzPt16rzznuG9eN6vU+ed9xTvpfP+5vMol79Nw3uM9+p5d35Vc73XzvuLz6Nc/y487yney+e95Pxq2itd3nO8F897j/Ory30rxHuI9/p5rzi/Gncjk/cY79Xz3uH86nqvdHnP8N7p6X3u/bAfsvKe4r183p1f1SzvM+b9t/OrZ9yF5z3Ee4+vXnlf9qXnq694T/A+Zd4/nl895IesvGd4nzDvz86v7jHvvCd4nzPvH577U95Dw3uE9xnz/vLzKFe/TcP7fO9d/vX+zh/joB+y8p7kvXDer1Pnnffp9yNnzPt16rzzHuO9ct6vU+ed9wzvz5/U1sd7wO/9qno43pO8F8+786ua5/3509t6f/e+/1143oO8x9+cWf+VLu8p3mvnvZ0577wHeS+c93bovPOe4r103tup8857jvel532Vvyu8Z3g37zUPx3uK97p5f/m+9y1uZPIe4f35i7P2jWNNbbdPib//cLzHeR887+3keec9wnvhvP/O/bC3SPKe5n3svLe3v5Rgj3nnPcH786e3vf6VYm3Xz5m8/XC8J3kfOu/t4a8UCyDb/Vsh3ud7L5r3/3M/bd55D/M+eN6v/X7D9bPLxXvE/ciieb9On3fes7yPnPfHH+ex4bzzHuR97Lw38857mPeB896Gz3v+3xXek7zf/df71RP2OfczfsjKe6z33vPenn/W6pbzznuM95Hz/gX3c+ad90jvnef9zW+a2XPeeU/x/uAXmPfmfsZtGt5jvXef9+3uLL7+fbK8Z3gfOu/74X0777wHeu87723333D96HLxHuF93Lw38857tPeu897MO+9x3ofNezPvvGd77znvrZ3yOZN3LxfvAd7vz3t37ofNO+9p3jvOezPvvEd6v/v0Pr4zc8inxN9fB95TvXeY98u88x55P3LIvF/mnfdk7yq59K4977yLd97FO+/inXfxzrt455138c67eOddvPMu3nkX77zzLt55F++8i3fexTvv4p133sU77+Kdd/HOu3jnXbzzLt5551288y7eeRfvvIt33sU777yLd97FO+/inXfxzrt451288867eOddvPMu3nkX77yLd955F++8i3fexTvv4p138c477+Kdd/HOu3jnXbzzLt55d9Fdc955F++8i3fexTvv4p138c477+Kdd/HOu3jnXbzzLt5551288y7eeRfvvIt33sU77+Kdd97FO+/inXfxzrt451288867eOddvPMu3nkX77yLd95deteed97FO+/inXfxzrt451288867eOddvPMu3nkX77yLd955F++8i3fexTvv4p138c67i+6a8867eOddvPMu3nkX77yLd955F++8i3fexTvv4p138c477+Kdd/HOu3jnXbzzLt55F++88y7eeRfvvIt33sU77+Kdd97FO+/inXfxzrt451288+7Su/a88y7eeRfvvIt33sU77+Kdd97FO+/inXfxzrt451288867eOddvPMu3nkX77yLd955F++8i3fexTvv4p138c67eOedd/HOu3jnXbzzLt55F++88y7eeRfvvIt33sU77+Kdd/HOO+/inXfxzrt45128J/YPTJlNkNDRatEAAAAASUVORK5CYII=",
+      "sha256:af9efe2a928416492b9ba3d42f9ad5b59b2ee5f1056aaec100c50996357534b4": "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",
+      "sha256:2d68bb38d35226a32dd34caa50a97d0a3d409fca0f31c52a1274ea8bf02cbcfa": "iVBORw0KGgoAAAANSUhEUgAAAAQAAACoCAAAAADiRBA3AAAAEElEQVR42mNgGAWjYBRQCgADSAAB+9GuMQAAAABJRU5ErkJggg==",
+      "sha256:699e7ed058f624a14aaed27325eb25f6ec176d8d0996ab07618dea0ac4dd5403": "iVBORw0KGgoAAAANSUhEUgAAAXsAAACoCAAAAAAkiBHiAAACBElEQVR42u3Zu27DMBAEwPv/n3aaxEZSOCa5IglxtrrKh4wW0YNVVfWQFSn27NkLe/bCnr2wZy/s2Qt79sKevbBnL+zZs8fAnr2wZy/s2Qt79sKevbBnL+zZC3v2wp49e2HPXtizF/bshT17Yc9e2LMX9uyFPXthz569sGcv7NkLe/bCnr2wZy/s2Qt79sKePXv27NkLe/bCnr2wZy/s2Qt79sKevbBnL+zZsxf27IU9e2HPXtizF/bshT17Yc9e2LMX9uzZC3v2wp69sGf//gf/Dr+mejM98tPW69L2x0J2TJfZq/2/68L2at8wXWXf/pdNvm4brMva18f2ap+3V/uWdUvs1f6bvjao/ZGPO0vs1f6HvtR+We1r/9rf8i4dtK/X+5raf7Iuaq/2TVPOXu1b1yXtj/841jhdYb8V38b/rmL2at88XWB/4m2za13KXu3bp7y92k8+r63Xz6n95PPaRO2Pu25Z+8OPQhqnjL3a96yL2qt9+xd8tV/3BT9ee487Hx9cxR4w1X72ea3arzuvba69l9uUvdqvO69V+8514/Zqv+68Nlr7o67bsH09zwHUfvZ5rdp3rxu1n1v7e92lx+3Vvnddxl7te6ZBe7UfWBexB9k1jdkP1N7LbcRe7fumIfvnA6ba96wbtFf7Vee1t6j9yuvWb6/2685rr6n9OdftC12x0N4DX4gEAAAAAElFTkSuQmCC"
+    }
+  }
+}

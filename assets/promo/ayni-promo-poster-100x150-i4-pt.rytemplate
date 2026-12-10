@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 2,
+  "id": "4C9AY323FESBMZTHKG9MVPRV9R",
+  "name": "Ayni Commons poster 100 × 150 mm · I4 Large shapes · Português (Brasil)",
+  "media": {
+    "size": {
+      "width": 100000,
+      "length": 150000
+    },
+    "kind": "die-cut",
+    "dpi": "use-printer"
+  },
+  "margins": {
+    "top": 2000,
+    "right": 2000,
+    "bottom": 2000,
+    "left": 2000
+  },
+  "variables": [],
+  "elements": [
+    {
+      "type": "image",
+      "id": "art-0",
+      "frame": {
+        "x": 2127,
+        "y": 4004,
+        "w": 50425,
+        "h": 45545
+      },
+      "locked": true,
+      "source": "sha256:6fbb32c99d8247a58f3d0beca2ae95f26289e4ba1081490db21448f3a99f9a63",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "image",
+      "id": "ayni-lockup",
+      "frame": {
+        "x": 6000,
+        "y": 55000,
+        "w": 43918,
+        "h": 7382
+      },
+      "locked": true,
+      "source": "sha256:3f885221289707f1d432d43895059baf1230393ee9d610cf5e0b6225556fc4c8",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "frame": {
+        "x": 6000,
+        "y": 65500,
+        "w": 46000,
+        "h": 20640
+      },
+      "locked": true,
+      "text": "Trabalho compartilhado cresce quando passa adiante.",
+      "sizePt": 12,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "body",
+      "frame": {
+        "x": 6000,
+        "y": 87500,
+        "w": 46000,
+        "h": 24080
+      },
+      "locked": true,
+      "text": "Ayni é uma prática andina de reciprocidade: a ajuda recebida é devolvida quando outras pessoas precisam. Dela vem o nome do Ayni Commons, uma casa para software e hardware abertos.",
+      "sizePt": 8,
+      "weight": 500,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "invite",
+      "frame": {
+        "x": 6000,
+        "y": 113000,
+        "w": 46000,
+        "h": 7740
+      },
+      "locked": true,
+      "text": "Pegue um adesivo à direita. Cada um esconde um passo.",
+      "sizePt": 9,
+      "weight": 700,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "qr",
+      "id": "qr",
+      "frame": {
+        "x": 5500,
+        "y": 123000,
+        "w": 20646,
+        "h": 20646
+      },
+      "locked": true,
+      "payload": {
+        "format": "url",
+        "url": "https://ayni-cmns.org/pt/"
+      },
+      "ecc": "M",
+      "minModuleUm": 625
+    },
+    {
+      "type": "text",
+      "id": "url",
+      "frame": {
+        "x": 27446,
+        "y": 127500,
+        "w": 24554,
+        "h": 3230
+      },
+      "locked": true,
+      "text": "ayni-cmns.org/pt",
+      "sizePt": 7.5,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "scan",
+      "frame": {
+        "x": 27446,
+        "y": 131130,
+        "w": 24554,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "Escaneie para ver os projetos membros.",
+      "sizePt": 7.5,
+      "weight": 500,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "line",
+      "id": "spot1-tl-h",
+      "frame": {
+        "x": 54500,
+        "y": 6500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-tl-v",
+      "frame": {
+        "x": 54500,
+        "y": 6500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-tr-h",
+      "frame": {
+        "x": 94300,
+        "y": 6500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-tr-v",
+      "frame": {
+        "x": 97125,
+        "y": 6500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-bl-h",
+      "frame": {
+        "x": 54500,
+        "y": 39125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-bl-v",
+      "frame": {
+        "x": 54500,
+        "y": 36300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-br-h",
+      "frame": {
+        "x": 94300,
+        "y": 39125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot1-br-v",
+      "frame": {
+        "x": 97125,
+        "y": 36300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "text",
+      "id": "spot1-num",
+      "frame": {
+        "x": 58500,
+        "y": 9900,
+        "w": 7000,
+        "h": 10330
+      },
+      "locked": true,
+      "text": "1",
+      "sizePt": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot1-head",
+      "frame": {
+        "x": 66000,
+        "y": 10700,
+        "w": 27500,
+        "h": 8600
+      },
+      "locked": true,
+      "text": "Pegue um.",
+      "sizePt": 10,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot1-line",
+      "frame": {
+        "x": 58500,
+        "y": 23700,
+        "w": 35000,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "Guarde ou cole onde as pessoas possam vê-lo.",
+      "sizePt": 7.5,
+      "weight": 600,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "line",
+      "id": "spot2-tl-h",
+      "frame": {
+        "x": 54500,
+        "y": 57500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-tl-v",
+      "frame": {
+        "x": 54500,
+        "y": 57500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-tr-h",
+      "frame": {
+        "x": 94300,
+        "y": 57500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-tr-v",
+      "frame": {
+        "x": 97125,
+        "y": 57500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-bl-h",
+      "frame": {
+        "x": 54500,
+        "y": 90125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-bl-v",
+      "frame": {
+        "x": 54500,
+        "y": 87300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-br-h",
+      "frame": {
+        "x": 94300,
+        "y": 90125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot2-br-v",
+      "frame": {
+        "x": 97125,
+        "y": 87300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "text",
+      "id": "spot2-num",
+      "frame": {
+        "x": 58500,
+        "y": 60900,
+        "w": 7000,
+        "h": 10330
+      },
+      "locked": true,
+      "text": "2",
+      "sizePt": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot2-head",
+      "frame": {
+        "x": 66000,
+        "y": 61700,
+        "w": 27500,
+        "h": 8600
+      },
+      "locked": true,
+      "text": "Dê um de presente.",
+      "sizePt": 10,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot2-line",
+      "frame": {
+        "x": 58500,
+        "y": 74700,
+        "w": 35000,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "A quem conserta, constrói ou compartilha.",
+      "sizePt": 7.5,
+      "weight": 600,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "line",
+      "id": "spot3-tl-h",
+      "frame": {
+        "x": 54500,
+        "y": 108500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-tl-v",
+      "frame": {
+        "x": 54500,
+        "y": 108500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-tr-h",
+      "frame": {
+        "x": 94300,
+        "y": 108500,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-tr-v",
+      "frame": {
+        "x": 97125,
+        "y": 108500,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-bl-h",
+      "frame": {
+        "x": 54500,
+        "y": 141125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-bl-v",
+      "frame": {
+        "x": 54500,
+        "y": 138300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-br-h",
+      "frame": {
+        "x": 94300,
+        "y": 141125,
+        "w": 3200,
+        "h": 375
+      },
+      "locked": true,
+      "x2": 3200,
+      "y2": 0,
+      "thicknessUm": 375
+    },
+    {
+      "type": "line",
+      "id": "spot3-br-v",
+      "frame": {
+        "x": 97125,
+        "y": 138300,
+        "w": 375,
+        "h": 3200
+      },
+      "locked": true,
+      "x2": 0,
+      "y2": 3200,
+      "thicknessUm": 375
+    },
+    {
+      "type": "text",
+      "id": "spot3-num",
+      "frame": {
+        "x": 58500,
+        "y": 111900,
+        "w": 7000,
+        "h": 10330
+      },
+      "locked": true,
+      "text": "3",
+      "sizePt": 24,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot3-head",
+      "frame": {
+        "x": 66000,
+        "y": 112700,
+        "w": 27500,
+        "h": 8600
+      },
+      "locked": true,
+      "text": "Passe este cartaz adiante.",
+      "sizePt": 10,
+      "weight": 800,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    },
+    {
+      "type": "text",
+      "id": "spot3-line",
+      "frame": {
+        "x": 58500,
+        "y": 125700,
+        "w": 35000,
+        "h": 9690
+      },
+      "locked": true,
+      "text": "Ou cole onde a próxima pessoa vai encontrá-lo.",
+      "sizePt": 7.5,
+      "weight": 600,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    }
+  ],
+  "meta": {
+    "created": "2026-12-10T00:00:00Z",
+    "modified": "2026-12-10T00:00:00Z",
+    "tags": [
+      "ayni-commons",
+      "promo",
+      "size:100x150",
+      "stock:white",
+      "lang:pt",
+      "final"
+    ],
+    "template": true,
+    "images": {
+      "sha256:3f885221289707f1d432d43895059baf1230393ee9d610cf5e0b6225556fc4c8": "iVBORw0KGgoAAAANSUhEUgAAAV8AAAA7CAAAAAD5zNalAAADBklEQVR42u3b23ajMAwF0PP/P60+dCUFrMuRbytOxUsnDDV4W9hCpJDaVm6I/hdltNa3gJf5onw3+BbwIl+U7xbfAl7ii/Jd7fvHXNts3zdr+a71LeAVvlfU8l3ha32obYLvXXSz7xdNSOD2JzoMjGYcXgMYb/4TfJF6jlYAMOoLp+2DiEHMDingWb4R7yHAICdAZH0x3Rc4EBhcB+nuzOk9Eb2HAIOaALHZN1zYjgEGM4UmevN74PzO65d0ti/ySxb+im62xfvj9efzeOqWgpe43VpXm359ajsbJYXQGteO9teR9C1/9YVBgVu30I6f6WuDa5PyvXUzcG7n17oat62M8/uUoS86fMULyKcvjG4HKbF2hynDdNndHNOc36TUL9HYf92JMHwzwHB8od9bytVzvmFiDGfTj5C4lSBXbPYu8A1mVHT7xmufq9eeCfQQxG0/w+A1Yl4sSBaY9lUWgsf+rK+I0cPnmfR/inctud235RVh+CZ8TSM9OuHBZEs+EnbWGmDPF/HYNQ26+RmCKT7lqwWwecyYr/jNxByOb9C2mL32faXPVwhf+VBfIXwR+t5+hQhfFhhBJo8lvmAMNvm2fiDCN+cLOAm5OeV9ia/4+S9iX0zwlT5fHOArbv5rMjK+cCuISmVizDdlsM/3UVEgw5QJYCAOYKcu4fp69Z0PWt/a62OngU/3xUJf0PmZUqklgzQO4KiCOOYrMGtyg88XvC+4/LfLV6b4UmUf8Qe4LUh7z62DvkzbrK8fomEABxXaUV8nOyHKRN2+QpSgnILRPF9rhXfeMuV8JZjb3TLyNF9xfb36JAcYfPdjpa/YL4+d+vqob9w2+XyR8QXDK75n3tdbBOyMe9Q3bNt6vrg/H4ObYEdejM955estsOteA6favnJnE7AB4LO+mTf3/TyDN+iL8k08oBVvxpej6/c97FulS33JAmTx8r7Y5CvlCyoOkU5Y/ukfeSHFduAX9I/yLeAe3wRa+a71LeC8b4qsfDf6FjDhmwQr342+BZzjglQAz91+AKKt5Z5IbNRWAAAAAElFTkSuQmCC",
+      "sha256:6fbb32c99d8247a58f3d0beca2ae95f26289e4ba1081490db21448f3a99f9a63": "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"
+    }
+  }
+}

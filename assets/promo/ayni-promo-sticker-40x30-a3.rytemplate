@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "id": "5CNRD17C1HFJR2N9MEYAB6J98F",
+  "name": "Ayni Commons sticker 40 × 30 mm · A3 Stacked lockup",
+  "media": {
+    "size": {
+      "width": 40000,
+      "length": 30000
+    },
+    "kind": "die-cut",
+    "dpi": "use-printer"
+  },
+  "margins": {
+    "top": 500,
+    "right": 500,
+    "bottom": 500,
+    "left": 500
+  },
+  "variables": [],
+  "elements": [
+    {
+      "type": "image",
+      "id": "ayni-lockup",
+      "frame": {
+        "x": 3414,
+        "y": 4300,
+        "w": 33283,
+        "h": 19019
+      },
+      "locked": true,
+      "source": "sha256:b385d41d9ce7463cfd07a421e8dca4e164cc085bc1b3414f2c778246afd9e5f2",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "line",
+      "id": "rule",
+      "frame": {
+        "x": 3414,
+        "y": 25100,
+        "w": 33173,
+        "h": 626
+      },
+      "locked": true,
+      "x2": 33173,
+      "y2": 0,
+      "thicknessUm": 626
+    }
+  ],
+  "printDefaults": {
+    "printMethod": "thermal-transfer"
+  },
+  "meta": {
+    "created": "2026-12-10T00:00:00Z",
+    "modified": "2026-12-10T00:00:00Z",
+    "tags": [
+      "ayni-commons",
+      "promo",
+      "size:40x30",
+      "stock:silver",
+      "stock:holographic",
+      "lang:any",
+      "final"
+    ],
+    "template": true,
+    "images": {
+      "sha256:b385d41d9ce7463cfd07a421e8dca4e164cc085bc1b3414f2c778246afd9e5f2": "iVBORw0KGgoAAAANSUhEUgAAAQoAAACYCAAAAAA5efjpAAAEAklEQVR42u3d2Y6rMAwG4P/9X9pHOjPSAPGS3Vnci7Y0aYi/BrJUAlA8fh9YpAoICiLg7zkoguJXAo+XoAiKHwI8X4MiKP4L4PUmKK6nwJsCQREUv/Hj8zYorqZASoG7KZiN2yg+wbtbuFPI2/dQpJE7WzhTmB/dQMGG7WrhSpH76dkUQsyezWIxCrqPQo7Yz8KPoiLpRAo1XC8LL4r61LMorFh9LNbc6TUUsFsF7qFAS/o5FNYE1GuC6kaByuSTKKAvY8JtldORAuWpZ1EAWrR66sEUKEo8jQJQwlUTT6dAbtp5FIAcr5Z2BQUykk6kQBkFguICCj1ab4ugcKGwYnW2CAoPCjtSX4ugcKDIiBOuFvCUQAXXzRQ4jSIzyKBYollgKQnXZrEDBU6iyA8wKFawgJtEUJjhuVlgsUZxI0W37DtRoAcFzqXo+oVdKNCHAqdS0I0UNXH5WATFNIq6qFwsgmIWRW1MHhZBMYmiOiI4WCxKQadRoDcFDqMY/931KNCfAkdRzPn2WhQYQYGDKOZ9fx0KjKHAMRR0IUWHQCZbBMVwii5hzLUIitEUnYKYahEUgyl6hYCZFmtT0PYUGE2B3Smci/KgwHgK7E2xQGGzKTCDAjtTLFLcTArMoUBQbETRv+azLIJiGMWIek+yCIpRFGNqPcciKAZRDKozplhsQUH7UWA2BbajWLnk0Qt6Wz6CIiiCIiiCIiiCYhmKBe5I2ouixxKkOlK8nsLzuqqVFBhC4Xw10TYK9DxXeF9C04lCOzg8L89dTPFTzSEU/NYOFGg6JGQJ5nSi9DmP92wG67iUaqRkfVJ8Kyts/b5yF1HVz6TCVVe/+eVbe74ySN1eTrnJqexBke7EogBfTaVRvPMw59JHy/zsA1wG9rL4sMuF0M+/KUg5uN8U4KuZN+hK+ha2v6HyDPxF0YVe7PuhRkH8r853kGUUchHaImZxBrIq/LwFNdJfnD9CuDKoloJvTvw5AFl7rnz7OoK46jDRCEG3UCQswvEm117LQMUVhvrjKobdKD5NkgootAK+xCUU6qmyLwVmUCjl8vfg1uognE47UZAzRdL/QJ80nUzBjSusC/G3ULBDrEUoKB1XwGwWuV2ssYTxHiT6U7zH6TAufNpMwd0IHc49CF/PZOLBbVLuGDR3Zqqc05spkLm3dFouTCDtiZ5NQdzwt3iAVNmjw6Bg5mvS0dODQu6b5HF1O0WyhGC1QWRSELQVmFIKMmeQTRSZ5YKdusEcELRQ8JNxfV2hiSKvXPCTdFgDgjYK+X8QeRDTQkHIKBdsVvGODPq6XLqROSVXP/9Umd2HkBd5xTIbfzItfwHe9vfxLRJBkUuxyR+/MynoeoqrJHIo6JLHP0egFDqf3A+lAAAAAElFTkSuQmCC"
+    }
+  }
+}

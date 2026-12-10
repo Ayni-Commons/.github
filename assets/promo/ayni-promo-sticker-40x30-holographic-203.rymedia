@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "ayni-promo-sticker-40x30-holographic-203",
+  "name": "Ayni Commons promo sticker 40 × 30 mm · Holographic stock · 203 dpi",
+  "kind": "die-cut",
+  "size": {
+    "width": 40000,
+    "length": 30000
+  },
+  "gapOrMark": 3000,
+  "labelsAcross": 1,
+  "columnGap": 0,
+  "cornerRadius": 2000,
+  "margins": {
+    "top": 500,
+    "right": 500,
+    "bottom": 500,
+    "left": 500
+  },
+  "dpi": {
+    "fixed": {
+      "x": 203,
+      "y": 203
+    }
+  },
+  "options": {
+    "mediaTracking": "gap",
+    "printMethod": "thermal-transfer"
+  }
+}

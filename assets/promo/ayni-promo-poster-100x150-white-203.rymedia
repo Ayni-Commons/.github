@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ayni-promo-poster-100x150-white-203",
+  "name": "Ayni Commons promo poster 100 × 150 mm · White stock · 203 dpi",
+  "kind": "die-cut",
+  "size": {
+    "width": 100000,
+    "length": 150000
+  },
+  "gapOrMark": 3000,
+  "labelsAcross": 1,
+  "columnGap": 0,
+  "cornerRadius": 2000,
+  "margins": {
+    "top": 2000,
+    "right": 2000,
+    "bottom": 2000,
+    "left": 2000
+  },
+  "dpi": {
+    "fixed": {
+      "x": 203,
+      "y": 203
+    }
+  },
+  "options": {
+    "mediaTracking": "gap"
+  }
+}

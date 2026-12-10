@@ -1,0 +1,308 @@
+{
+  "project": "ayni-commons",
+  "source": "projects/ayni-commons/print/promo/final",
+  "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+  "files": [
+    {
+      "path": "README.md",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "a8436cb43fe9793790c15a39b1b56f3b7f2b138693a6948e95985eea5386da4a",
+      "bytes": 3570
+    },
+    {
+      "path": "ayni-promo-poster-100x150-i4-pt.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "16998a7519146faa42515bfb2eb6a941839d4b831798610267044cf62cd106f0",
+      "bytes": 13180
+    },
+    {
+      "path": "ayni-promo-poster-100x150-i4-pt.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "f1eb177636c3f17e8bb562673b1182829ece8206245afb9756cd72e522d70eda",
+      "bytes": 13034
+    },
+    {
+      "path": "ayni-promo-poster-100x150-i4-pt.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "87214b455c3fa8bc4062c2f22c0aca0e3f67d10a4a882b87c04940131fb6e468",
+      "bytes": 16485
+    },
+    {
+      "path": "ayni-promo-poster-100x150-i4.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "e6165121dfa2a66fc15a2232e10844653bb8fab13a6a4f3378762d5eb9f61d51",
+      "bytes": 12610
+    },
+    {
+      "path": "ayni-promo-poster-100x150-i4.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "9480bc848f80b82842e648e01ea6ecc978847a138a7a5321378b4c93b646d75f",
+      "bytes": 12294
+    },
+    {
+      "path": "ayni-promo-poster-100x150-i4.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "ca3711a835326e6d981cc3f0633c23823b38218c9a5ecd8449d3b8b7f7a0586f",
+      "bytes": 16409
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r4-pt.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "7ad18e983561aec60c85f20b86064801f111105893fdc8a9b086bd2feb321774",
+      "bytes": 13611
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r4-pt.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "dd63c557896c7684ade3a9a0b067899487e0710b8ddc2574e37139c7294428c6",
+      "bytes": 13407
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r4-pt.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "126b4b5ed9da3b0e0ea1488823ff6ce27969ca4ae0fe892c02c866341c1e3ac4",
+      "bytes": 18131
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r4.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "7a94aa44b1dec4b455aceb57a86318e4e3109f50280ef9007d576d3f11e99766",
+      "bytes": 12975
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r4.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "c1d1db99c424e5aee9f19cb20391a4bdd4536be2b52402cf80b68aeb3f7f4337",
+      "bytes": 12553
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r4.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "ac318f71305b44557367c9ae062f13c695c82752ba252fdd773d1485a5621a28",
+      "bytes": 18055
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r6c-pt.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "6e7ed09c92715bcef5cccc91b0088b6c2b30562bea5d74bc5a245a089bc3eb34",
+      "bytes": 15869
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r6c-pt.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "3d8abeae8ee6b3fb9f99ed8e7270d8d932ea1add71c5f853bd8a67265704e212",
+      "bytes": 16021
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r6c-pt.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "45dcd68795d00b5d3f754931144ffe8686838278c53229ac36913efade1a353d",
+      "bytes": 23595
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r6c.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "8cec86a1a12eacb5b71f62c8fe832dc0f73fc2dcb4b1409e18a6ed248b0afda9",
+      "bytes": 15160
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r6c.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "c4f83dbece76956051a1952e65e00c89b0f0702d2e4d3c75d9b3300a3bf6951c",
+      "bytes": 15143
+    },
+    {
+      "path": "ayni-promo-poster-100x150-r6c.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "9e6439135124ce61807d91a404397d41182de77aabbeb2ac05739c76f4202103",
+      "bytes": 23635
+    },
+    {
+      "path": "ayni-promo-poster-100x150-white-203.rymedia",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "130681fe3e93f8144522dce34873e8123e1c548c9604393aff12fce95ab381be",
+      "bytes": 523
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-a1b.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "46a912c54a314532d5842f73a03c477b3395861c6a6cd7198126ea8240905f16",
+      "bytes": 1593
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-a1b.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "bc0c58b6b89c9d2cdbd5f1242035c3fa11cadd1a9ae1a5d1b40c7ad37779145b",
+      "bytes": 981
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-a1b.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "458101b0a64cbfae25b0c4ec709ea921f8af950df5946ef4e668ff2aed5ac8f0",
+      "bytes": 2311
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-a3.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "7829b5b6d609d6fa4df506cb8072ddde324584a12e71d21ca84b5697a4ae67aa",
+      "bytes": 1681
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-a3.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "109c282083a1cacae014495144cdcb82580c6dd51c9f8229fd5a1205dff5bfea",
+      "bytes": 1047
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-a3.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "af922554fd3e06a5d99fa61858c2d2ccef8f19c93e1fb7e05906f8b56bca529a",
+      "bytes": 2844
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-b3r-name.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "1c72b5b0866465a865c26af5e56df28e4c414f8c2d609a8280512d09537389ad",
+      "bytes": 1402
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-b3r-name.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "0b747e342bd70b791376514443ecfbc892b8074f73b6670ef297f6023f6e54f4",
+      "bytes": 735
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-b3r-name.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "1f1f7ffecfb9c99c3bb8d36cd3e2141996371e256f0b5a6db270efd2da333991",
+      "bytes": 1975
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e2-pt.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "21b19f61643a9aee80bd010ba233cfd4ae061193e6649f9829e2e70cc9ce373e",
+      "bytes": 1982
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e2-pt.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "9a09a161bc703716888bf45896f3973ca1e01caef92a6024af0d71185b05ffce",
+      "bytes": 1342
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e2-pt.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "ceead14a7343c52a3b03f8d95266eed22a95af3a8e970e06f94625fb57cfb5c0",
+      "bytes": 2635
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e2.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "1391789523a6377f73f8790e5b909df67d8bded3dc16cfd7e3e2f00c4cb885eb",
+      "bytes": 1965
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e2.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "ea224acb2a9a04c3f7397278532b766abb1928b7a762429528111032607e91f0",
+      "bytes": 1313
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e2.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "5dec90fa5fe8cab16af87cc9368925af6005409c76eab00fabf47aeb18632663",
+      "bytes": 2605
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e3-pt.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "46bf3ebdd0fe293481a0d7291bba1bbc5789a88d806b46d4e815f31b06caf703",
+      "bytes": 2037
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e3-pt.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "978fbb44e78fe0adbd3820288b71020461903505818e22195dd2c74775ad1650",
+      "bytes": 1382
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e3-pt.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "59ec19d73705d2fa713abc813d6e1e5a101bb882fbf9bc7236aa6bc0ee10fe68",
+      "bytes": 2648
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e3.pdf",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "a299a7d2532acefe4832ec53535e876b47a52421e156fedf400a06fa58d0226a",
+      "bytes": 1990
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e3.png",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "395c8142925ae7a5b3a387953c1f7199ef4b7d330412cdb3e4db66bd279d4742",
+      "bytes": 1351
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-e3.rytemplate",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "097f789432fe332db82a780fcc8690b9fce39bf1e28e5f1a2c2abfb0c868a640",
+      "bytes": 2618
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-holographic-203.rymedia",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "08f1da48a59a3496569a9def68c8349bf1040e7c4108a365935f3e3752ddd94f",
+      "bytes": 566
+    },
+    {
+      "path": "ayni-promo-sticker-40x30-silver-203.rymedia",
+      "project": "ayni-commons",
+      "hub_commit": "e4078854dffb64724bfd559de657273498d8a539",
+      "sha256": "0609f80f10214a3aa47293896d4732f8109b24f35c3e64d6fad641c6ccd8807f",
+      "bytes": 556
+    }
+  ]
+}

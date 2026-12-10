@@ -2,6 +2,8 @@
 
 Finished artwork, copied one way from its source. Use follows the [brand-use permission](../../BRAND-USE.md);
 the artwork is not under an open licence.
+The promotional posters, labels and stickers in [`../promo/`](../promo/) are under CC BY-NC-ND 4.0; the files in this
+folder are not.
 
 ## One-colour versions
 

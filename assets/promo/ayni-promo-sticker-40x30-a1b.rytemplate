@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "id": "3QPTHSM0KDNKWB683P13SWBDVC",
+  "name": "Ayni Commons sticker 40 × 30 mm · A1b Mark",
+  "media": {
+    "size": {
+      "width": 40000,
+      "length": 30000
+    },
+    "kind": "die-cut",
+    "dpi": "use-printer"
+  },
+  "margins": {
+    "top": 500,
+    "right": 500,
+    "bottom": 500,
+    "left": 500
+  },
+  "variables": [],
+  "elements": [
+    {
+      "type": "image",
+      "id": "ayni-mark",
+      "frame": {
+        "x": 6783,
+        "y": 2500,
+        "w": 26401,
+        "h": 25025
+      },
+      "locked": true,
+      "source": "sha256:d90dff4dfa437ac70c4a10129f5fa972da5fdf7b62ee7f393a8c5cda67e9a785",
+      "fit": "contain",
+      "threshold": 128
+    }
+  ],
+  "printDefaults": {
+    "printMethod": "thermal-transfer"
+  },
+  "meta": {
+    "created": "2026-12-10T00:00:00Z",
+    "modified": "2026-12-10T00:00:00Z",
+    "tags": [
+      "ayni-commons",
+      "promo",
+      "size:40x30",
+      "stock:silver",
+      "stock:holographic",
+      "lang:any",
+      "final"
+    ],
+    "template": true,
+    "images": {
+      "sha256:d90dff4dfa437ac70c4a10129f5fa972da5fdf7b62ee7f393a8c5cda67e9a785": "iVBORw0KGgoAAAANSUhEUgAAANMAAADICAAAAABXfYtdAAADLElEQVR42u3Z0W7jQAxD0fv/P+193t20iTWkhvGoT0FjjXjAAjVsruf90LuEMeWa4NXHMYWZ+MvEmDJN/GNiTIkm/jMxpjwTL0yMKc3ESxNjyjLxg4kxJZn40cSYckz8YmJMKSZ+NTGmDBNvTIwpwcRbE2Pab+IDE99s+uD3X2D6OXoDqsH0+VfRpl9z21F20+1vQ03vQptRZlP1gjjTB4mtqDGpSF6U0yS4KsT0aVgfymfSXbjddCOpC+Uyya/daLoX04PymFyXbzHdzuhAjcmQ0IAymBpmGk21eHKU3NQ31mIqZxOjxKb2SbNpJZgUJTXtGraZWDSRaWLPsM20dD+gvZkQm2ifNZpWni6on0zITXSOWk0L7yr0rzkMJpomzSbK72kxvOG1mPAP2k1QzFYetJugmK08uMeEca7BBLVw1bmNJjxjLSYopSuO7TYhn2oyQSVebSrChHKozQSFfKWhHBOimUYT3A9YmQkzsT7SasJkYkxKUy2eHTUmTTg3akyiaGbUmG4HQz0aYDLMGk3YTWSaTNMmEw0mEk3GeYOJFhN5JvMJYhNNJsa0YpLk8aHGJE1jQ41Jm8WFGtPnSWg9qcfUfdSSiXYTIaYdh5VNbDARYdp1XMnEFhNjYivJgzreZAmgP/N0k+m/if7v+WyT7TZafe7ZJjab2GeyPd8wmNhuYpfJ+FhXbiLAxB6T822W2kSEiTFtJYkXHGuyk7QrTjU1kKRLDjW1kJRrzjQRZqLRdF0pRZFSk3ATMSTdrgNNnSTZtvNMhJroMF1XUFEE1aRaSFJNoo0k1SRaSVRNmp1E1aRZSlZNkq1k1SRZe5RpE0mx+CTTNpJg9UGmjaT15eeY+BITFtN15RVFXk3L+wmsaTUAgTWtJiCxpsUIJNa0mIHImtZCEFnTWoojTBmkpRwnmFJIK0kOMOWQFrI838SXmtCYriu2KGJrqscht6ZyHnJrKgciuKZqIoJrqkYiuaZiJpJrKoZ6tCmSVIv1ZFMoqRTswaZYUiXac008xETRdF3pRZFeUyEd8TXdj0d8TffzkV/T7YDk13Q74TNN+aS7qEeavoF0E/UHeGzBuYa/kIsAAAAASUVORK5CYII="
+    }
+  }
+}
