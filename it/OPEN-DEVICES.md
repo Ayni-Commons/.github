@@ -1,5 +1,5 @@
 # Dispositivi aperti
-Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+Versione 0.9 · Ayni Commons, in incubazione · 2026-12-04
 
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../OPEN-DEVICES.md).
@@ -9,10 +9,10 @@ Questo file è per i progetti membri che producono un dispositivo, e per il soft
 ## 1. L'idea
 
 1. Ognuno è libero di capire come funzionano i dispositivi che usa ogni giorno, alla profondità che sceglie.
-2. Hai sempre la possibilità di capire. Una persona può leggere ogni livello che è stato scritto, senza account, senza pagare e senza impegni.
+2. Hai sempre la possibilità di capire. Una persona può leggere ogni livello che è stato scritto, senza account, senza pagare e senza dover accettare nulla.
 3. Un dispositivo è chiaro dal primo giorno. Una persona può configurare, usare, farsi aiutare con il dispositivo e smettere di usarlo leggendo solo il primo livello della sezione 2 e la guida per l'utente a cui rimanda. Ogni livello più profondo è un invito a saperne di più, con i tempi di chi legge.
 4. Questo è un dovere del progetto, e chiunque può controllarlo. Se una funzione richiede a chi legge di studiare i file di progettazione o il sorgente, il progetto non l'ha rispettato.
-5. Dove il livello 2 o 3 non è ancora scritto, il progetto lo dice e indica una data. Non lascia un vuoto silenzioso. Il livello 4 non ha nessun «non ancora» (sezione 2).
+5. Dove il livello 2 o 3 non è ancora scritto, il progetto lo dice e indica una data. Non lascia un vuoto silenzioso. Il livello 2 c'è entro il primo giorno in cui il dispositivo viene venduto o spedito, e il livello 4 non ha nessun «non ancora» (sezione 2).
 
 ## 2. I livelli della documentazione
 
@@ -44,7 +44,8 @@ Regole per tutti i livelli:
 - I livelli sono gratuiti da leggere. Nessuno sta dietro un login, un pagamento o un modulo.
 - Ogni livello dice quale versione del dispositivo e del firmware descrive. Un documento che non corrisponde più è segnalato.
 - Il livello 4 è pubblicato entro il giorno in cui il dispositivo viene venduto o spedito. Per un dispositivo, «non ancora» non vale mai per questo livello.
-- I livelli 2 e 3 possono essere segnati come «previsti», con un elenco di ciò che manca e una data.
+- Il livello 2 è pubblicato entro il primo giorno in cui il dispositivo viene venduto o spedito. Prima di quel giorno può essere segnato come «previsto», con una data.
+- Il livello 3 può essere segnato come «previsto», con un elenco di ciò che manca e una data.
 - Un'immagine o un diagramma ha una descrizione testuale.
 - Il README ha una piccola tabella: una riga per ogni livello, «presente», «parziale» o «previsto».
 
@@ -52,7 +53,7 @@ Regole per tutti i livelli:
 
 Il dispositivo di un progetto membro rispetta queste regole.
 
-1. **Funziona offline.** Il suo compito principale non richiede né rete né account. Il compito principale è tutto ciò che il livello 1 dice che il dispositivo fa, tranne ciò che per sua natura ha bisogno del server di qualcun altro. Se qualcosa ha bisogno della rete, il livello 1 dice esattamente per cosa. Il dispositivo si avvia comunque, e le sue funzioni offline continuano a funzionare, quando quel servizio non c'è più.
+1. **Funziona offline.** Il suo compito principale non richiede né rete né account. Il compito principale è tutto ciò che il livello 1, il README o le pagine di vendita dicono che il dispositivo fa, tranne ciò che per sua natura ha bisogno del server di qualcun altro. Se qualcosa ha bisogno della rete, il livello 1 dice esattamente per cosa. Il dispositivo si avvia comunque, e le sue funzioni offline continuano a funzionare, quando quel servizio non c'è più.
 2. **Nessun account richiesto.** Un account può esistere per un servizio a pagamento facoltativo. Non serve mai per configurare o usare il compito principale.
 3. **Nessuno spegnimento a distanza.** Il progetto non costruisce un modo per spegnere, bloccare o rallentare a distanza un dispositivo che ha venduto, regalato, prestato o noleggiato. E non ne usa nemmeno uno.
 4. **Nessun arresto quando un servizio finisce.** Se un server, un servizio o un abbonamento finisce, il dispositivo continua a funzionare.
@@ -81,15 +82,15 @@ Un progetto che produce un dispositivo spunta queste voci nel suo README. Una sp
 
 - [ ] Il livello 1, `WHAT-IT-DOES.md`, esiste e sta in una pagina.
 - [ ] Una persona può configurare e usare il dispositivo solo con il livello 1 e la guida per l'utente.
-- [ ] Il livello 4 è pubblicato con una licenza aperta. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
+- [ ] Il livello 4 è pubblicato con una licenza accettata. Vedi [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Licenze.
 - [ ] La tabella del README mostra lo stato di ogni livello, e le date per quelli previsti.
 - [ ] Il compito principale si svolge senza rete e senza account.
 - [ ] Tutto ciò che ha bisogno di una rete è indicato nel livello 1.
-- [ ] Non esiste nessuno spegnimento o blocco a distanza.
+- [ ] Non esiste nessuno spegnimento, blocco o rallentamento a distanza.
 - [ ] Il livello 1 dice se il proprietario può installare una propria versione compilata, e se no, perché.
 - [ ] Gli aggiornamenti sono facoltativi, e il modo per ripristinare il dispositivo è descritto.
 - [ ] I passaggi di compilazione funzionano su una macchina pulita.
 - [ ] Elenco dei componenti, schemi elettrici, note per aprire il dispositivo e luoghi dove comprare i componenti sono pubblicati.
 - [ ] La data di fine del supporto è annunciata.
 
-Il resto della lista di controllo (licenza, parti chiuse, nota sui dati) è in [Progetti](PROJECTS.md), La lista di controllo. Una spunta che non è vera è un problema. Vedi [Progetti](PROJECTS.md), Quando c'è un problema. Per i livelli 2 e 3, invece, un «non ancora» onesto e con una data non è un problema. Per il livello 4 non è mai ammesso.
+Il resto della lista di controllo (licenza, parti chiuse, nota sui dati) è in [Progetti](PROJECTS.md), La lista di controllo. Una spunta che non è vera è un problema. Vedi [Progetti](PROJECTS.md), Quando c'è un problema. Per il livello 3, e per il livello 2 finché il dispositivo non viene venduto o spedito, un «non ancora» onesto e con una data non è un problema. Non è mai ammesso per il livello 4, né per il livello 2 dopo che il dispositivo è stato venduto o spedito.

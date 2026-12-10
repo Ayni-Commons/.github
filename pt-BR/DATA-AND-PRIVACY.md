@@ -1,5 +1,5 @@
 # Dados e privacidade
-Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+Versão 0.9 · Ayni Commons, em incubação · 2026-12-04
 
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../DATA-AND-PRIVACY.md).
@@ -16,8 +16,8 @@ Este arquivo vale para todo projeto membro e todo serviço do Coletivo. Ele cont
    - exportação dos seus próprios dados.
 3. Um serviço essencial nunca é pago, nunca exige login e nunca depende de consentimento para outra coisa.
 4. Um projeto pode guardar dados técnicos de conexão, como diz a seção 2, e nada além disso.
-5. Um teste: se uma pessoa não conseguir usar, consertar, proteger ou deixar de usar o produto sem ele, ele é essencial.
-6. Um serviço hospedado que o projeto opera pode pedir uma conta. O produto em si, rodando a partir do repositório aberto, nunca precisa de uma.
+5. Um teste: se uma pessoa não conseguir usar, entender, consertar, proteger ou deixar de usar o produto sem ele, ele é essencial.
+6. Um serviço hospedado que o projeto opera, e que não é essencial, pode pedir uma conta. O produto em si, rodando a partir do repositório aberto, nunca precisa de uma.
 
 ## 2. O que nunca acontece
 
@@ -35,7 +35,7 @@ Dados gerados a partir dos dados dos usuários, como um perfil, uma pontuação,
 
 - **Dados pessoais**: qualquer informação sobre uma pessoa ou o dispositivo dela que possa ser ligada a ela. Isso inclui nomes de conta, dados de contato, identificadores de dispositivo, endereços de rede e registros de uso.
 - **Compartilhamento**: deixar que alguém que não seja o dono do projeto tenha ou use dados pessoais, por dinheiro, por um favor ou de graça. Uma empresa-mãe, uma empresa irmã ou uma empresa compradora é de fora.
-- **Ajudante**: um fornecedor que trabalha com os dados apenas por instrução do projeto e para o projeto. Ele não pode usar os dados para nada próprio. Um provedor de hospedagem pode ser um. Entregar dados a um ajudante não é compartilhamento. A nota de dados nomeia cada ajudante (seção 7). Uma empresa ligada ao dono do projeto nunca é um ajudante. Uma ferramenta que usa os dados para os próprios fins não é um ajudante, seja qual for o nome que tenha. Uma ferramenta de análise de uso, de publicidade ou de relatório de falhas pode ser uma dessas ferramentas. Isso vale também para o site de um projeto.
+- **Ajudante**: um fornecedor que trabalha com os dados apenas por instrução do projeto e para o projeto. Ele não pode usar os dados para nada próprio. Um provedor de hospedagem ou um serviço de envio de e-mails, trabalhando sob contrato e por instrução do projeto, pode ser um. Entregar dados a um ajudante não é compartilhamento. A nota de dados nomeia cada ajudante (seção 7). Uma empresa ligada ao dono do projeto nunca é um ajudante. Uma ferramenta que usa os dados para os próprios fins não é um ajudante, seja qual for o nome que tenha. Uma ferramenta de análise de uso, de publicidade ou de relatório de falhas pode ser uma dessas ferramentas. O mesmo teste vale para um provedor de pagamentos: ele só é um ajudante se não usar os dados para nada próprio, e nesse caso a nota de dados o nomeia. Isso vale também para o site de um projeto.
 - **Telemetria**: qualquer dado que um produto envia sobre o seu uso ou o seu dispositivo sem que a pessoa tenha pedido isso naquele momento.
 
 **Dados de conexão.** O endereço de onde vem uma requisição, e dados técnicos parecidos, são guardados por 30 dias ou menos, a menos que a nota de dados indique um prazo maior e o motivo.
@@ -51,7 +51,7 @@ Um serviço que não é essencial só pode coletar dados pessoais com consentime
 5. **Fácil de retirar.** Retirar é tão fácil quanto dar. Não exige mais passos.
 6. **Pedido uma vez.** Uma recusa é respeitada. A mesma pergunta não é repetida toda vez que o programa é aberto.
 
-Recusar o consentimento nunca bloqueia um serviço essencial. Quem recusa continua podendo usar, consertar, proteger e deixar de usar o produto.
+Recusar o consentimento nunca bloqueia um serviço essencial. Quem recusa continua podendo usar, entender, consertar, proteger e deixar de usar o produto.
 
 ## 4. Telemetria
 
@@ -68,7 +68,7 @@ Recusar o consentimento nunca bloqueia um serviço essencial. Quem recusa contin
 4. Exportação e exclusão são gratuitas.
 5. Quando um projeto deixa o Coletivo ou encerra um serviço, os usuários recebem aviso com 90 dias de antecedência e um jeito de exportar e excluir. Veja [Projetos](PROJECTS.md), Saída.
 6. As promessas já feitas sobre os dados que um projeto guarda ficam com esses dados.
-7. Um comprador é uma parte externa. Se o projeto, ou a empresa que guarda os dados, mudar de mãos, os dados não passam ao novo dono a menos que as regras de consentimento da seção 3 sejam cumpridas. Os usuários são avisados antes e podem exportar e excluir primeiro.
+7. Um comprador é uma parte externa. Se o projeto, ou a empresa que guarda os dados, mudar de mãos, os dados não passam ao novo dono a menos que as regras de consentimento da seção 3 sejam cumpridas. A mudança é anunciada em público antes de acontecer, e sempre antes que qualquer dado pessoal mude de mãos. Os usuários são avisados antes e podem exportar e excluir primeiro.
 
 ## 6. Antes de um serviço que coleta dados começar
 

@@ -1,5 +1,5 @@
 # How it works
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 A community agreement, written in plain words. It will grow with the people who join.
 
@@ -9,18 +9,27 @@ The rules are in the [Social Contract](SOCIAL-CONTRACT.md) and the files it link
 
 ## 1. A person who uses a product and reads its card
 
-Ana buys a small open-hardware weather station called Nimbo. The box does not say "approved" or "tested". On the maker's page she reads that Nimbo is a member project of Ayni Commons. Anyone can say that. So she looks for Nimbo in the list in [Official places](OFFICIAL.md), Member projects. It is there. She is not an engineer. She opens the short card in its README.
+Ana buys a small open-hardware weather station called Nimbo. Nimbo is invented for this story. The box does not say "approved" or "tested". On the maker's page she reads that Nimbo is a member project of Ayni Commons. Anyone can say that. So she looks for Nimbo in the list in [Official places](OFFICIAL.md), Member projects. It is there. She is not an engineer. Its README gives the card in brief, and she opens the full card.
 
 ```
-Ayni Commons card: Nimbo weather station
-Owner: Nimbo Makers, a group of three volunteers
-Free basic version: yes. Licence: CERN-OHL (design), MIT (code), CC BY-SA (guides), open source
-Cost: free version, plus a hosted map, monthly fee
-Paid-only functions: none
-Closed: the radio chip's firmware, made by its maker; no open one exists
-Personal data: only if you use the map; data note: DATA-NOTE.md
-Device: yes; what it does and never does: WHAT-IT-DOES.md
-Report a problem: the project's issues page; security: SECURITY.md
+Ayni Commons card: Nimbo weather station (an invented example). A small weather station for your home. Member since January 2027.
+
+Owner: Nimbo Makers, a group of three volunteers.
+State: Released. You can build one, or buy one ready-made, today.
+Openness: Open source. All the project makes is published. One part, by the chip's maker, is closed.
+Licence: Copyleft · CERN-OHL-S-2.0 and Permissive · MIT. The first covers the design files (open hardware): changed versions must stay open. The second covers the program (open source): anyone may reuse it. Guides: CC-BY-SA-4.0, free to share and change.
+Free version: the design files to build one, the program that runs it and the guides.
+Paid parts: Only the device itself and optional extras. Ready-made stations; an online map, with a monthly fee.
+Only in the paid version: Nothing. The map's program is published too; you pay for the project to run it.
+Closed parts: Only another maker's piece. The radio program, by the chip's maker. The project loads it onto the chip. Its source is not published and no open one exists. Without it the station still measures, keeps its readings and gives them over its cable. Only the paid online map needs the radio program.
+Collects your data: Only if you turn it on, with an account or when you buy. Readings and location, for the map; orders and payments. The map asks first. The station alone collects nothing.
+Device or software: A device. It works without an account. Nobody can switch it off from a distance.
+How to contribute: Anyone can send a change. First-timers are welcome.
+Report a problem: the project's page for problems. Security problems: privately, as its security page says.
+
+Every member project promises a free version that is complete for individuals, with its source published. This card shows what differs between projects.
+
+This card is the project's own public promise. It is not a certificate: Ayni Commons does not test or audit projects. A project is a member only while it is on the list of member projects.
 ```
 
 Ana learns what she is buying and who owns it. She also knows what membership does not say. Nobody tested Nimbo for her. The card is a public promise she can check.
@@ -29,7 +38,7 @@ Nimbo needs no account for its main job. If one feature needs the network, the p
 
 The optional map asks Ana clearly before it collects anything. Telemetry, which is the station reporting on how she uses it, is off until she turns it on. Years later, the project ends support. The station keeps working. It never had a way to be switched off from a distance.
 
-Rules: [Social Contract](SOCIAL-CONTRACT.md), promises 1 to 6. The card: [Projects](PROJECTS.md), The checklist.
+Rules: [Social Contract](SOCIAL-CONTRACT.md), promises 1 to 6. The card: [Projects](PROJECTS.md), The project card.
 
 ## 2. A new contributor
 
@@ -67,7 +76,7 @@ Carla builds a small sensor kit. She wants a home and some visibility. She opens
 
 People comment for 14 days. The founder decides and gives reasons. The project joins.
 
-Carla keeps the checklist. It has an open licence, a clear README, a data note and a way to report security problems. She labels any closed part honestly. She puts the project card in her README. In return, the project gets a home, visibility and a line in the list of member projects.
+Carla keeps the checklist. It has an accepted licence, a clear README, a data note and a way to report security problems. She labels any closed part honestly. She adds the project card: the full card in a file at the top of her repository, and a short version in her README. In return, the project gets a home, visibility and a line in the list of member projects.
 
 Two years later, Carla adds a feature that breaks a promise. Someone tells her in public. They talk first. If it were not fixed, she would get a written notice and 30 days to fix it.
 
@@ -80,9 +89,10 @@ Rules: [Projects](PROJECTS.md), sections 1 to 5.
 Diego's project makes an invented product, a sensor dashboard. Its free version does everything one person needs, with their own data. A paid edition adds company sign-on, which only organisations need. His card lists it by name.
 
 ```
-Cost: free version, plus the Company edition
-Paid-only functions: company sign-on (SAML: one login for all of a company's tools)
-Closed: company sign-on code, labelled "closed part: paid edition"
+Openness: Open core.
+Paid parts: Only parts for organisations. The Company edition.
+Only in the paid version: company sign-on (SAML: one login for all of a company's tools).
+Closed parts: Only code in paid parts. The company sign-on code, labelled "closed part: paid edition".
 ```
 
 A person at home loses nothing by staying on the free version. Security fixes and data export reach it the same day. This is the rule "complete for individuals". Diego may also sell hosting and support.
@@ -97,7 +107,7 @@ Rules: [Who owns what](OWNERSHIP.md), May a project earn money; [Data and privac
 
 Eli has a note-taking app. It has a free tier and a Pro tier that a key unlocks. It sends usage analytics to an outside service from the first launch. It asks for an email before the download. Two modules that Eli wrote are closed.
 
-As it is, the app cannot join. Eli asks in an issue first. Together they find the changes. The Pro features go into the open repository. Eli sells hosted sync and support instead. Analytics become opt-in, through a tool that only follows Eli's instructions. The download needs no email. Eli opens the two modules.
+As it is, the app cannot join. Eli asks in an issue first. Together they find the changes. The Pro features that one person needs go into the open repository. Functions that matter just to organisations may stay paid. Eli also sells hosted sync and support. Analytics become opt-in, through a tool that only follows Eli's instructions. The download needs no email. Eli opens the two modules.
 
 Eli publishes a data note and proposes the project. People comment for 14 days. It joins.
 

@@ -1,5 +1,5 @@
 # Come funziona
-Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+Versione 0.9 · Ayni Commons, in incubazione · 2026-12-04
 
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../HOW-IT-WORKS.md).
@@ -10,18 +10,27 @@ Le regole sono nel [Contratto sociale](SOCIAL-CONTRACT.md) e nei file a cui rima
 
 ## 1. Una persona che usa un prodotto e legge la sua scheda
 
-Ana compra una piccola stazione meteo con hardware aperto, che si chiama Nimbo. Sulla scatola non c'è scritto «approvato» né «testato». Sulla pagina del produttore legge che Nimbo è un progetto membro di Ayni Commons. Chiunque può dirlo. Allora cerca Nimbo nell'elenco in [Canali ufficiali](OFFICIAL.md), Progetti membri. C'è. Non è un'ingegnera. Apre la breve scheda nel suo README.
+Ana compra una piccola stazione meteo con hardware aperto, che si chiama Nimbo. Nimbo è inventata per questa storia. Sulla scatola non c'è scritto «approvato» né «testato». Sulla pagina del produttore legge che Nimbo è un progetto membro di Ayni Commons. Chiunque può dirlo. Allora cerca Nimbo nell'elenco in [Canali ufficiali](OFFICIAL.md), Progetti membri. C'è. Non è un'ingegnera. Il README del progetto riporta la scheda in breve, e lei apre la scheda completa.
 
 ```
-Scheda Ayni Commons: stazione meteo Nimbo
-Titolare: Nimbo Makers, un gruppo di tre volontari
-Versione base gratuita: sì. Licenza: CERN-OHL (design), MIT (codice), CC BY-SA (guide), open source
-Costo: versione gratuita, più una mappa online, canone mensile
-Funzioni solo a pagamento: nessuna
-Parti chiuse: il firmware del chip radio, realizzato dal suo produttore; non ne esiste uno aperto
-Dati personali: solo se usi la mappa; nota sui dati: DATA-NOTE.md
-Dispositivo: sì; cosa fa e cosa non fa mai: WHAT-IT-DOES.md
-Segnala un problema: la pagina delle issue del progetto; sicurezza: SECURITY.md
+Scheda Ayni Commons: stazione meteo Nimbo (un esempio inventato). Una piccola stazione meteo per casa tua. Membro da gennaio 2027.
+
+Titolare: Nimbo Makers, un gruppo di tre volontari.
+Stato: Disponibile. Puoi costruirne una oggi, o comprarne una già pronta.
+Apertura: Open source. Il progetto pubblica tutto. Una parte, del produttore del chip, è chiusa.
+Licenza: Copyleft · CERN-OHL-S-2.0 e Permissiva · MIT. La prima copre i file di progettazione (hardware aperto): le versioni modificate devono restare aperte. La seconda copre il programma (open source): chiunque può riutilizzarlo. Guide: CC-BY-SA-4.0, libere da condividere e modificare.
+Versione gratuita: i file di progettazione per costruirne una, il programma che la fa funzionare e le guide.
+Parti a pagamento: Solo il dispositivo stesso ed extra facoltativi. Stazioni già pronte; una mappa online, con canone mensile.
+Solo nella versione a pagamento: Niente. Anche il programma della mappa è pubblicato; paghi perché il progetto la gestisca.
+Parti chiuse: Solo un pezzo di un altro produttore. Il programma radio, del produttore del chip. Il progetto lo carica sul chip. Il suo sorgente non è pubblicato e non ne esiste uno aperto. Senza di esso la stazione misura ancora, conserva le letture e le fornisce tramite il cavo. Solo la mappa online a pagamento ha bisogno del programma radio.
+Raccoglie i tuoi dati: Solo se lo attivi, con un account o quando compri. Letture e posizione, per la mappa; ordini e pagamenti. La mappa te lo chiede prima. La stazione da sola non raccoglie nulla.
+Dispositivo o programma: Un dispositivo. Funziona senza account. Nessuno può spegnerla a distanza.
+Come contribuire: Chiunque può proporre una modifica. Chi è alle prime armi è benvenuto.
+Segnala un problema: la pagina dei problemi del progetto. Problemi di sicurezza: in privato, come dice la pagina sulla sicurezza.
+
+Ogni progetto membro promette una versione gratuita, completa per le persone, con il sorgente pubblicato. Questa scheda mostra in che cosa differiscono i progetti.
+
+Questa scheda è una promessa pubblica del progetto stesso. Non è un certificato: Ayni Commons non testa né verifica i progetti. Un progetto è membro solo finché è nell'elenco dei progetti membri.
 ```
 
 Ana scopre cosa sta comprando e di chi è. Sa anche cosa l'essere membro non dice: nessuno ha testato Nimbo per lei. La scheda è una promessa pubblica che lei può controllare.
@@ -30,7 +39,7 @@ Per il suo compito principale Nimbo non ha bisogno di un account. Se una funzion
 
 La mappa facoltativa chiede chiaramente il permesso ad Ana prima di raccogliere qualsiasi cosa. La telemetria, cioè la stazione che riferisce come la usa, resta disattivata finché lei non la attiva. Anni dopo, il progetto smette di offrire assistenza. La stazione continua a funzionare. Non ha mai avuto un modo per essere spenta a distanza.
 
-Regole: [Contratto sociale](SOCIAL-CONTRACT.md), promesse da 1 a 6. La scheda: [Progetti](PROJECTS.md), La lista di controllo.
+Regole: [Contratto sociale](SOCIAL-CONTRACT.md), promesse da 1 a 6. La scheda: [Progetti](PROJECTS.md), La scheda del progetto.
 
 ## 2. Un nuovo contributore
 
@@ -68,7 +77,7 @@ Carla costruisce un piccolo kit di sensori. Vuole una casa e un po' di visibilit
 
 Per 14 giorni le persone commentano. Il fondatore decide e spiega i motivi. Il progetto entra.
 
-Carla rispetta la lista di controllo. C'è una licenza aperta, un README chiaro, una nota sui dati e un modo per segnalare i problemi di sicurezza. Etichetta onestamente ogni parte chiusa. Mette la scheda del progetto nel suo README. In cambio il progetto ottiene una casa, visibilità e una riga nell'elenco dei progetti membri.
+Carla rispetta la lista di controllo. C'è una licenza accettata, un README chiaro, una nota sui dati e un modo per segnalare i problemi di sicurezza. Etichetta onestamente ogni parte chiusa. Aggiunge la scheda del progetto: la scheda completa in un file in cima al repository e una versione breve nel suo README. In cambio il progetto ottiene una casa, visibilità e una riga nell'elenco dei progetti membri.
 
 Due anni dopo, Carla aggiunge una funzione che viene meno a una promessa. Qualcuno glielo dice in pubblico. Prima ne parlano. Se non rimediasse, riceverebbe un avviso scritto e 30 giorni per rimediare.
 
@@ -78,12 +87,13 @@ Regole: [Progetti](PROJECTS.md), sezioni da 1 a 5.
 
 ## 5. Un servizio a pagamento
 
-Il progetto di Diego realizza un prodotto di fantasia, una dashboard per sensori. La sua versione gratuita fa tutto ciò che serve a una persona, con i propri dati. Un'edizione a pagamento aggiunge il single sign-on aziendale, che serve solo alle organizzazioni. La sua scheda lo elenca per nome.
+Il progetto di Diego realizza un prodotto inventato, una dashboard per sensori. La sua versione gratuita fa tutto ciò che serve a una persona, con i propri dati. Un'edizione a pagamento aggiunge il single sign-on aziendale, che serve solo alle organizzazioni. La sua scheda lo elenca per nome.
 
 ```
-Costo: versione gratuita, più l'edizione Company
-Funzioni solo a pagamento: single sign-on aziendale (SAML: un unico accesso per tutti gli strumenti di un'azienda)
-Parti chiuse: codice del single sign-on aziendale, etichettato "parte chiusa: edizione a pagamento"
+Apertura: Open core.
+Parti a pagamento: Solo parti per le organizzazioni. L'edizione Company.
+Solo nella versione a pagamento: single sign-on aziendale (SAML: un unico accesso per tutti gli strumenti di un'azienda).
+Parti chiuse: Solo codice delle parti a pagamento. Il codice del single sign-on aziendale, etichettato "parte chiusa: edizione a pagamento".
 ```
 
 Una persona a casa non perde nulla restando sulla versione gratuita. Le correzioni di sicurezza e l'esportazione dei dati le arrivano lo stesso giorno. Questa è la regola «completa per le persone». Diego può anche vendere hosting e assistenza.
@@ -98,7 +108,7 @@ Regole: [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?; 
 
 Eli ha un'app per prendere appunti. Ha un piano gratuito e un piano Pro che si sblocca con una chiave. Invia analisi d'uso a un servizio esterno fin dal primo avvio. Chiede un'e-mail prima del download. Due moduli scritti da Eli sono chiusi.
 
-Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro vanno nel repository aperto. Eli vende invece sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
+Così com'è, l'app non può entrare. Eli chiede prima in una issue. Insieme trovano le modifiche. Le funzioni Pro che servono a una persona vanno nel repository aperto. Le funzioni che servono esclusivamente alle organizzazioni possono restare a pagamento. Eli vende anche sincronizzazione online e assistenza. L'analisi d'uso diventa facoltativa: parte solo se chi usa l'app la attiva, tramite uno strumento che segue solo le istruzioni di Eli. Il download non richiede più l'e-mail. Eli apre i due moduli.
 
 Eli pubblica una nota sui dati e propone il progetto. Per 14 giorni le persone commentano. Il progetto entra.
 

@@ -1,11 +1,11 @@
 # Ayni Commons: inizia da qui
-Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+Versione 0.9 · Ayni Commons, in incubazione · 2026-12-04
 
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../README.md).
 
 Ti diamo il benvenuto. Ayni Commons è una casa per il software e l'hardware aperti, e una comunità di persone che li creano e li usano. Qui sono benvenuti progetti di ogni paese e di ogni cultura.
 
-Condividiamo una convinzione. Dovresti poter capire le cose che usi ogni giorno, tanto a fondo quanto vuoi. Per questo ogni progetto racconta com'è fatto, da una prima pagina semplice fino ai file di progettazione completi. Puoi iniziare a usarlo subito e andare più a fondo quando ti viene la curiosità.
+Condividiamo una convinzione. Ognuno dovrebbe essere libero di capire come funziona la tecnologia che usa ogni giorno, tanto a fondo quanto vuole. Per questo ogni progetto racconta com'è fatto, da una prima pagina semplice fino ai file di progettazione completi. Puoi iniziare a usarlo subito e andare più a fondo quando ti viene la curiosità.
 
 **Cosa significa che un progetto è dei nostri.** Ogni progetto membro ha fatto nove promesse in pubblico e mostra come mantiene ciascuna. Eccone alcune:
 
@@ -15,9 +15,9 @@ Condividiamo una convinzione. Dovresti poter capire le cose che usi ogni giorno,
 - I tuoi dati non vengono mai venduti.
 - La versione gratuita fa tutto ciò che serve a una persona per sé.
 
-Ogni progetto membro mostra una breve scheda nel suo README, la prima pagina del suo repository. La scheda ti dice chi è il titolare del progetto, cosa è gratuito, cosa è a pagamento, cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
+Ogni progetto membro mostra una breve scheda. Il suo README, la prima pagina del suo repository, riporta la scheda in breve e rimanda alla scheda completa. La scheda ti dice chi è il titolare del progetto, in che modo è aperto, cosa è gratuito e cosa è a pagamento. Dice anche cosa resta chiuso e quali dati raccoglie. Trovi tutti i progetti membri in [Canali ufficiali](OFFICIAL.md), Progetti membri. Un progetto che smette di mantenere le sue promesse esce dall'elenco dei progetti membri.
 
-**Cosa non significa.** Non testiamo né verifichiamo i prodotti. Essere membro non dice nulla su qualità, sicurezza o assistenza. È un impegno pubblico che chiunque può controllare, non un certificato. Chiunque può dire di essere membro, quindi conta l'elenco.
+**Cosa non significa.** Non testiamo né verifichiamo i prodotti. Essere membro non dice nulla su qualità, sicurezza o assistenza. È un impegno pubblico che chiunque può controllare, non un certificato. Chiunque può dire che un progetto è membro, quindi conta l'elenco.
 
 **Aperto a tutti, con poche regole ferme.** Chiunque può usare, leggere, commentare, contribuire e proporre un progetto. Le regole sono le nove promesse, la lista di controllo dei progetti, il Codice di condotta e le decisioni prese in pubblico.
 
@@ -70,9 +70,9 @@ C'è posto per tutti, che tu scriva codice o no.
 - **Seguici** sulla pagina Novità del nostro sito, ayni-cmns.org, oppure segui l'organizzazione su GitHub, un sito dove le persone condividono le cose che costruiscono.
 - **Contribuisci.** Non ti serve il permesso di nessuno per inviare una modifica, e chi comincia ora è il benvenuto. Parti da [Licenze e contributi](LICENSING-AND-CONTRIBUTING.md), Contribuire, Il tuo primo contributo.
 - **Aiuta senza programmare.** Leggi queste pagine e dicci cosa non è chiaro. Traducine una. Prova un prodotto e annota cosa ti ha confuso. Parlane a chi conosci. Guarda [Canali ufficiali](OFFICIAL.md), Cerchiamo aiuto ora.
-- **Porta un progetto.** Prima leggi la tabella all'inizio di [Progetti](PROJECTS.md). Poi apri una issue, cioè una nota pubblica, nel repository `.github` dell'organizzazione. Siamo piccoli, quindi oggi comparire nell'elenco porta un'attenzione modesta.
+- **Porta un progetto.** Prima leggi la tabella all'inizio di [Progetti](PROJECTS.md). Poi apri una issue, cioè una nota pubblica, nel repository `.github` dell'organizzazione. Comparire nell'elenco dà più visibilità man mano che la comunità cresce.
 - **Chiedi qualsiasi cosa, o segnala un problema.** Scrivi a hello@ayni-cmns.org. Non ti serve un account GitHub. Per la condotta, vedi il [Codice di condotta](CODE_OF_CONDUCT.md). Per la sicurezza, vedi [Sicurezza](SECURITY.md).
-- **Sostienici** con il tuo tempo o con dei beni, oppure pagando direttamente una delle nostre spese. Per ora non accettiamo denaro. Vedi [Chi possiede cosa](OWNERSHIP.md), Sostenere il Collettivo.
+- **Sostienici** con il tuo tempo, con dei beni o pagando direttamente una delle nostre spese. Vedi [Chi possiede cosa](OWNERSHIP.md), Sostenere il Collettivo.
 
 ## 4. Lingua
 

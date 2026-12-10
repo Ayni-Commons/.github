@@ -1,5 +1,5 @@
 # Licensing and contributing
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 A community agreement, written in plain words. It will grow with the people who join.
 
@@ -10,10 +10,10 @@ This file says which licences member projects use, and how you can contribute. E
 1. **The free basic version.** Every member project provides at least a basic version of its product that an individual can use free of charge. Its source is published under one of the licences below. A project with no such version does not join.
 2. **Accepted licences.** The licence lets anyone read, study, change and share the work. Three kinds are accepted:
    - **Permissive**, such as MIT or Apache-2.0. We prefer these for reusable libraries, because other projects can build on them most easily.
-   - **Copyleft**, such as the GNU GPL, LGPL or AGPL. Changed versions that are shared stay under the same licence.
-   - **Non-commercial**, such as Creative Commons BY-NC-SA. Anyone may use, study, change and share the work, but not sell it or use it commercially without the owner's agreement.
-3. **Say which kind.** A permissive or copyleft licence is what people usually call open source. A non-commercial licence is not: the Open Source Definition, published by the Open Source Initiative, does not allow limits on commercial use. So a project with a non-commercial licence says "source published, non-commercial licence" on its card, and does not call the product "open source".
-4. **Hardware, documents and data** follow the same three kinds. Examples: CERN-OHL for hardware, and Creative Commons BY or BY-SA for documents.
+   - **Copyleft**, such as the GNU GPL, LGPL or AGPL. Changed versions that are shared stay under the same licence. The AGPL also counts offering the program over a network as sharing.
+   - **Non-commercial**, such as PolyForm Noncommercial for software, or Creative Commons BY-NC-SA for documents. Anyone may use, study, change and share the work, but not sell it or use it commercially without the owner's agreement.
+3. **Say which kind.** A permissive or copyleft licence is an open licence, what people usually call open source. A non-commercial licence is not: the Open Source Definition, published by the Open Source Initiative, does not allow limits on commercial use. So a project with a non-commercial licence says "Source published, non-commercial" on its card, and does not call the product "open source". The card names one of three kinds of openness. See [Projects](PROJECTS.md), The project card.
+4. **Hardware, documents and data** follow the same three kinds. Examples: CERN-OHL-P (permissive) or CERN-OHL-S and CERN-OHL-W (copyleft) for hardware, and Creative Commons BY or BY-SA for documents.
 5. Each project says in its README which licence covers which part.
 6. A project may add rules, but never rules that take away what the licence gives.
 7. What was released under one of these licences is not taken back. See [Social Contract](SOCIAL-CONTRACT.md), Open stays open.
@@ -36,9 +36,9 @@ This file says which licences member projects use, and how you can contribute. E
 6. Open a pull request: a message that asks the project to add your change.
 7. A maintainer answers.
 
-The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
+The sign-off adds one line to your commit: `Signed-off-by: Your Name <your email>`. It means: "I wrote this, or I have the right to share it under this project's licence." Use the name and email in your Git settings. A name you are known by and a no-reply address, such as the one GitHub gives you, are fine. A project that needs more, for a contributor grant for example, says so in its contribution guide. The line is public and stays in the project's history. Ask the project if unsure. You forgot it? Run `git commit --amend -s` for the last commit. It is asked for from the day a project joins, not for its earlier history.
 
-Mistakes are normal, and reviewers explain. We are volunteers, an answer can take days or weeks, and asking again is fine.
+Mistakes are normal, and reviewers explain. An answer can take days or weeks, and asking again is fine.
 
 ### The rules
 
@@ -60,28 +60,30 @@ Mistakes are normal, and reviewers explain. We are volunteers, an answer can tak
 
 ## 3. Commercial licences
 
-Some projects want to sell their code under a separate commercial licence as well as the open one. For that they need a contributor grant: a short written permission from each contributor that lets the project owner also sell the contribution under a commercial licence. It is not a copyright assignment.
+Some projects want to sell their code under a separate commercial licence as well as the project's licence (section 1). For that they need a contributor grant: a short written permission from each contributor that lets the project owner also sell the contribution under a commercial licence. It is not a copyright assignment.
 
 1. The project says so at the top of its contribution guide, and links the grant text.
 2. The grant text is published before the project accepts outside contributions. It says in plain words what the project may do with a contribution.
 3. The same text is used for everyone. It is never changed for contributions already made.
 4. Each founding project says in its own contribution guide whether it uses one. For now each project publishes its own text. See [Open questions](OPEN-QUESTIONS.md).
-5. The open licence stays available to everyone, for every release, including work contributed while the project was a member.
+5. The project's licence (section 1) stays available to everyone, for every release, including work contributed while the project was a member.
 6. This never allows a paid edition to hold back what an individual needs. See [Who owns what](OWNERSHIP.md), May a project earn money.
 
 ## 4. Closed parts
 
 A member project may have a closed part in only three cases:
 
-1. A piece made by someone else, with no open replacement. Examples: a chip maker's firmware, a font.
+1. A piece made by someone else, with no open replacement. Examples: a chip maker's radio program that the project loads onto the chip, a font.
 2. A function of a paid edition that matters just to organisations. See [Who owns what](OWNERSHIP.md), May a project earn money.
 3. The private code of a hosted paid service, such as billing.
+
+Code that a chip's maker fixes inside the chip when it makes the chip is not counted as a closed part if all of these are true: it is the maker's own code; the project does not write it, order it, load it, update it or ship it in its own program; and the project cannot replace it. Anything the project puts on a chip or builds into its own program is a closed part of case 1, for example a maker's radio program, start-up program or library. The Closed parts line of the card names each chip that holds code fixed inside it, and its maker.
 
 The free version never needs a closed part. Code that the free version needs is never closed. Each closed part:
 
 1. Is **labelled** in the README: what it is, who made it, why it is closed.
 2. Is named in the build steps, with the place where it goes. It is not hidden.
-3. Is listed, with what stops working without it, if the product needs it.
+3. Is listed, with what stops working without it, if a paid part or an optional extra needs it.
 
 Use plain labels, for example "closed part: third-party" or "closed part: paid edition" or "closed part: paid service operation". A label says the truth in one line.
 

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "id": "545WMG4EWK05KQWVPHM0K419BT",
+  "name": "Ayni Commons sticker 40 × 30 mm · E2 AI era",
+  "media": {
+    "size": {
+      "width": 40000,
+      "length": 30000
+    },
+    "kind": "die-cut",
+    "dpi": "use-printer"
+  },
+  "margins": {
+    "top": 500,
+    "right": 500,
+    "bottom": 500,
+    "left": 500
+  },
+  "variables": [],
+  "elements": [
+    {
+      "type": "image",
+      "id": "ayni-lockup",
+      "frame": {
+        "x": 1600,
+        "y": 1600,
+        "w": 23148,
+        "h": 3879
+      },
+      "locked": true,
+      "source": "sha256:051426b01b5e0d8798f554bae241ac04f1489ebc308720aa8664113c3aef5d82",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "line",
+      "id": "rule",
+      "frame": {
+        "x": 1600,
+        "y": 6679,
+        "w": 36800,
+        "h": 626
+      },
+      "locked": true,
+      "x2": 36800,
+      "y2": 0,
+      "thicknessUm": 626
+    },
+    {
+      "type": "qr",
+      "id": "qr",
+      "frame": {
+        "x": 21283,
+        "y": 11283,
+        "w": 16517,
+        "h": 16517
+      },
+      "locked": true,
+      "payload": {
+        "format": "url",
+        "url": "https://ayni-cmns.org/"
+      },
+      "ecc": "M",
+      "minModuleUm": 500
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "frame": {
+        "x": 1600,
+        "y": 8604,
+        "w": 19383,
+        "h": 19896
+      },
+      "locked": true,
+      "text": "Open hardware and software for the AI era.",
+      "sizePt": 8,
+      "weight": 900,
+      "align": "left",
+      "valign": "top",
+      "fit": "wrap"
+    }
+  ],
+  "printDefaults": {
+    "printMethod": "thermal-transfer"
+  },
+  "meta": {
+    "created": "2026-12-10T00:00:00Z",
+    "modified": "2026-12-10T00:00:00Z",
+    "tags": [
+      "ayni-commons",
+      "promo",
+      "size:40x30",
+      "stock:silver",
+      "stock:holographic",
+      "lang:en",
+      "final"
+    ],
+    "template": true,
+    "images": {
+      "sha256:051426b01b5e0d8798f554bae241ac04f1489ebc308720aa8664113c3aef5d82": "iVBORw0KGgoAAAANSUhEUgAAALkAAAAfCAAAAACegzNzAAABY0lEQVR42t3XgZLCIAwE0P3/n87NjZYm2U3Q3ojlOqNWivQBIUXYrgfoO/aUY2s5dpT/qveV70IHwc12lBcJZ3Rs1qdUA5+cPjQZkllvyfE8VsiRT0iO15sDPkuHGFN9szcVR+VVctRjizPXhy4+XsQcp64yXEP+ZzZKXAvwV12oDiaPaStHSEJHm1D3DWexkj9kyShz/RqD8+x2IYdcfCmeRnVr5G7A8zvKEvNzwneA36Xk7uq0EaKCizp5rhSF05KzeznOaaI6uS2S82WnFJlDyTkKj2hfK+c4D1pBTwvILdeZXA3bH+RDJ4d5LjdKkUmesuJ1uZE8rtBkJbrMzjM5wkdeZNP12KykU46X5frBIuQm07POT0UmgY7HEC1KmndPLLdWnoZDQ0q5Qc9qWqGYyq9seVfsz9k53+XdQo46lzQbwW//c0L/5Ln+J2OFHNXT/g6+/ymviHenbyyvgTen/wCiLd0SXe4WtQAAAABJRU5ErkJggg=="
+    }
+  }
+}

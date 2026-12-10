@@ -1,5 +1,5 @@
 # Official places
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 A community agreement, written in plain words. It will grow with the people who join.
 
@@ -59,11 +59,15 @@ You do not need a GitHub account. Write to hello@ayni-cmns.org.
 
 This is the one public list of member projects. A project is a member while it is on this list, and only then. A project leaves the list by its own choice or by the steps in [Projects](PROJECTS.md), When there is a problem and Leaving. The founder keeps the list current, in public.
 
-| Project | Owner | Licence kind | Free basic version | Paid edition or service | Personal data | Since |
-|---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: the editor and the toolkit, always free. First public alpha available | Reyin Cloud, planned: only functions that matter to organisations | The free version collects nothing. Reyin Cloud: buyers and usage measurements, each explained in public | Founding project |
-| Giano | Fernando Mazzilli (the founder) | Open source, copyleft (AGPL-3.0-or-later for firmware, CERN-OHL-S-2.0 for the 3D models) | Yes: all firmware and the 3D models. In development; alpha expected in December 2026 | Development kits, pre-assembled keys, services and deployment tools for organisations, tools for vendors | The free version collects nothing. Kit sales: anonymous purchase statistics only | Founding project |
-| GianOS | Fernando Mazzilli (the founder) | Open source, permissive (MIT or Apache-2.0) | Yes: everything. In development; alpha expected in December 2026 | None | Collects nothing | Founding project |
+| Project | What it is | Owner | State | Openness | Licence | Paid parts | Closed parts | Collects your data | Since |
+|---|---|---|---|---|---|---|---|---|---|
+| Reyin | A toolkit and editor for designing and printing labels | Fernando Mazzilli (the founder); founding project | Test version: a first public alpha is available | Open core · parts for organisations planned | Permissive · MIT or Apache-2.0 | **None today.** Planned: parts for organisations (Reyin Cloud) | **None today.** Planned: code in paid parts (Reyin Cloud) | **Nothing today.** Planned: when you buy (Reyin Cloud), and usage measurements, each explained in public. Under construction: the card's words for the usage measurements | 2026-12-03 |
+| Giano | A hardware security key | Fernando Mazzilli (the founder); founding project | In development. A first alpha is expected in December 2026; the code is published with it | Open core · parts for organisations planned | Copyleft · AGPL-3.0-or-later and CERN-OHL-S-2.0 | Development kits, pre-assembled keys, services and deployment tools for organisations, tools for vendors. **Under construction:** which are on sale today, in the card's words. Planned: parts for organisations | **Under construction.** Planned: code in paid parts (tools for organisations). No firmware of the project's own is closed | The free version collects nothing. Kit sales: anonymous purchase statistics only. **Under construction:** this answer in the card's words | 2026-12-03 |
+| GianOS | A firmware platform for small devices | Fernando Mazzilli (the founder); founding project | In development. A first alpha is expected in December 2026; the code is published with it | Open source | Permissive · MIT or Apache-2.0 | **None.** | **Under construction.** | **Nothing.** | 2026-12-03 |
+
+Every member project promises a free version that is complete for individuals, with its source published. The table shows what differs between projects. Each project's own card has the details. See [Projects](PROJECTS.md), The project card. Each line repeats what the project says on its own card, and the founder updates a line when the card changes. Ayni Commons does not test or audit it.
+
+Giano and GianOS were listed as founding projects on 2026-12-03, before their code was public. Checklist item 1 asks for published source on the day a project joins, and these two do not meet it yet. Their code is published with the first alpha, expected in December 2026. What this table says about their openness, licence and closed parts applies from that day. If the alpha is late, this note says so and gives the new date.
 
 A project marked "owner changing" is waiting for its new owner to confirm the checklist.
 

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "id": "7PEYSGD6A215VP8VP7WTTE6FBJ",
+  "name": "Ayni Commons sticker 40 × 30 mm · B3r Mark and name",
+  "media": {
+    "size": {
+      "width": 40000,
+      "length": 30000
+    },
+    "kind": "die-cut",
+    "dpi": "use-printer"
+  },
+  "margins": {
+    "top": 500,
+    "right": 500,
+    "bottom": 500,
+    "left": 500
+  },
+  "variables": [],
+  "elements": [
+    {
+      "type": "image",
+      "id": "ayni-mark",
+      "frame": {
+        "x": 14449,
+        "y": 6523,
+        "w": 11136,
+        "h": 10510
+      },
+      "locked": true,
+      "source": "sha256:1af0be8ddacbb8401b9edc2fb9f13865558157fc431b72d489479e0184fe4fde",
+      "fit": "contain",
+      "threshold": 128
+    },
+    {
+      "type": "text",
+      "id": "name",
+      "frame": {
+        "x": 1600,
+        "y": 19723,
+        "w": 36800,
+        "h": 3440
+      },
+      "locked": true,
+      "text": "Ayni Commons",
+      "sizePt": 8,
+      "weight": 700,
+      "align": "center",
+      "valign": "top",
+      "fit": "wrap"
+    }
+  ],
+  "printDefaults": {
+    "printMethod": "thermal-transfer"
+  },
+  "meta": {
+    "created": "2026-12-10T00:00:00Z",
+    "modified": "2026-12-10T00:00:00Z",
+    "tags": [
+      "ayni-commons",
+      "promo",
+      "size:40x30",
+      "stock:silver",
+      "stock:holographic",
+      "lang:any",
+      "final"
+    ],
+    "template": true,
+    "images": {
+      "sha256:1af0be8ddacbb8401b9edc2fb9f13865558157fc431b72d489479e0184fe4fde": "iVBORw0KGgoAAAANSUhEUgAAAFkAAABUCAAAAADM/sStAAABOUlEQVR42tXZQQ6DMAxE0X//S6ebtqJqYo/tJBAWSJjxkwWBBdBWbcSirJDhsztG5i1zjsxX5hSZi8wZMj8yJ8gXT6eJXOUWudIEYZ1GX8uDw4L8J2k06hvDrqTkHqPQiqwWg/LA8On75KHg0rfJw6Xrr2kiD3aLPOIILznkelhGKwdk6BqDck7GrYZk6CH9akHGKgZlBJlnyUgyddmtyzKiTFWWzkgyssxTZLNbo3fLTq9Eb5bdToXeKwt9SmSnTEImJbfUrWikRlZSufsurZ/cyEKO5Mh+kOTIfnKbrMNudpccgb00ZjQoo8vSdw9BpiyjyuLHGldmgsxeOQGbTRvkFGy1rZeTsNG4XGaijCMH/ixYMlNlTFn/I9MsmckyhtxaeWjKI4/6l8pVeCCslOtwn14oz4C79AvBpfInwn/h2AAAAABJRU5ErkJggg=="
+    }
+  }
+}

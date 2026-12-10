@@ -1,5 +1,5 @@
 # Segurança
-Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+Versão 0.9 · Ayni Commons, em incubação · 2026-12-04
 
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../SECURITY.md).
@@ -19,7 +19,7 @@ Agradecemos por ajudar a manter as pessoas seguras. Este arquivo diz como relata
 
 1. Respondemos assim que pudermos.
 2. Contamos a você o que decidimos, e por quê.
-3. Corrigimos o problema e depois avisamos os usuários publicamente.
+3. O Coletivo corrige um problema nos seus próprios repositórios, e um projeto membro corrige um problema nos seus. Quem corrige avisa depois os usuários, em um aviso público.
 4. Damos o crédito a você no aviso, se quiser. Diga como quer aparecer no aviso, ou que não quer crédito.
 5. Correções e avisos de segurança são gratuitos e abertos a todos. Veja [Dados e privacidade](DATA-AND-PRIVACY.md), Serviços essenciais.
 6. Um relato feito de boa-fé nunca é motivo para tratarem você mal. Isso não livra ninguém das consequências de outros comportamentos. Veja [Código de Conduta](CODE_OF_CONDUCT.md).

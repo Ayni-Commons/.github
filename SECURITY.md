@@ -1,5 +1,5 @@
 # Security
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 A community agreement, written in plain words. It will grow with the people who join.
 
@@ -18,7 +18,7 @@ Thank you for helping keep people safe. This file says how to report a security 
 
 1. We answer as soon as we can.
 2. We tell you what we decide, and why.
-3. We fix the problem, then tell users in a public notice.
+3. The Collective fixes a problem in its own repositories, and a member project fixes a problem in its own. Whoever fixes it then tells users in a public notice.
 4. We credit you in the notice if you wish. Tell us how you want to be named, or that you want no credit.
 5. Security fixes and security notices are free of charge and open to everyone. See [Data and privacy](DATA-AND-PRIVACY.md), Essential services.
 6. A report made in good faith is never a reason to treat you badly. It does not excuse other behaviour. See [Code of Conduct](CODE_OF_CONDUCT.md).

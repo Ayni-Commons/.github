@@ -1,5 +1,5 @@
 # Licenze e contributi
-Versione 0.7 · Ayni Commons, in incubazione · 2026-12-03
+Versione 0.9 · Ayni Commons, in incubazione · 2026-12-04
 
 Un accordo di comunità, scritto in parole semplici. Crescerà insieme alle persone che si uniranno.
 Questa è una traduzione. Se le versioni differiscono, vale il [testo inglese](../LICENSING-AND-CONTRIBUTING.md).
@@ -11,10 +11,10 @@ Questo file dice quali licenze usano i progetti membri e come puoi contribuire. 
 1. **La versione base gratuita.** Ogni progetto membro mette a disposizione almeno una versione base del suo prodotto che una persona può usare gratuitamente. Il suo sorgente è pubblicato con una delle licenze qui sotto. Un progetto senza una versione così non entra.
 2. **Licenze accettate.** La licenza permette a chiunque di leggere, studiare, modificare e condividere il lavoro. Si accettano tre tipi:
    - **Permissiva**, come MIT o Apache-2.0. Le preferiamo per le librerie riutilizzabili, perché altri progetti le possono riutilizzare più facilmente.
-   - **Copyleft**, come GNU GPL, LGPL o AGPL. Le versioni modificate che vengono condivise restano con la stessa licenza.
-   - **Non commerciale**, come Creative Commons BY-NC-SA. Chiunque può usare, studiare, modificare e condividere il lavoro, ma non venderlo né usarlo commercialmente senza l'accordo del titolare.
-3. **Di' quale tipo.** Una licenza permissiva o copyleft è ciò che di solito si chiama open source. Una licenza non commerciale no: la Open Source Definition, pubblicata dalla Open Source Initiative, non ammette limiti all'uso commerciale. Quindi un progetto con una licenza non commerciale scrive sulla sua scheda «sorgente pubblicato, licenza non commerciale», e non chiama il prodotto «open source».
-4. **Hardware, documenti e dati** seguono gli stessi tre tipi. Esempi: CERN-OHL per l'hardware, e Creative Commons BY o BY-SA per i documenti.
+   - **Copyleft**, come GNU GPL, LGPL o AGPL. Le versioni modificate che vengono condivise restano con la stessa licenza. L'AGPL considera condivisione anche l'offerta del programma attraverso la rete.
+   - **Non commerciale**, come PolyForm Noncommercial per il software, o Creative Commons BY-NC-SA per i documenti. Chiunque può usare, studiare, modificare e condividere il lavoro, ma non venderlo né usarlo commercialmente senza l'accordo del titolare.
+3. **Di' quale tipo.** Una licenza permissiva o copyleft è una licenza aperta, ciò che di solito si chiama open source. Una licenza non commerciale no: la Open Source Definition, pubblicata dalla Open Source Initiative, non ammette limiti all'uso commerciale. Quindi un progetto con una licenza non commerciale scrive sulla sua scheda «Sorgente pubblicato, non commerciale», e non chiama il prodotto «open source». La scheda indica uno di tre tipi di apertura. Vedi [Progetti](PROJECTS.md), La scheda del progetto.
+4. **Hardware, documenti e dati** seguono gli stessi tre tipi. Esempi: CERN-OHL-P (permissiva) o CERN-OHL-S e CERN-OHL-W (copyleft) per l'hardware, e Creative Commons BY o BY-SA per i documenti.
 5. Ogni progetto dice nel suo README quale licenza copre quale parte.
 6. Un progetto può aggiungere regole, ma mai regole che tolgano ciò che la licenza concede.
 7. Ciò che è stato rilasciato con una di queste licenze non viene ritirato. Vedi [Contratto sociale](SOCIAL-CONTRACT.md), Ciò che è aperto resta aperto.
@@ -37,9 +37,9 @@ Questo file dice quali licenze usano i progetti membri e come puoi contribuire. 
 6. Apri una pull request: un messaggio che chiede al progetto di aggiungere la tua modifica.
 7. Un manutentore ti risponde.
 
-Il sign-off aggiunge una riga al tuo commit: `Signed-off-by: Il Tuo Nome <la tua e-mail>`. Significa: «L'ho scritto io, oppure ho il diritto di condividerlo con la licenza di questo progetto». Usa il nome e l'e-mail che hai nelle impostazioni di Git. La riga è pubblica e resta nella cronologia del progetto. Chiedi al progetto se hai dubbi. Te lo sei dimenticato? Esegui `git commit --amend -s` per l'ultimo commit. Viene richiesto dal giorno in cui un progetto entra, non per la sua storia precedente.
+Il sign-off aggiunge una riga al tuo commit: `Signed-off-by: Il Tuo Nome <la tua e-mail>`. Significa: «L'ho scritto io, oppure ho il diritto di condividerlo con la licenza di questo progetto». Usa il nome e l'e-mail che hai nelle impostazioni di Git. Vanno bene anche un nome con cui sei conosciuto e un indirizzo no-reply, come quello che ti dà GitHub. Un progetto che ha bisogno di più, per esempio per una concessione del contributore, lo dice nella sua guida ai contributi. La riga è pubblica e resta nella cronologia del progetto. Chiedi al progetto se hai dubbi. Te lo sei dimenticato? Esegui `git commit --amend -s` per l'ultimo commit. Viene richiesto dal giorno in cui un progetto entra, non per la sua storia precedente.
 
-Gli errori sono normali, e i revisori spiegano. Siamo volontari, una risposta può richiedere giorni o settimane, e chiedere di nuovo va benissimo.
+Gli errori sono normali, e i revisori spiegano. Una risposta può richiedere giorni o settimane, e chiedere di nuovo va benissimo.
 
 ### Le regole
 
@@ -61,28 +61,30 @@ Gli errori sono normali, e i revisori spiegano. Siamo volontari, una risposta pu
 
 ## 3. Licenze commerciali
 
-Alcuni progetti vogliono vendere il loro codice con una licenza commerciale separata, oltre a quella aperta. Per questo hanno bisogno di una concessione del contributore: un breve permesso scritto di ogni contributore che permette al titolare del progetto di vendere il contributo anche con una licenza commerciale. Non è una cessione del copyright.
+Alcuni progetti vogliono vendere il loro codice con una licenza commerciale separata, oltre alla licenza del progetto (sezione 1). Per questo hanno bisogno di una concessione del contributore: un breve permesso scritto di ogni contributore che permette al titolare del progetto di vendere il contributo anche con una licenza commerciale. Non è una cessione del copyright.
 
 1. Il progetto lo dice in cima alla sua guida ai contributi e rimanda al testo della concessione.
 2. Il testo della concessione è pubblicato prima che il progetto accetti contributi esterni. Dice in parole semplici cosa il progetto può fare con un contributo.
 3. Lo stesso testo vale per tutti. Non viene mai cambiato per i contributi già fatti.
 4. Ogni progetto fondatore dice nella propria guida ai contributi se ne usa una. Per ora ogni progetto pubblica il proprio testo. Vedi [Domande aperte](OPEN-QUESTIONS.md).
-5. La licenza aperta resta disponibile a tutti, per ogni rilascio, compreso il lavoro contribuito quando il progetto era membro.
+5. La licenza del progetto (sezione 1) resta disponibile a tutti, per ogni rilascio, compreso il lavoro contribuito quando il progetto era membro.
 6. Questo non permette mai a un'edizione a pagamento di trattenere ciò che serve a una persona. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 
 ## 4. Parti chiuse
 
 Un progetto membro può avere una parte chiusa solo in tre casi:
 
-1. Un pezzo fatto da qualcun altro, senza un sostituto aperto. Esempi: il firmware del produttore di un chip, un carattere tipografico.
+1. Un pezzo fatto da qualcun altro, senza un sostituto aperto. Esempi: il programma radio del produttore di un chip che il progetto carica sul chip, un carattere tipografico.
 2. Una funzione di un'edizione a pagamento che interessa soltanto alle organizzazioni. Vedi [Chi possiede cosa](OWNERSHIP.md), Un progetto può guadagnare denaro?
 3. Il codice privato di un servizio online a pagamento, come la fatturazione.
+
+Il codice che il produttore di un chip fissa dentro il chip nel fabbricarlo non conta come parte chiusa se tutto questo è vero: è codice del produttore stesso; il progetto non lo scrive, non lo ordina, non lo carica, non lo aggiorna e non lo distribuisce nel proprio programma; e il progetto non può sostituirlo. Tutto ciò che il progetto mette su un chip o include nel proprio programma è una parte chiusa del caso 1, per esempio un programma radio, un programma di avvio o una libreria del produttore. La riga Parti chiuse della scheda nomina ogni chip che contiene codice fissato al suo interno, e il suo produttore.
 
 La versione gratuita non ha mai bisogno di una parte chiusa. Il codice che serve alla versione gratuita non è mai chiuso. Ogni parte chiusa:
 
 1. È **etichettata** nel README: cos'è, chi l'ha fatta, perché è chiusa.
 2. È nominata nei passaggi di compilazione, con il posto dove va. Non è nascosta.
-3. È elencata, con ciò che smette di funzionare senza di essa, se il prodotto ne ha bisogno.
+3. È elencata, con ciò che smette di funzionare senza di essa, se ne ha bisogno una parte a pagamento o un extra facoltativo.
 
 Usa etichette semplici, per esempio «parte chiusa: terze parti» o «parte chiusa: edizione a pagamento» o «parte chiusa: gestione del servizio a pagamento». Un'etichetta dice la verità in una riga.
 

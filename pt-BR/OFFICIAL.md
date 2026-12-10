@@ -1,5 +1,5 @@
 # Canais oficiais
-Versão 0.7 · Ayni Commons, em incubação · 2026-12-03
+Versão 0.9 · Ayni Commons, em incubação · 2026-12-04
 
 Um acordo de comunidade, escrito em palavras simples. Ele vai crescer com as pessoas que chegarem.
 Esta é uma tradução. Se as versões divergirem, vale o [texto em inglês](../OFFICIAL.md).
@@ -60,11 +60,15 @@ Você não precisa de conta no GitHub. Escreva para hello@ayni-cmns.org.
 
 Esta é a única lista pública de projetos membros. Um projeto é membro enquanto estiver nesta lista, e só então. Um projeto sai da lista por escolha própria ou pelos passos de [Projetos](PROJECTS.md), Quando há um problema e Saída. O fundador mantém a lista atualizada, em público.
 
-| Projeto | Dono | Tipo de licença | Versão básica gratuita | Edição ou serviço pago | Dados pessoais | Desde |
-|---|---|---|---|---|---|---|
-| Reyin | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0) | Sim: o editor e o conjunto de ferramentas, sempre gratuitos. Primeira versão alfa pública disponível | Reyin Cloud, planejado: apenas funções que interessam a organizações | A versão gratuita não coleta nada. Reyin Cloud: compradores e medições de uso, cada um explicado em público | Projeto fundador |
-| Giano | Fernando Mazzilli (o fundador) | Código aberto, copyleft (AGPL-3.0-or-later para o firmware, CERN-OHL-S-2.0 para os modelos 3D) | Sim: todo o firmware e os modelos 3D. Em desenvolvimento; alfa prevista para dezembro de 2026 | Kits de desenvolvimento, chaves pré-montadas, serviços e ferramentas de implantação para organizações, ferramentas para revendedores | A versão gratuita não coleta nada. Venda de kits: apenas estatísticas anônimas de compra | Projeto fundador |
-| GianOS | Fernando Mazzilli (o fundador) | Código aberto, permissiva (MIT ou Apache-2.0) | Sim: tudo. Em desenvolvimento; alfa prevista para dezembro de 2026 | Nenhum | Não coleta nada | Projeto fundador |
+| Projeto | O que é | Dono | Estado | Abertura | Licença | Partes pagas | Partes fechadas | Coleta seus dados | Desde |
+|---|---|---|---|---|---|---|---|---|---|
+| Reyin | Um conjunto de ferramentas e um editor para criar e imprimir etiquetas | Fernando Mazzilli (o fundador); projeto fundador | Versão de teste: uma primeira versão alfa pública está disponível | Open core · partes para organizações em planejamento | Permissiva · MIT ou Apache-2.0 | **Nenhuma hoje.** Em planejamento: partes para organizações (Reyin Cloud) | **Nenhuma hoje.** Em planejamento: código das partes pagas (Reyin Cloud) | **Nada hoje.** Em planejamento: quando você compra (Reyin Cloud), e medições de uso, cada uma explicada em público. Em construção: as palavras do cartão para as medições de uso | 2026-12-03 |
+| Giano | Uma chave de segurança em hardware | Fernando Mazzilli (o fundador); projeto fundador | Em desenvolvimento. Uma primeira versão alfa está prevista para dezembro de 2026; o código é publicado com ela | Open core · partes para organizações em planejamento | Copyleft · AGPL-3.0-or-later e CERN-OHL-S-2.0 | Kits de desenvolvimento, chaves pré-montadas, serviços e ferramentas de implantação para organizações, ferramentas para revendedores. **Em construção:** quais estão à venda hoje, nas palavras do cartão. Em planejamento: partes para organizações | **Em construção.** Em planejamento: código das partes pagas (ferramentas para organizações). Nenhum firmware do próprio projeto é fechado | A versão gratuita não coleta nada. Venda de kits: apenas estatísticas anônimas de compra. **Em construção:** esta resposta nas palavras do cartão | 2026-12-03 |
+| GianOS | Uma plataforma de firmware para dispositivos pequenos | Fernando Mazzilli (o fundador); projeto fundador | Em desenvolvimento. Uma primeira versão alfa está prevista para dezembro de 2026; o código é publicado com ela | Código aberto | Permissiva · MIT ou Apache-2.0 | **Nenhuma.** | **Em construção.** | **Nada.** | 2026-12-03 |
+
+Todo projeto membro promete uma versão gratuita, completa para indivíduos, com o código-fonte publicado. A tabela mostra o que difere entre os projetos. O cartão de cada projeto traz os detalhes. Veja [Projetos](PROJECTS.md), O cartão do projeto. Cada linha repete o que o projeto diz no seu próprio cartão, e o fundador atualiza uma linha quando o cartão muda. O Ayni Commons não testa nem audita essas linhas.
+
+Giano e GianOS foram listados como projetos fundadores em 2026-12-03, antes de o código deles ser público. O item 1 da lista de requisitos pede código-fonte publicado no dia em que um projeto entra, e esses dois ainda não o cumprem. O código deles é publicado com a primeira versão alfa, prevista para dezembro de 2026. O que esta tabela diz sobre a abertura, a licença e as partes fechadas deles vale a partir desse dia. Se a versão alfa atrasar, esta nota diz isso e dá a nova data.
 
 Um projeto marcado como "troca de dono em andamento" está esperando que o novo dono confirme a lista de requisitos.
 

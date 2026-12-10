@@ -1,5 +1,5 @@
 # Social Contract
-Version 0.7 · Ayni Commons, in incubation · 2026-12-03
+Version 0.9 · Ayni Commons, in incubation · 2026-12-04
 
 A community agreement, written in plain words. It will grow with the people who join.
 
@@ -9,11 +9,11 @@ Welcome. Read this before the other documents. It takes about five minutes. Othe
 
 Ayni Commons is a home for open software and open hardware, and a community of the people who make and use them. We welcome people from every country and culture.
 
-A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. If it stops keeping them, it comes off the list. The card is a short section in the project's README. It shows who owns the project, what it costs, what is paid-only, what stays closed and what data it collects.
+A project on the list of member projects has publicly committed to the nine promises below. It shows how it keeps each one on its card. If it stops keeping them, it comes off the list. The card is a short page in the project's repository, and the project's README gives it in brief. It shows who owns the project, in which way it is open, what it costs and what is paid-only. It also says what stays closed and what data it collects.
 
-To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim to be a member, so the list is what counts.
+To check, look for the project in [Official places](OFFICIAL.md), Member projects. Anyone can claim that a project is a member, so the list is what counts.
 
-Membership does not tell you more. We do not test or audit products. It says nothing about quality, safety or support. Today the check is public evidence that anyone can read and question. Membership is a public commitment that can be checked and ended. It is not a certificate.
+Membership is a public commitment, not a certificate. We do not test or audit products, so membership says nothing about quality, safety or support. What it gives you is public evidence that anyone can read and question, and a commitment that can be checked and ended.
 
 The community is open to you. Anyone can use, read, comment, contribute and propose a project. The rules are few and firm: these promises, the project checklist, the Code of Conduct, and decisions made in public.
 
@@ -29,7 +29,7 @@ We want you to be free to understand how the devices you use every day work, at 
 
 ### 1. Open
 
-Every member project offers at least a basic version that an individual can use free of charge. It publishes the source (the plans the product is built from) under a licence that lets anyone study, change and share it. For hardware, it also publishes its design files. It adds guides, from first steps to deep detail. Where a level of detail is not written yet, the project says so.
+Every member project offers at least a basic version that an individual can use free of charge. It publishes the source (the plans the product is built from) under a licence that lets anyone study, change and share it. If that licence is non-commercial, the project labels it as such and does not call the product open source. For hardware, it also publishes its design files. It adds guides, from first steps to deep detail. Where a level of detail is not written yet, the project says so.
 
 ### 2. Clear from day one
 
@@ -37,7 +37,7 @@ A product is ready to use from the first page of its guide. That page tells you 
 
 ### 3. Your device stays yours
 
-The main job of a device works without an account. A project never builds a way to switch off or lock, from a distance, a device it has sold, given, lent or rented. If a product needs the network, the project says exactly what for.
+The main job of a device works without an account. A project never builds a way to switch off, lock or slow, from a distance, a device it has sold, given, lent or rented. If a product needs the network, the project says exactly what for.
 
 ### 4. Essential services are free and private
 
@@ -47,17 +47,17 @@ Essential services are free of charge. They ask for no account and no personal d
 
 No service sells or shares personal data. This holds for free and paid services, and it holds forever. Telemetry (a product reporting on how you use it) is off unless you turn it on.
 
+A service may collect personal data only with clear consent. The project asks beforehand and names the purpose. If you refuse, no essential service is blocked.
+
 ### 6. Paid editions and services are welcome, with a floor
 
-The free version does everything an individual needs. Only functions that matter just to organisations may be paid-only. A project may also sell hosting, operation and support.
-
-A service may collect personal data only with clear consent. The project asks beforehand and names the purpose. If you refuse, no essential service is blocked.
+The free version does everything an individual needs. Only functions that matter just to organisations may be paid-only. Security fixes, the protections an individual needs, and exporting and deleting your own data are never paid-only. A project may also sell hosting, operation and support.
 
 ### 7. Open stays open
 
 What a project released under its licence is not taken back. The free basic version stays free.
 
-### 8. Follow the rules or leave
+### 8. Promises kept, or off the list
 
 A project that will not follow these rules leaves the Collective. It is taken off the list of member projects. It keeps its code, its name and its income. The notice and its reasons stay public.
 
@@ -74,7 +74,7 @@ Anyone can read what was decided and why.
 - Free services, consent and your data: [Data and privacy](DATA-AND-PRIVACY.md).
 - Earning money and the rule "complete for individuals": [Who owns what](OWNERSHIP.md), May a project earn money.
 - Licences: [Licensing and contributing](LICENSING-AND-CONTRIBUTING.md), Licences.
-- Who is a member: [Official places](OFFICIAL.md), Member projects.
+- Which projects are members: [Official places](OFFICIAL.md), Member projects.
 - Leaving or being asked to leave: [Projects](PROJECTS.md), Leaving.
 - How decisions are made: [Governance](GOVERNANCE.md). Words: [Glossary](GLOSSARY.md).
 
@@ -90,9 +90,9 @@ We are just getting started. We want to be honest about the stage we are in.
 
 - We cannot make a project keep a promise after it leaves. We can only record in public that it left, and why.
 - We cannot stop a determined person from copying open work. That is what open means.
-- Anyone can pretend to be us, or claim to be a member. Trust only the places and the list in [Official places](OFFICIAL.md).
+- Anyone can pretend to be us, or claim that a project is a member. Trust only the places and the list in [Official places](OFFICIAL.md).
 - For now these promises rest on the founder's word. What keeps that word honest is the public record and your freedom to leave and fork (make your own copy and carry on).
 
 The promises above are firm. The founder has committed not to weaken them. What counts as weakening, and how a change is made, is in [Governance](GOVERNANCE.md), Changing these documents.
 
-These words will change as the first members arrive. We would be glad to have you help write them.
+These words will change as more people join. We would be glad to have you help write them.
